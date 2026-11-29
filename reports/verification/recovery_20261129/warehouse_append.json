@@ -1,0 +1,265 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-11-29T10:19:18.335990+00:00",
+  "database": "recruitment_dw_dev_expansion_v1",
+  "input_revision": "2358360f55f94f8fe5282a0b78f921d131248773",
+  "batches": [
+    {
+      "source": "xiaomi",
+      "batch_id": "xiaomi_20261122T031802Z_eb3c6284",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 260,
+      "observation_rows": 260
+    },
+    {
+      "source": "jd",
+      "batch_id": "jd_20261122T031802Z_aeec1f6e",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 142,
+      "observation_rows": 142
+    },
+    {
+      "source": "tencent",
+      "batch_id": "tencent_20261123T031803Z_6f2ff3b5",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 714,
+      "observation_rows": 714
+    },
+    {
+      "source": "netease",
+      "batch_id": "netease_20261123T031803Z_5666b834",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 449,
+      "observation_rows": 449
+    },
+    {
+      "source": "xiaomi",
+      "batch_id": "xiaomi_20261123T031803Z_48f94f4a",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 703,
+      "observation_rows": 703
+    },
+    {
+      "source": "jd",
+      "batch_id": "jd_20261123T031803Z_1add0ab5",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 17,
+      "observation_rows": 17
+    },
+    {
+      "source": "tencent",
+      "batch_id": "tencent_20261124T031805Z_374cb039",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 726,
+      "observation_rows": 726
+    },
+    {
+      "source": "netease",
+      "batch_id": "netease_20261124T031805Z_7db42672",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 446,
+      "observation_rows": 446
+    },
+    {
+      "source": "xiaomi",
+      "batch_id": "xiaomi_20261124T031805Z_10905cd3",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 702,
+      "observation_rows": 702
+    },
+    {
+      "source": "jd",
+      "batch_id": "jd_20261124T031805Z_5f9a8467",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 190,
+      "observation_rows": 190
+    },
+    {
+      "source": "tencent",
+      "batch_id": "tencent_20261125T031805Z_214d529b",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 728,
+      "observation_rows": 728
+    },
+    {
+      "source": "netease",
+      "batch_id": "netease_20261125T031805Z_d4f3c8f4",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 446,
+      "observation_rows": 446
+    },
+    {
+      "source": "xiaomi",
+      "batch_id": "xiaomi_20261125T031805Z_cadc5219",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 769,
+      "observation_rows": 769
+    },
+    {
+      "source": "jd",
+      "batch_id": "jd_20261125T031805Z_805384ca",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 183,
+      "observation_rows": 183
+    },
+    {
+      "source": "tencent",
+      "batch_id": "tencent_20261126T031806Z_0a9ba3b2",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 715,
+      "observation_rows": 715
+    },
+    {
+      "source": "netease",
+      "batch_id": "netease_20261126T031806Z_af89fe27",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 456,
+      "observation_rows": 456
+    },
+    {
+      "source": "jd",
+      "batch_id": "jd_20261126T031806Z_e11dea1e",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 184,
+      "observation_rows": 184
+    },
+    {
+      "source": "tencent",
+      "batch_id": "tencent_20261127T031805Z_0d52c177",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 713,
+      "observation_rows": 713
+    },
+    {
+      "source": "netease",
+      "batch_id": "netease_20261127T031805Z_4966da8f",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 456,
+      "observation_rows": 456
+    },
+    {
+      "source": "jd",
+      "batch_id": "jd_20261127T031805Z_8e124c59",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 183,
+      "observation_rows": 183
+    },
+    {
+      "source": "tencent",
+      "batch_id": "tencent_20261128T031805Z_d38c6b54",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 713,
+      "observation_rows": 713
+    },
+    {
+      "source": "netease",
+      "batch_id": "netease_20261128T031805Z_8773aa6c",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 456,
+      "observation_rows": 456
+    },
+    {
+      "source": "jd",
+      "batch_id": "jd_20261128T031805Z_61917d00",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 184,
+      "observation_rows": 184
+    },
+    {
+      "source": "tencent",
+      "batch_id": "tencent_20261129T031805Z_0904a810",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 711,
+      "observation_rows": 711
+    },
+    {
+      "source": "netease",
+      "batch_id": "netease_20261129T031805Z_b921ace9",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 456,
+      "observation_rows": 456
+    },
+    {
+      "source": "jd",
+      "batch_id": "jd_20261129T031805Z_0764e6ce",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 184,
+      "observation_rows": 184
+    }
+  ],
+  "selected_release_before": {
+    "release_id": 1,
+    "snapshot_rows": 1579,
+    "core_rows": 1556,
+    "skill_pairs": 4000,
+    "release_inputs": [
+      [
+        "jd_20261120T152717Z_b825c288",
+        7
+      ],
+      [
+        "netease_20261120T145742Z_a2a9c5c5",
+        5
+      ],
+      [
+        "tencent_20261120T145742Z_cb8952ee",
+        4
+      ],
+      [
+        "xiaomi_20261120T152702Z_470b8a89",
+        6
+      ]
+    ]
+  },
+  "selected_release_after": {
+    "release_id": 1,
+    "snapshot_rows": 1579,
+    "core_rows": 1556,
+    "skill_pairs": 4000,
+    "release_inputs": [
+      [
+        "jd_20261120T152717Z_b825c288",
+        7
+      ],
+      [
+        "netease_20261120T145742Z_a2a9c5c5",
+        5
+      ],
+      [
+        "tencent_20261120T145742Z_cb8952ee",
+        4
+      ],
+      [
+        "xiaomi_20261120T152702Z_470b8a89",
+        6
+      ]
+    ]
+  },
+  "scope": "New source observations in ODS/history only; not an analytical release or market-growth claim"
+}

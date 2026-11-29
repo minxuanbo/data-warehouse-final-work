@@ -1,0 +1,25 @@
+{
+  "status": "passed_locally",
+  "date": "2026-11-29",
+  "expected_sources": [
+    "tencent",
+    "netease",
+    "xiaomi",
+    "jd"
+  ],
+  "held_sources": [
+    "xiaomi"
+  ],
+  "blocked_source_new_requests": 0,
+  "accepted_batches": 26,
+  "failed_empty_batches_excluded": 6,
+  "observations_appended": 11886,
+  "field_values_reconstructed": 249606,
+  "offline_tests": 102,
+  "input_revision": "2358360f55f94f8fe5282a0b78f921d131248773",
+  "next_task": "2026-11-30T11:18:00+08:00",
+  "publication_kept_fixed": true,
+  "report_update": "deferred by user",
+  "github_upload": "not performed; automatic approval review requires explicit authorization for this raw-data payload",
+  "limitation": "Xiaomi remains explicitly blocked by official MiWAF; no restoration or complete-day trend claim"
+}

@@ -1,0 +1,374 @@
+{
+  "status": "reviewed",
+  "source_observations": 11886,
+  "distinct_source_job_identities": 2260,
+  "missing_two_main_body_fields": 0,
+  "dates": {
+    "2026-11-22": {
+      "tencent": {
+        "jobs": 0,
+        "review_status": "failed_empty_not_accepted",
+        "coverage": "partial",
+        "stop": "request_or_business_failure",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "error_pages",
+          "no_validated_last_data_page",
+          "not_source_exhausted"
+        ]
+      },
+      "netease": {
+        "jobs": 0,
+        "review_status": "failed_empty_not_accepted",
+        "coverage": "partial",
+        "stop": "request_or_business_failure",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "error_pages",
+          "no_validated_last_data_page",
+          "not_source_exhausted"
+        ]
+      },
+      "xiaomi": {
+        "jobs": 260,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "request_or_business_failure",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "error_pages",
+          "no_validated_last_data_page",
+          "not_source_exhausted",
+          "unique_ids_do_not_match_business_total"
+        ]
+      },
+      "jd": {
+        "jobs": 142,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "request_or_business_failure",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "error_pages",
+          "no_validated_last_data_page",
+          "not_source_exhausted",
+          "unique_ids_do_not_match_business_total"
+        ]
+      }
+    },
+    "2026-11-23": {
+      "tencent": {
+        "jobs": 714,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "duplicate_id_across_pages"
+        ]
+      },
+      "netease": {
+        "jobs": 449,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "duplicate_id_across_pages"
+        ]
+      },
+      "xiaomi": {
+        "jobs": 703,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "unique_ids_do_not_match_business_total"
+        ]
+      },
+      "jd": {
+        "jobs": 17,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "request_or_business_failure",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "error_pages",
+          "no_validated_last_data_page",
+          "not_source_exhausted",
+          "unique_ids_do_not_match_business_total"
+        ]
+      }
+    },
+    "2026-11-24": {
+      "tencent": {
+        "jobs": 726,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "duplicate_id_across_pages"
+        ]
+      },
+      "netease": {
+        "jobs": 446,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "duplicate_id_across_pages"
+        ]
+      },
+      "xiaomi": {
+        "jobs": 702,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "unique_ids_do_not_match_business_total"
+        ]
+      },
+      "jd": {
+        "jobs": 190,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "unique_ids_do_not_match_business_total"
+        ]
+      }
+    },
+    "2026-11-25": {
+      "tencent": {
+        "jobs": 728,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "business_total_changed_or_missing"
+        ]
+      },
+      "netease": {
+        "jobs": 446,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "duplicate_id_across_pages"
+        ]
+      },
+      "xiaomi": {
+        "jobs": 769,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "unique_ids_do_not_match_business_total"
+        ]
+      },
+      "jd": {
+        "jobs": 183,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "unique_ids_do_not_match_business_total"
+        ]
+      }
+    },
+    "2026-11-26": {
+      "tencent": {
+        "jobs": 715,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "duplicate_id_across_pages"
+        ]
+      },
+      "netease": {
+        "jobs": 456,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "duplicate_id_across_pages"
+        ]
+      },
+      "xiaomi": {
+        "jobs": 0,
+        "review_status": "failed_empty_not_accepted",
+        "coverage": "partial",
+        "stop": "access_restricted",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "error_pages",
+          "no_validated_last_data_page",
+          "not_source_exhausted"
+        ]
+      },
+      "jd": {
+        "jobs": 184,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "unique_ids_do_not_match_business_total"
+        ]
+      }
+    },
+    "2026-11-27": {
+      "tencent": {
+        "jobs": 713,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "duplicate_id_across_pages"
+        ]
+      },
+      "netease": {
+        "jobs": 456,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "unique_ids_do_not_match_business_total"
+        ]
+      },
+      "xiaomi": {
+        "jobs": 0,
+        "review_status": "failed_empty_not_accepted",
+        "coverage": "partial",
+        "stop": "access_restricted",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "error_pages",
+          "no_validated_last_data_page",
+          "not_source_exhausted"
+        ]
+      },
+      "jd": {
+        "jobs": 183,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "unique_ids_do_not_match_business_total"
+        ]
+      }
+    },
+    "2026-11-28": {
+      "tencent": {
+        "jobs": 713,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "unique_ids_do_not_match_business_total"
+        ]
+      },
+      "netease": {
+        "jobs": 456,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "unique_ids_do_not_match_business_total"
+        ]
+      },
+      "xiaomi": {
+        "jobs": 0,
+        "review_status": "failed_empty_not_accepted",
+        "coverage": "partial",
+        "stop": "access_restricted",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "error_pages",
+          "no_validated_last_data_page",
+          "not_source_exhausted"
+        ]
+      },
+      "jd": {
+        "jobs": 184,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "duplicate_id_across_pages",
+          "page_length_disagrees_with_total"
+        ]
+      }
+    },
+    "2026-11-29": {
+      "tencent": {
+        "jobs": 711,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "unique_ids_do_not_match_business_total"
+        ]
+      },
+      "netease": {
+        "jobs": 456,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "unique_ids_do_not_match_business_total"
+        ]
+      },
+      "xiaomi": {
+        "jobs": 0,
+        "review_status": "failed_empty_not_accepted",
+        "coverage": "partial",
+        "stop": "access_restricted",
+        "coverage_reasons": [
+          "business_total_changed_or_missing",
+          "error_pages",
+          "no_validated_last_data_page",
+          "not_source_exhausted"
+        ]
+      },
+      "jd": {
+        "jobs": 184,
+        "review_status": "accepted",
+        "coverage": "partial",
+        "stop": "source_exhausted",
+        "coverage_reasons": [
+          "duplicate_id_across_pages",
+          "unique_ids_do_not_match_business_total"
+        ]
+      }
+    }
+  },
+  "approved_source_set": [
+    "tencent",
+    "netease",
+    "xiaomi",
+    "jd"
+  ],
+  "complete_days": 0,
+  "trend_comparison_allowed": false,
+  "note": "Source identity counts are not employer hiring headcount. Traversal to the last page does not override duplicate IDs, changing totals or missing sources."
+}
