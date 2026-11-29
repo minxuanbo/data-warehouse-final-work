@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "public_source": "https://zhaopin.meituan.com/web/social",
+  "response_files": 61,
+  "raw_bytes": 6955094,
+  "sensitive_named_field_findings": [],
+  "scope": "Field-name scan plus endpoint review; public job catalogs and job details only; no auth or applicant endpoints requested"
+}

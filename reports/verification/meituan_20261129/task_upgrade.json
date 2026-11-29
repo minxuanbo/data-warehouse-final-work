@@ -1,0 +1,16 @@
+{
+  "Status": "passed",
+  "SelfcheckExitCode": 0,
+  "NetworkRequests": 0,
+  "MainTaskName": "RecruitmentDW-Collect-FourSources-1118",
+  "Arguments": "-X utf8 -m scripts.scheduled_collection_v3",
+  "NextRunTime": "2026-11-30T11:18:00.0000000+08:00",
+  "LogonType": "Interactive",
+  "RunLevel": "Limited",
+  "Sources": [
+    "tencent",
+    "netease",
+    "jd",
+    "meituan"
+  ]
+}

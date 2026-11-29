@@ -50,6 +50,11 @@ def main(batch,output,accept=False):
             detail_ref=next(r for r in refs if r['path'].startswith('raw/detail_'))
             detail=json.loads((root/detail_ref['path']).read_bytes())['Data']
             expected=build_job(posts[0],detail,m['batch_id'],times[detail_ref['path']],list_ref,detail_ref,job['parser_version'])
+        elif source=='meituan':
+            from collectors.meituan import map_job as map_meituan
+            posts=[p for p in payload['data']['list'] if str(p['jobUnionId'])==sid];assert len(posts)==1
+            expected=map_meituan(posts[0],m['batch_id'],times[list_ref['path']],list_ref)
+            expected['raw_refs']=refs
         elif source=='netease':
             from collectors.netease.mapping import build_job
             posts=[p for p in payload['data']['list'] if str(p['id'])==sid];assert len(posts)==1
@@ -79,24 +84,31 @@ def main(batch,output,accept=False):
         if m['batch_id']=='tencent_20261120T145742Z_cb8952ee' and sid in TENCENT_REVIEWED_SOFTWARE:
             assert TENCENT_REVIEWED_SOFTWARE[sid] in title
             in_core,reason=True,'本批原文复核：部门前缀不替代明确软件研发职责；依据标题 '+TENCENT_REVIEWED_SOFTWARE[sid]
-        if m.get('collection_protocol')=='public-pagination-2.0' and SOFTWARE_ROLE.search(title):
+        if m.get('collection_protocol') in ('public-pagination-2.0','meituan-pagination-1.0') and SOFTWARE_ROLE.search(title):
             in_core,reason=True,'新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 '+SOFTWARE_ROLE.search(title)[0]
         if locations and all(x in FOREIGN_CITIES or OVERSEAS.search(x) for x in locations):
             in_core,reason=False,'来源明确为境外城市，不进入本期中国大陆核心范围'
+        if source=='meituan':
+            from warehouse.meituan_scope import decide
+            in_core,reason=decide(job)
         decisions[sid]={'is_core':in_core,'reason':reason,'raw_ref':list_ref['path']}
-    if m.get('collection_protocol')=='public-pagination-2.0':
+    if m.get('collection_protocol')=='meituan-pagination-1.0':
+        from collectors.meituan import assess as assess_meituan
+        proof=assess_meituan(root,source,m['stop_reason'],m['counts'],m['error_pages'])
+    elif m.get('collection_protocol')=='public-pagination-2.0':
         from collectors.pagination_v2 import assess as assess_v2
         proof=assess_v2(root,source,m['stop_reason'],m['counts'],m['error_pages'])
     else:
         proof=(assess(root,source,m['stop_reason'],m['counts'],m['error_pages']) if source in ('xiaomi','jd')
                else assess_coverage(root,source,m['stop_reason'],m['counts'],m['error_pages']))
     assert proof['coverage_status']==m['coverage_status'],proof
-    if source=='netease':
+    if source in ('netease','meituan'):
         # Detail comparisons can reveal source drift; preserve it as a caveat.
         detail_checks=sum(bool(r['response_path'] and r['response_path'].startswith('raw/detail_') and r['business_success']) for r in requests)
         assert detail_checks>=5,'At least five real public detail checks required'
     result={'status':'passed_for_technical_acceptance','checked_at':datetime.now(timezone.utc).isoformat(),
-            'scope_review_version':'daily-software-title-1.0' if m.get('collection_protocol')=='public-pagination-2.0' else 'expanded-v2.1',
+            'scope_review_version':('meituan-occupation-1.0' if source=='meituan' else
+                                    'daily-software-title-1.0' if m.get('collection_protocol')=='public-pagination-2.0' else 'expanded-v2.1'),
             'source':source,'batch_id':m['batch_id'],'jobs':len(checked['jobs']),'field_values_reconstructed':reconstructed,
             'files_hashed':len(checked['files']),'request_attempts':len(requests),'failed_attempts':m['counts']['failed_requests'],
             'coverage_proof':proof,'core_jobs':sum(x['is_core'] for x in decisions.values()),'scope_decisions':decisions,

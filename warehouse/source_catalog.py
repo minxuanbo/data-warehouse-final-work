@@ -8,12 +8,21 @@ SOURCES = {
                'raw_fields': {'description_raw': 'description', 'requirements_raw': 'requirement'}},
     'jd': {'name': '京东招聘', 'url': 'https://zhaopin.jd.com',
            'raw_fields': {'description_raw': 'workContent', 'requirements_raw': 'qualification'}},
+    'meituan': {'name': '美团招聘', 'url': 'https://zhaopin.meituan.com',
+                'raw_fields': {'description_raw': 'jobDuty', 'requirements_raw': 'jobRequirement'}},
 }
 BASELINE_SOURCES = frozenset(('tencent', 'netease'))
-EXPANSION_SOURCES = frozenset(SOURCES)
+EXPANSION_SOURCES = frozenset(('tencent','netease','xiaomi','jd'))
+MEITUAN_SOURCES = frozenset(('tencent','netease','jd','meituan'))
+SOURCE_SETS = {'baseline-v1': BASELINE_SOURCES, 'expansion-xiaomi-v1': EXPANSION_SOURCES,
+               'expansion-meituan-v1': MEITUAN_SOURCES}
 
 
 def raw_posts(source, payload):
+    if source == 'meituan':
+        if payload.get('status') != 1: raise ValueError('Meituan raw business failure')
+        data=payload['data']
+        return data['list'] if 'list' in data else [data]
     if source == 'tencent':
         return [payload['Data']]
     if source == 'netease':
@@ -27,7 +36,7 @@ def raw_posts(source, payload):
 
 
 def raw_identity(source, post):
-    key = {'tencent': 'PostId', 'netease': 'id', 'jd': 'requirementId'}.get(source)
+    key = {'tencent': 'PostId', 'netease': 'id', 'jd': 'requirementId', 'meituan':'jobUnionId'}.get(source)
     value = (post.get('jobPostId') or post.get('id')) if source == 'xiaomi' else post.get(key)
     if value is None:
         raise ValueError('Missing raw source identity')

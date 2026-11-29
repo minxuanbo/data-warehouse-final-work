@@ -12,7 +12,7 @@ from .source_catalog import SOURCES,raw_posts,raw_identity
 def raw_post(batch, reference, source, identity):
     raw = safe_path(batch, reference).read_bytes()
     payload = json.loads(raw)
-    if source in ('xiaomi','jd'):
+    if source in ('xiaomi','jd','meituan'):
         matches=[post for post in raw_posts(source,payload) if raw_identity(source,post)==identity]
         if len(matches)!=1:raise ValueError('Expanded source raw identity mismatch')
         post=matches[0]

@@ -17,7 +17,9 @@ def jsonl(path):
     data = path.read_bytes()
     if data.startswith(b'\xef\xbb\xbf') or (data and not data.endswith(b'\n')):
         raise ValueError(f'BOM or missing final newline: {path.name}')
-    return [json.loads(line) for line in data.decode('utf-8').splitlines() if line.strip()]
+    # JSON permits U+2028/U+2029 within strings. Only LF separates JSONL records;
+    # str.splitlines() incorrectly cuts those real source characters into records.
+    return [json.loads(line) for line in data.decode('utf-8').split('\n') if line.strip()]
 
 
 def safe_path(root, name):
@@ -97,7 +99,10 @@ def validate(path):
         raise ValueError('Empty batch or counts mismatch')
     if m['coverage_status']=='complete':
         from collectors.coverage import assess_coverage
-        if m.get('collection_protocol')=='public-pagination-2.0':
+        if m.get('collection_protocol')=='meituan-pagination-1.0':
+            from collectors.meituan import assess
+            proof=assess(root,m['source'],m['stop_reason'],m['counts'],m['error_pages'])
+        elif m.get('collection_protocol')=='public-pagination-2.0':
             from collectors.pagination_v2 import assess
             proof=assess(root,m['source'],m['stop_reason'],m['counts'],m['error_pages'])
         elif m['source'] in ('xiaomi','jd'):

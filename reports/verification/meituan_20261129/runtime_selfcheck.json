@@ -1,0 +1,38 @@
+{
+  "status": "ready",
+  "checked_at": "2026-11-29T18:35:05.496795+08:00",
+  "python": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\.venv-dbt\\Scripts\\python.exe",
+  "working_directory": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work",
+  "project_root": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work",
+  "revision": "b1c5065379d48d7cf8a3a6745a2a06856fff1802",
+  "config": {
+    "version": "scheduled-public-3.0",
+    "timezone": "Asia/Shanghai",
+    "daily_time": "11:18",
+    "sources": [
+      "tencent",
+      "netease",
+      "jd",
+      "meituan"
+    ],
+    "until_exhausted": true,
+    "target_if_bounded": 150,
+    "max_pages": 500,
+    "max_runtime_minutes": 100,
+    "automatic_acceptance": false,
+    "automatic_publication": false,
+    "source_controls": {},
+    "source_set_version": "expansion-meituan-v1",
+    "supersedes": {
+      "source_set": "expansion-xiaomi-v1",
+      "replaced_source": "xiaomi",
+      "replacement_source": "meituan",
+      "effective_date_beijing": "2026-11-29",
+      "history_policy": "Keep all Xiaomi history and prior releases; never stitch companies into one trend"
+    }
+  },
+  "source_set_version": "expansion-meituan-v1",
+  "network_requests": 0,
+  "collection_started": false,
+  "source_holds": {}
+}

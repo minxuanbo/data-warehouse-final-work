@@ -7,7 +7,7 @@ from pathlib import Path
 
 from .load import ROOT,connect,dump
 from .normalization import VERSION,MAPPING_VERSION,city,classify
-from .source_catalog import SOURCES,BASELINE_SOURCES,EXPANSION_SOURCES
+from .source_catalog import SOURCES,BASELINE_SOURCES,EXPANSION_SOURCES,SOURCE_SETS
 
 
 def records(c,sql,*args):
@@ -83,7 +83,7 @@ def ensure_calendar(c,start,end):
 def build_release(build_ids,*,channel='sample',expected_sources=('tencent','netease'),fail_after=None):
     if channel not in ('sample','formal'):raise ValueError('Unknown publication channel')
     if not build_ids or any(type(x) is not int or x<=0 for x in build_ids):raise ValueError('Positive build IDs required')
-    if frozenset(expected_sources) not in (BASELINE_SOURCES,EXPANSION_SOURCES):
+    if frozenset(expected_sources) not in SOURCE_SETS.values():
         raise ValueError('Freeze the approved two-source baseline or full four-source expansion; do not silently shrink scope')
     c=connect()
     try:

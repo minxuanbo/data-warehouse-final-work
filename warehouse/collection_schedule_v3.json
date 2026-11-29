@@ -1,0 +1,26 @@
+{
+  "version": "scheduled-public-3.0",
+  "timezone": "Asia/Shanghai",
+  "daily_time": "11:18",
+  "sources": [
+    "tencent",
+    "netease",
+    "jd",
+    "meituan"
+  ],
+  "until_exhausted": true,
+  "target_if_bounded": 150,
+  "max_pages": 500,
+  "max_runtime_minutes": 100,
+  "automatic_acceptance": false,
+  "automatic_publication": false,
+  "source_controls": {},
+  "source_set_version": "expansion-meituan-v1",
+  "supersedes": {
+    "source_set": "expansion-xiaomi-v1",
+    "replaced_source": "xiaomi",
+    "replacement_source": "meituan",
+    "effective_date_beijing": "2026-11-29",
+    "history_policy": "Keep all Xiaomi history and prior releases; never stitch companies into one trend"
+  }
+}
