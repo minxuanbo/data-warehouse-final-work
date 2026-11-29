@@ -1,0 +1,30 @@
+{
+  "scope_version": "digital_jobs_cn_core_v3.0",
+  "enrichment_version": "four_source_meituan_v1",
+  "body_hash_version": "skills-body-1.1",
+  "skill_input_fields": [
+    "description_raw",
+    "requirements_raw",
+    "additional_requirements_raw"
+  ],
+  "review_actor": "AI_assisted_occupation_scope_review_not_human_labels",
+  "business_scope": "Mainland public software, data, algorithms, software/game QA and operations/security roles; excludes design creation, manual annotation, pure hardware, operations and nontechnical management",
+  "sources": {
+    "netease": {
+      "excluded_jobs": {
+        "74090": "非本期软件数据数字技术职责或管理/运营岗位",
+        "74475": "非本期软件数据数字技术职责或管理/运营岗位",
+        "73830": "标题未明确属于本期数字技术方向，保守排除"
+      },
+      "additional_locations": {},
+      "experience_hint_only": []
+    }
+  },
+  "scope_notes": {
+    "meituan_rule": "meituan-occupation-1.0",
+    "meituan_scope_audit": "reports/verification/meituan_20261129/scope_audit.json",
+    "initial_screening_superseded": true,
+    "other_sources": "Exact Nov29 batch technical scope decisions; no transfer of Nov20 ID exceptions",
+    "trend": "Replacement source set starts Nov29; not comparable to Xiaomi source-set aggregate"
+  }
+}

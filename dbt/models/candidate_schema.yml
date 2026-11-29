@@ -1,0 +1,15 @@
+version: 2
+models:
+  - name: candidate_job_detail
+    description: 未发布且ready的分析候选；每版本×实际观察日×来源岗位；显式选择release_id，不供固定正式报表使用。
+    columns:
+      - name: is_unpublished_candidate
+        description: 恒为1；候选明确区别于曾发布的报表版本。
+  - name: candidate_job_structure
+    description: 候选B01岗位方向结构；每版本×日×来源×职业方向，整组核心岗位和正文分母。
+  - name: candidate_skill_profile
+    description: 候选B02技能覆盖；每版本×日×来源×方向×技能，正文分母不由技能桥计算。
+  - name: candidate_entry_profile
+    description: 候选B03门槛分布；每版本×日×来源×方向×学历×经验×就业形式。
+  - name: candidate_observed_change
+    description: 候选变化门；仅相邻完整四来源日可比；缺失或部分覆盖时变化指标为NULL。

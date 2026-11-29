@@ -1,0 +1,23 @@
+{
+  "status": "completed_locally",
+  "source_set_version": "expansion-meituan-v1",
+  "input_revision": "58b1900d137364a27bae7a3f016fb54f1468289a",
+  "meituan_batch": "meituan_20261129T103343Z_d1962123",
+  "meituan_catalog_jobs": 2771,
+  "meituan_core_jobs": 361,
+  "source_observations": 4122,
+  "core_jobs": 1633,
+  "posting_skill_pairs": 4363,
+  "candidate_release_id": 2,
+  "selected_report_release_id": 1,
+  "warehouse_pipeline_status": "passed",
+  "offline_tests_passed": 110,
+  "dbt_view_models": 42,
+  "dbt_data_tests": 17,
+  "native_scheduler_selfcheck_exit": 0,
+  "next_collection_beijing": "2026-11-30T11:18:00+08:00",
+  "formal_report_updated": false,
+  "ppt_or_recording_created": false,
+  "four_source_complete_day": false,
+  "github_push": "pending_final_closeout_commit"
+}

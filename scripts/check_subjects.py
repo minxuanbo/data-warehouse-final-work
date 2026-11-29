@@ -11,23 +11,28 @@ from warehouse.load import ROOT,connect
 from warehouse.release_build import records
 
 
-def check(database='recruitment_dw_dev_cd_v1',release_id=None,write_report=True,output_dir=None):
+def check(database='recruitment_dw_dev_cd_v1',release_id=None,write_report=True,output_dir=None,*,candidate=False):
+    if candidate and (release_id is None or write_report):
+        raise ValueError('Candidate checks require an explicit release and no formal report')
+    # Names come only from this boolean, never caller-provided SQL identifiers.
+    prefix='candidate' if candidate else 'release'
     c=connect(database);c.timeout=30
     try:
         rid=release_id or c.execute("SELECT release_id FROM audit.publication_pointer WHERE channel='sample'").fetchval()
-        jobs=records(c,'''SELECT source,source_job_id,job_key,date_key,category_group,education_group,
+        jobs=records(c,f'''SELECT source,source_job_id,job_key,date_key,category_group,education_group,
           experience_group,employment_type_group,is_core,body_valid,coverage_status,analysis_date,
-          title_raw,category_raw FROM ads.release_job_detail WHERE release_id=?''',rid)
-        rows=records(c,'''SELECT d.source,d.date_key,d.job_key,k.skill_name FROM ads.release_job_detail d
+          title_raw,category_raw FROM ads.{prefix}_job_detail WHERE release_id=?''',rid)
+        rows=records(c,f'''SELECT d.source,d.date_key,d.job_key,k.skill_name FROM ads.{prefix}_job_detail d
           JOIN dwd.bridge_daily_skill b ON b.release_id=d.release_id AND b.date_key=d.date_key AND b.job_key=d.job_key
           JOIN dim.skill k ON k.skill_key=b.skill_key WHERE d.release_id=?''',rid)
-        actual_structure=records(c,'SELECT * FROM ads.release_job_structure WHERE release_id=?',rid)
-        actual_skills=records(c,'SELECT * FROM ads.release_skill_profile WHERE release_id=?',rid)
-        actual_entry=records(c,'SELECT * FROM ads.release_entry_profile WHERE release_id=?',rid)
-        changes=records(c,'SELECT is_comparable,newly_observed_count,content_changed_count FROM ads.release_observed_change WHERE release_id=?',rid)
+        actual_structure=records(c,f'SELECT * FROM ads.{prefix}_job_structure WHERE release_id=?',rid)
+        actual_skills=records(c,f'SELECT * FROM ads.{prefix}_skill_profile WHERE release_id=?',rid)
+        actual_entry=records(c,f'SELECT * FROM ads.{prefix}_entry_profile WHERE release_id=?',rid)
+        changes=records(c,f'SELECT date_key,is_comparable,newly_observed_count,content_changed_count FROM ads.{prefix}_observed_change WHERE release_id=?',rid)
         assert c.execute('SELECT COUNT(*) FROM ads.release_validation WHERE release_id=?',rid).fetchval()==0
     finally:c.close()
-    assert jobs,'No real published jobs'
+    assert jobs,'No real candidate/published jobs for requested view'
+    assert changes,'Missing daily coverage/change gate'
     assert len({(j['date_key'],j['job_key']) for j in jobs})==len(jobs),'Snapshot grain repeated'
     skills=defaultdict(set)
     for r in rows:skills[(r['date_key'],r['job_key'])].add(r['skill_name'])
@@ -47,8 +52,9 @@ def check(database='recruitment_dw_dev_cd_v1',release_id=None,write_report=True,
     assert {(r['date_key'],r['source'],r['category_group'],r['skill_name']):r['posting_count'] for r in actual_skills}==dict(profile)
     for r in actual_skills:assert r['skill_denominator']==structure[(r['date_key'],r['source'],r['category_group'])][1]
     assert {(r['date_key'],r['source'],r['category_group'],r['education_group'],r['experience_group'],r['employment_type_group']):[r['core_posting_count'],r['skill_denominator']] for r in actual_entry}==dict(entry)
-    if all(j['coverage_status']=='partial' for j in jobs):
-        assert all(not x['is_comparable'] and x['newly_observed_count'] is None and x['content_changed_count'] is None for x in changes)
+    incomplete_dates={j['date_key'] for j in jobs if j['coverage_status']!='complete'}
+    assert all(not x['is_comparable'] and x['newly_observed_count'] is None and x['content_changed_count'] is None
+               for x in changes if x['date_key'] in incomplete_dates)
     by_category=Counter(j['category_group'] for j in core)
     skill_counts=Counter();pair_counts=Counter();education=Counter();experience=Counter()
     for j in core:
@@ -64,7 +70,7 @@ def check(database='recruitment_dw_dev_cd_v1',release_id=None,write_report=True,
       'standard_category_counts':dict(by_category),'top_skills':skill_counts.most_common(10),
       'top_pairs':[[list(k),v] for k,v in pair_counts.most_common(10)],
       'education':[[list(k),v] for k,v in sorted(education.items())],
-      'note':'Category mapping is automatic initial classification; no human-review accuracy claim.'}
+      'candidate':candidate,'note':'Category mapping is automatic initial classification; no human-review accuracy claim.'}
     if write_report and len(sources)>2:
         from scripts.analyze_expansion import write
         return write(record,jobs,skills,output_dir)

@@ -1,0 +1,21 @@
+{
+  "source": "tencent",
+  "batch_id": "tencent_20261129T031805Z_0904a810",
+  "jobs_sha256": "168af01deda9870c8572ca84308a2e8889d20503488b88467283844a59a57c64",
+  "manifest_sha256": "7d37ccb55e8f9ea9886c19ba3a2b771b5e00402623d78f922a3f0a0821d44924",
+  "dictionary_sha256": "1b66fbdf4d3eb86b772ac19b080757c49c94b7c81570d3c347d011226e6627be",
+  "dictionary_version": "skills-dict-0.2.0",
+  "rule_version": "skills-rules-0.3.1",
+  "body_hash_version": "skills-body-1.1",
+  "body_hash_fields": [
+    "description_raw",
+    "requirements_raw",
+    "additional_requirements_raw"
+  ],
+  "scope_version": "digital_jobs_cn_core_v3.0",
+  "scope_policy_sha256": "722e39652a8cae219a5bc23fe6f28e4cb39b66045119663c711096b04dd5d3b8",
+  "source_postings": 711,
+  "core_postings": 636,
+  "extraction_code_sha256": "f62c82e24b0168817d84598971ce5a138145ec62e9c7ac20544e1204034fec2a",
+  "review_status": "automated_evidence_not_human_labels"
+}
