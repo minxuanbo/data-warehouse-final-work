@@ -1,0 +1,46 @@
+{
+  "diagnosis": "Explicit official MiWAF HTTP403 block, not a parser error. No new request or bypass attempted.",
+  "records": [
+    {
+      "batch_id": "xiaomi_20261126T031806Z_fafdac4a",
+      "requested_at": "2026-11-26T03:18:06Z",
+      "http_status": 403,
+      "requests_in_batch": 1,
+      "raw_ref": "raw/attempt_1_list_000001.json",
+      "body_sha256": "f20ad12786a86d9bab76df2d3d120e841be3c68a8887a9626f91efd7b983437f",
+      "body_text": "您的请求可能对网站造成安全威胁，请求已被阻断，如有疑问，请小米办公联系“MiWAF用户支持话题群”reqID: 78ea88e5c1fcf15789732e91450b5602.1.49077519\n",
+      "stop_reason": "access_restricted"
+    },
+    {
+      "batch_id": "xiaomi_20261127T031805Z_6eb0310c",
+      "requested_at": "2026-11-27T03:18:05Z",
+      "http_status": 403,
+      "requests_in_batch": 1,
+      "raw_ref": "raw/attempt_1_list_000001.json",
+      "body_sha256": "8be63d1600ad40a0e3ba3f44fc679b19f96f24eef6373ee04689207fe878ac61",
+      "body_text": "您的请求可能对网站造成安全威胁，请求已被阻断，如有疑问，请小米办公联系“MiWAF用户支持话题群”reqID: 23e0418e646199972746f250f7b4efca.1.48031473\n",
+      "stop_reason": "access_restricted"
+    },
+    {
+      "batch_id": "xiaomi_20261128T031805Z_6cdba38c",
+      "requested_at": "2026-11-28T03:18:05Z",
+      "http_status": 403,
+      "requests_in_batch": 1,
+      "raw_ref": "raw/attempt_1_list_000001.json",
+      "body_sha256": "633d95614e615dd863bf3ee11d455dfa3abbd927c566be3a2c23a77f994b6cc0",
+      "body_text": "您的请求可能对网站造成安全威胁，请求已被阻断，如有疑问，请小米办公联系“MiWAF用户支持话题群”reqID: 08da1286e0465b86b624f95c3c6fe2c6.1.111113360\n",
+      "stop_reason": "access_restricted"
+    },
+    {
+      "batch_id": "xiaomi_20261129T031805Z_97879101",
+      "requested_at": "2026-11-29T03:18:05Z",
+      "http_status": 403,
+      "requests_in_batch": 1,
+      "raw_ref": "raw/attempt_1_list_000001.json",
+      "body_sha256": "c59d50a8d6d2e2ca6914db1fe8327f4f09dd80085910e6992a31bbf6dc6d8e69",
+      "body_text": "您的请求可能对网站造成安全威胁，请求已被阻断，如有疑问，请小米办公联系“MiWAF用户支持话题群”reqID: e98e7759276fd0fa20c5c4ada791e7ae.1.172264134\n",
+      "stop_reason": "access_restricted"
+    }
+  ],
+  "action": "Hold automatic Xiaomi requests; preserve expected four-source coverage gate."
+}

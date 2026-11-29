@@ -1,0 +1,24 @@
+{
+  "version": "scheduled-public-2.0",
+  "timezone": "Asia/Shanghai",
+  "daily_time": "11:18",
+  "sources": [
+    "tencent",
+    "netease",
+    "xiaomi",
+    "jd"
+  ],
+  "until_exhausted": true,
+  "target_if_bounded": 150,
+  "max_pages": 500,
+  "max_runtime_minutes": 100,
+  "automatic_acceptance": false,
+  "automatic_publication": false,
+  "source_controls": {
+    "xiaomi": {
+      "state": "blocked",
+      "reason": "Repeated official HTTP403 MiWAF denial, 2026-11-26 through 2026-11-29; no automatic probing until authorized recovery",
+      "evidence": "reports/verification/recovery_20261129/xiaomi_access_restriction.json"
+    }
+  }
+}

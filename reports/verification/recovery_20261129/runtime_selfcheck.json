@@ -1,0 +1,37 @@
+{
+  "status": "ready",
+  "checked_at": "2026-11-29T18:13:33.571663+08:00",
+  "python": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\.venv-dbt\\Scripts\\pythonw.exe",
+  "working_directory": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work",
+  "project_root": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work",
+  "revision": "f5d235d912ae07968984f0b7c7360a26f4336690",
+  "config": {
+    "version": "scheduled-public-2.0",
+    "timezone": "Asia/Shanghai",
+    "daily_time": "11:18",
+    "sources": [
+      "tencent",
+      "netease",
+      "xiaomi",
+      "jd"
+    ],
+    "until_exhausted": true,
+    "target_if_bounded": 150,
+    "max_pages": 500,
+    "max_runtime_minutes": 100,
+    "automatic_acceptance": false,
+    "automatic_publication": false,
+    "source_controls": {
+      "xiaomi": {
+        "state": "blocked",
+        "reason": "Repeated official HTTP403 MiWAF denial, 2026-11-26 through 2026-11-29; no automatic probing until authorized recovery",
+        "evidence": "reports/verification/recovery_20261129/xiaomi_access_restriction.json"
+      }
+    }
+  },
+  "network_requests": 0,
+  "collection_started": false,
+  "source_holds": {
+    "xiaomi": "Repeated official HTTP403 MiWAF denial, 2026-11-26 through 2026-11-29; no automatic probing until authorized recovery"
+  }
+}

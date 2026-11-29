@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "scope_version": "digital_jobs_cn_v1",
+  "phase": "expansion",
+  "source": "netease",
+  "owner": "B",
+  "batch_id": "netease_20261122T031802Z_81afdfea",
+  "started_at": "2026-11-22T03:18:03Z",
+  "finished_at": "2026-11-22T03:18:33Z",
+  "collector_commit": "f5d235d912ae07968984f0b7c7360a26f4336690",
+  "parser_version": "daily-public-1.0.0",
+  "collector_version": "daily-public-1.0.0",
+  "collection_protocol": "public-pagination-2.0",
+  "collection_window": "scheduled-four-source-20261122T111801768370",
+  "execution_actor": "User-authorized Windows scheduled collection; no human review or automatic approval",
+  "collector_source": [
+    {
+      "path": "collectors/daily.py",
+      "sha256": "d4da27527ab868d3a5e2d980cec6ae79fe3fd191e2db019b71e0d1f2f424ac77",
+      "newline": "LF"
+    },
+    {
+      "path": "collectors/pagination_v2.py",
+      "sha256": "109a8069157e6ac4da7890ee156fc2c69cfa616e697f348a0049ac3a8c7b6bfb",
+      "newline": "LF"
+    },
+    {
+      "path": "collectors/enterprise.py",
+      "sha256": "be80b9bea27775cbaad3edad449d49bc352b49260c91c3710551593f302cd286",
+      "newline": "LF"
+    },
+    {
+      "path": "collectors/netease/mapping.py",
+      "sha256": "a78fef997010dda2809c236a35cb96ebe59303f74469010c9b87090b70a61608",
+      "newline": "LF"
+    },
+    {
+      "path": "scripts/scheduled_collection.py",
+      "sha256": "c84b4f6d75bd25089cad8a4fa2f681df349a80f58bbc98d6dc97fb357ec9bdba",
+      "newline": "LF"
+    },
+    {
+      "path": "warehouse/collection_schedule.json",
+      "sha256": "0d143213497f46e9110f82e3056948b9c828bc3f083586925d0dee257e676bfe",
+      "newline": "LF"
+    }
+  ],
+  "acceptance_status": "pending",
+  "coverage_status": "partial",
+  "stop_reason": "request_or_business_failure",
+  "counts": {
+    "requests": 3,
+    "failed_requests": 3,
+    "list_pages": 0,
+    "raw_response_files": 0,
+    "unique_source_ids": 0,
+    "output_records": 0,
+    "excluded_unique_ids": 0,
+    "unprocessed_unique_ids": 0,
+    "unresolved_unique_ids": 0,
+    "unidentified_records": 0,
+    "listed_records": 0
+  },
+  "error_pages": [
+    {
+      "reason": "('Connection aborted.', ConnectionAbortedError(10053, '你的主机中的软件中止了一个已建立的连接。', None, 10053, None))"
+    }
+  ],
+  "files": [
+    {
+      "path": "jobs.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "records": 0
+    },
+    {
+      "path": "pagination.json",
+      "bytes": 64,
+      "sha256": "87051b09b6778cbf0f73efb2c1c89f201db63cc7827cc7e52cf754e1df08c9ab",
+      "records": null
+    },
+    {
+      "path": "quality_issues.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "records": 0
+    },
+    {
+      "path": "requests.jsonl",
+      "bytes": 1367,
+      "sha256": "e809730df6e75b01e52c5979fa0914f7caa183c6135557d779d8f0fb9af23893",
+      "records": 3
+    }
+  ],
+  "coverage_evidence": {
+    "version": "public-pagination-2.0",
+    "coverage_status": "partial",
+    "unique_listed_ids": 0,
+    "listed_rows": 0,
+    "reported_totals": [],
+    "validated_last_page": false,
+    "reasons": [
+      "business_total_changed_or_missing",
+      "error_pages",
+      "no_validated_last_data_page",
+      "not_source_exhausted"
+    ]
+  },
+  "query_spec": {
+    "endpoints": [
+      "https://hr.163.com/api/hr163/position/queryPage"
+    ],
+    "parameters": {
+      "query": {
+        "currentPage": 1,
+        "pageSize": 10
+      },
+      "until_exhausted": true
+    },
+    "selection_rule": "Official category/title candidates; no keyword or location filter; bounded output is not full coverage",
+    "pagination_basis": "Validated advertised last data page, stable totals, distinct ID accounting; no beyond-last-page requests"
+  },
+  "scheduled_collection": {
+    "runner_version": "scheduled-public-1.0",
+    "scheduled_time_beijing": "11:18",
+    "actual_started_at": "2026-11-22T11:18:02.984008+08:00",
+    "run_id": "20261122T111801768370"
+  }
+}

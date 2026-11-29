@@ -1,0 +1,14 @@
+{
+  "TaskName": "RecruitmentDW-Collect-FourSources-1118",
+  "State": "Ready",
+  "Arguments": "-X utf8 -m scripts.scheduled_collection_v2",
+  "NextRunTime": "2026-11-30T11:18:00.0000000+08:00",
+  "LogonType": "Interactive",
+  "RunLevel": "Limited",
+  "MultipleInstances": "IgnoreNew",
+  "ExpectedSources": 4,
+  "HeldSources": [
+    "xiaomi"
+  ],
+  "NetworkProbeAgainstBlockedSource": 0
+}

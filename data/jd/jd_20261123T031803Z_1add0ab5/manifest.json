@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0",
+  "scope_version": "digital_jobs_cn_v1",
+  "phase": "expansion",
+  "source": "jd",
+  "owner": "C",
+  "batch_id": "jd_20261123T031803Z_1add0ab5",
+  "started_at": "2026-11-23T03:18:03Z",
+  "finished_at": "2026-11-23T03:20:57Z",
+  "collector_commit": "f5d235d912ae07968984f0b7c7360a26f4336690",
+  "parser_version": "daily-public-1.0.0",
+  "collector_version": "daily-public-1.0.0",
+  "collection_protocol": "public-pagination-2.0",
+  "collection_window": "scheduled-four-source-20261123T111803045572",
+  "execution_actor": "User-authorized Windows scheduled collection; no human review or automatic approval",
+  "collector_source": [
+    {
+      "path": "collectors/daily.py",
+      "sha256": "d4da27527ab868d3a5e2d980cec6ae79fe3fd191e2db019b71e0d1f2f424ac77",
+      "newline": "LF"
+    },
+    {
+      "path": "collectors/pagination_v2.py",
+      "sha256": "109a8069157e6ac4da7890ee156fc2c69cfa616e697f348a0049ac3a8c7b6bfb",
+      "newline": "LF"
+    },
+    {
+      "path": "collectors/enterprise.py",
+      "sha256": "be80b9bea27775cbaad3edad449d49bc352b49260c91c3710551593f302cd286",
+      "newline": "LF"
+    },
+    {
+      "path": "scripts/scheduled_collection.py",
+      "sha256": "c84b4f6d75bd25089cad8a4fa2f681df349a80f58bbc98d6dc97fb357ec9bdba",
+      "newline": "LF"
+    },
+    {
+      "path": "warehouse/collection_schedule.json",
+      "sha256": "0d143213497f46e9110f82e3056948b9c828bc3f083586925d0dee257e676bfe",
+      "newline": "LF"
+    }
+  ],
+  "acceptance_status": "accepted",
+  "coverage_status": "partial",
+  "stop_reason": "request_or_business_failure",
+  "counts": {
+    "requests": 23,
+    "failed_requests": 5,
+    "list_pages": 16,
+    "raw_response_files": 18,
+    "unique_source_ids": 159,
+    "output_records": 17,
+    "excluded_unique_ids": 142,
+    "unprocessed_unique_ids": 0,
+    "unresolved_unique_ids": 0,
+    "unidentified_records": 0,
+    "listed_records": 160
+  },
+  "error_pages": [
+    {
+      "reason": "HTTPSConnectionPool(host='zhaopin.jd.com', port=443): Max retries exceeded with url: /web/job/job_list (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+    }
+  ],
+  "files": [
+    {
+      "path": "jobs.jsonl",
+      "bytes": 37295,
+      "sha256": "51493ae2a7d43f31025eabba6d5bce1fa7167c57fafbd0283725b4efe2223b90",
+      "records": 17
+    },
+    {
+      "path": "pagination.json",
+      "bytes": 64,
+      "sha256": "87051b09b6778cbf0f73efb2c1c89f201db63cc7827cc7e52cf754e1df08c9ab",
+      "records": null
+    },
+    {
+      "path": "quality_issues.jsonl",
+      "bytes": 42250,
+      "sha256": "789bce472b5cd01ac6bc221f65e424bb2fee50825a8bc50181bea41bd8bd021c",
+      "records": 143
+    },
+    {
+      "path": "raw/count_end.json",
+      "bytes": 4,
+      "sha256": "27cf14dfc2232b941066f7c3f8cad04c9820f80a2362fc313f0567b0bae2d527",
+      "records": null
+    },
+    {
+      "path": "raw/count_start.json",
+      "bytes": 4,
+      "sha256": "27cf14dfc2232b941066f7c3f8cad04c9820f80a2362fc313f0567b0bae2d527",
+      "records": null
+    },
+    {
+      "path": "raw/list_000001.json",
+      "bytes": 19818,
+      "sha256": "47e9ccde7179b25e8b3701a4cc0a9b078f119796df0f4807712c055d4c3694d7",
+      "records": null
+    },
+    {
+      "path": "raw/list_000002.json",
+      "bytes": 19821,
+      "sha256": "66e1c14beb9b596b9e602abfa01164ee8b9ea782374311de80661699d1010a11",
+      "records": null
+    },
+    {
+      "path": "raw/list_000003.json",
+      "bytes": 20943,
+      "sha256": "1f86683aa54a46dd2c3f8879d73d189250c3d1809a8fe30d076f56f22f3be505",
+      "records": null
+    },
+    {
+      "path": "raw/list_000004.json",
+      "bytes": 20044,
+      "sha256": "eb8026b25bf301e7a3ad24d11c17d7dc23dfc5a39041a7cefaececbdce675cad",
+      "records": null
+    },
+    {
+      "path": "raw/list_000005.json",
+      "bytes": 19555,
+      "sha256": "e6b51ddd6d71a775d502459909935d0af3d4e8291d8feb7879998281fa4af9b8",
+      "records": null
+    },
+    {
+      "path": "raw/list_000006.json",
+      "bytes": 20456,
+      "sha256": "b3d026754d4025794f894735f65a17bfce09df99ec903cc806e1e0a0fb7b681a",
+      "records": null
+    },
+    {
+      "path": "raw/list_000007.json",
+      "bytes": 23110,
+      "sha256": "3cb30b21edec2bfdd161df47987660a1ddef615c2cd853c1b0acfc1f6afb5696",
+      "records": null
+    },
+    {
+      "path": "raw/list_000008.json",
+      "bytes": 24009,
+      "sha256": "0b6ea9528be57cc120857ffc87ad8ec9f66f7dcb6c7e5d339dd1f7a009e530fa",
+      "records": null
+    },
+    {
+      "path": "raw/list_000009.json",
+      "bytes": 19629,
+      "sha256": "2f344929d231ff6bd7a75e53f170e450d1f744728e7dd41d71173e18f81ce5e5",
+      "records": null
+    },
+    {
+      "path": "raw/list_000010.json",
+      "bytes": 18636,
+      "sha256": "87b84160f3d05bf4f59fdd05f16f7eac6a53708da905edf8c288a02a0c33894e",
+      "records": null
+    },
+    {
+      "path": "raw/list_000011.json",
+      "bytes": 21637,
+      "sha256": "abfd2f83882884282c482ad8071018d49b8500b7e3232a53a2faf39aa9fbe5dd",
+      "records": null
+    },
+    {
+      "path": "raw/list_000012.json",
+      "bytes": 20686,
+      "sha256": "a8bc6195e56b9587d6cc6ebd7dfdc1748dfc01906d5bef8eacf574797e4a4655",
+      "records": null
+    },
+    {
+      "path": "raw/list_000013.json",
+      "bytes": 22915,
+      "sha256": "5e87f8ff8012d4fce998fa8f6d8d11a161649313f9860786bcfb0859d6190d44",
+      "records": null
+    },
+    {
+      "path": "raw/list_000014.json",
+      "bytes": 19877,
+      "sha256": "79f1f15fa35c7c0744b23eb18a00c436c5def0b9632a134a24edb51b6b14eb0d",
+      "records": null
+    },
+    {
+      "path": "raw/list_000015.json",
+      "bytes": 21226,
+      "sha256": "e3c9de057af456538c702825e87eab2c87c62840189d30aa70100dff84eb4c2b",
+      "records": null
+    },
+    {
+      "path": "raw/list_000016.json",
+      "bytes": 21294,
+      "sha256": "a024408e0b4c5ccddcc3f2a168e5b2dc95b927c4c0f92ef2c9447b1fd5a063bb",
+      "records": null
+    },
+    {
+      "path": "requests.jsonl",
+      "bytes": 10280,
+      "sha256": "5a403032e1d3d7bcdfcf397fa59dc4cda04254789ee7c2723cd0e599225ce044",
+      "records": 23
+    }
+  ],
+  "coverage_evidence": {
+    "version": "public-pagination-2.0",
+    "coverage_status": "partial",
+    "unique_listed_ids": 159,
+    "listed_rows": 160,
+    "reported_totals": [
+      1494
+    ],
+    "validated_last_page": false,
+    "reasons": [
+      "duplicate_id_across_pages",
+      "error_pages",
+      "no_validated_last_data_page",
+      "not_source_exhausted",
+      "unique_ids_do_not_match_business_total"
+    ]
+  },
+  "query_spec": {
+    "endpoints": [
+      "https://zhaopin.jd.com/web/job/job_list",
+      "https://zhaopin.jd.com/web/job/job_count"
+    ],
+    "parameters": {
+      "query": {
+        "workCityJson": "[]",
+        "jobTypeJson": "[]",
+        "jobSearch": "",
+        "depTypeJson": "[]",
+        "pageIndex": 1,
+        "pageSize": 10
+      },
+      "until_exhausted": true
+    },
+    "selection_rule": "Official category/title candidates; no keyword or location filter; bounded output is not full coverage",
+    "pagination_basis": "Validated advertised last data page, stable totals, distinct ID accounting; no beyond-last-page requests"
+  },
+  "scheduled_collection": {
+    "runner_version": "scheduled-public-1.0",
+    "scheduled_time_beijing": "11:18",
+    "actual_started_at": "2026-11-23T11:18:03.702800+08:00",
+    "run_id": "20261123T111803045572"
+  },
+  "technical_acceptance": {
+    "evidence": "reports/verification/recovery_20261129/accept/jd_20261123T031803Z_1add0ab5.json",
+    "sha256": "0dba6cbaa4c940604be65e52e8bd4ec5bdb265891cdc79f0caf18656da818fbb",
+    "kind": "AI_assisted_technical_acceptance_not_human_labels"
+  }
+}
