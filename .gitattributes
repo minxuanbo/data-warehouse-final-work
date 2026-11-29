@@ -28,3 +28,6 @@ warehouse/cd_policy.json -text
 
 /reports/verification/meituan_20261129/** -text whitespace=cr-at-eol
 /warehouse/meituan_scope.py text eol=lf
+
+# Preserve raw dbt console spacing and ANSI output as verification evidence.
+/reports/verification/meituan_20261129/*.dbt.txt -whitespace
