@@ -1,5 +1,5 @@
 {
-  "status": "passed_locally",
+  "status": "passed_and_uploaded",
   "date": "2026-11-29",
   "expected_sources": [
     "tencent",
@@ -20,6 +20,9 @@
   "next_task": "2026-11-30T11:18:00+08:00",
   "publication_kept_fixed": true,
   "report_update": "deferred by user",
-  "github_upload": "not performed; automatic approval review requires explicit authorization for this raw-data payload",
-  "limitation": "Xiaomi remains explicitly blocked by official MiWAF; no restoration or complete-day trend claim"
+  "github_upload": "completed after explicit user approval for the approximately145MB raw-data/log/audit payload to the verified public repository",
+  "limitation": "Xiaomi remains explicitly blocked by official MiWAF; no restoration or complete-day trend claim",
+  "uploaded_content_revision": "7e3993e7a3c9ec639de1b1fbe44c21cd74f18006",
+  "upload_verified_at_utc": "2026-11-29T10:24:38.398042+00:00",
+  "initial_automatic_review": "Upload initially rejected for lack of payload-specific authorization; resolved by explicit user consent before upload"
 }
