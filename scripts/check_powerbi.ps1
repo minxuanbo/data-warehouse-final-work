@@ -27,6 +27,7 @@ try {
     } | Sort-Object)
     $actualRelations=@($loadedModel.Relationships | ForEach-Object {
         if ($_.CrossFilteringBehavior.ToString() -ne 'OneDirection') { throw "Unexpected bidirectional relationship: $($_.Name)" }
+        if (-not $_.IsActive -or $_.FromCardinality.ToString() -ne 'Many' -or $_.ToCardinality.ToString() -ne 'One') { throw "Unexpected inactive or changed-cardinality relationship: $($_.Name)" }
         "$($_.FromTable.Name)|$($_.FromColumn.Name)|$($_.ToTable.Name)|$($_.ToColumn.Name)"
     } | Sort-Object)
     if (($expectedRelations -join "`n") -cne ($actualRelations -join "`n")) {

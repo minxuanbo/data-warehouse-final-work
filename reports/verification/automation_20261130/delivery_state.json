@@ -1,0 +1,31 @@
+{
+  "checked_at_utc": "2026-11-30T05:46:21.724950+00:00",
+  "database": "recruitment_dw_dev_expansion_v1",
+  "main_publication": [
+    {
+      "channel": "sample",
+      "release_id": 3
+    }
+  ],
+  "main_powerbi_release_id": 1,
+  "main_powerbi_git_diff_empty": true,
+  "candidate": [
+    {
+      "release_id": 4,
+      "status": "ready",
+      "channel": "sample"
+    }
+  ],
+  "history_counts": {
+    "ods.posting_record": 20922,
+    "dwd.fact_posting_observation": 20922
+  },
+  "source_scope": [
+    "tencent",
+    "netease",
+    "jd",
+    "meituan"
+  ],
+  "formal_main_switch": "pending explicit user approval",
+  "same_machine_only": true
+}

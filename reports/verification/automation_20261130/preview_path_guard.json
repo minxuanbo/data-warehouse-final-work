@@ -1,0 +1,24 @@
+{
+  "status": "restored_exact_tracked_main_files",
+  "cause": "Legacy repair_skill_page default argument captured original PROJECT despite module override",
+  "affected_page_files": [
+    "dashboards/powerbi/Recruitment.Report/definition/pages/dimensional/page.json",
+    "dashboards/powerbi/Recruitment.Report/definition/pages/dimensional/visuals/date_hierarchy/visual.json",
+    "dashboards/powerbi/Recruitment.Report/definition/pages/dimensional/visuals/dim_date/visual.json",
+    "dashboards/powerbi/Recruitment.Report/definition/pages/dimensional/visuals/dim_education/visual.json",
+    "dashboards/powerbi/Recruitment.Report/definition/pages/dimensional/visuals/dim_employment/visual.json",
+    "dashboards/powerbi/Recruitment.Report/definition/pages/dimensional/visuals/dim_experience/visual.json",
+    "dashboards/powerbi/Recruitment.Report/definition/pages/dimensional/visuals/dim_footer/visual.json",
+    "dashboards/powerbi/Recruitment.Report/definition/pages/dimensional/visuals/dim_note/visual.json",
+    "dashboards/powerbi/Recruitment.Report/definition/pages/dimensional/visuals/dim_skill/visual.json",
+    "dashboards/powerbi/Recruitment.Report/definition/pages/dimensional/visuals/dim_source/visual.json",
+    "dashboards/powerbi/Recruitment.Report/definition/pages/dimensional/visuals/dim_title/visual.json",
+    "dashboards/powerbi/Recruitment.Report/definition/pages/dimensional/visuals/geo_hierarchy/visual.json",
+    "dashboards/powerbi/Recruitment.Report/definition/pages/dimensional/visuals/rotated/visual.json",
+    "dashboards/powerbi/Recruitment.Report/definition/pages/dimensional/visuals/skill_profile/visual.json"
+  ],
+  "restored_from_commit": "79a8699ab5ff41b856ad0e3a9af5af41c97dd177",
+  "main_bi_git_diff_empty": true,
+  "main_release_selection": 1,
+  "publication_not_changed_by_preview": true
+}

@@ -36,7 +36,7 @@ MEANINGS={
  'representative_version_key':'本条日状态选中的内容版本；当前等于被选观察的 version_key。',
  'snapshot_key':'release_id、date_key、job_key 拼接的 BI 关系键，用来区分多日状态。',
  'source_key':'来源维代理键；用于统一来源成员，不等于企业键。',
- 'source_code':'批准的来源代码 tencent/netease；与来源岗位 ID 组成自然身份。',
+ 'source_code':'来源代码；当前批准腾讯/网易/京东/美团，历史小米保留；与来源岗位 ID 组成自然身份。',
  'source_name':'来源显示名称。','official_url':'来源官方招聘入口 URL。',
  'company_key':'来源企业品牌名称的维度键；不是已核实法律主体身份。',
  'company_name':'保守保留的企业/品牌名；缺失为显式未知。',
@@ -187,22 +187,23 @@ def main(database,evidence_output=None):
             if column=='body_valid' and key=='dwd.fact_posting_observation':
                 return '原始观察的职责/任职要求两字段有效性；三字段增强在 CD/日状态接口另按构建范围计算。'
             return meanings[column]
-        if cols[0]['type']=='U':
+        paths=[]
+        for p in (ROOT/'dbt/models'/schema).glob('*.sql'):
+            alias=re.search(r"alias=['\"]([^'\"]+)",p.read_text(encoding='utf-8'))
+            if (alias.group(1) if alias else p.stem)==name:paths.append(p)
+        if cols[0]['type']=='U' and not paths:
             description=TABLE_GRAINS[key];sql_path='sql/004_release_schema.sql'
             for p in sorted((ROOT/'sql').glob('*.sql')):
                 if f'CREATE TABLE {key}(' in p.read_text(encoding='utf-8'):sql_path=str(p.relative_to(ROOT)).replace('\\','/');break
             sources[schema].append({'name':name,'description':description,'columns':[{'name':r['column_name'],'description':meaning(r['column_name'])} for r in cols]})
         else:
-            paths=[]
-            for p in (ROOT/'dbt/models'/schema).glob('*.sql'):
-                alias=re.search(r"alias=['\"]([^'\"]+)",p.read_text(encoding='utf-8'))
-                if (alias.group(1) if alias else p.stem)==name:paths.append(p)
             assert len(paths)==1,(key,paths)
             path=paths[0];sql_path=str(path.relative_to(ROOT)).replace('\\','/');node=path.stem
             description=MODEL_GRAINS.get(node) or original[node]['description']
             if node in MODEL_GRAINS:
                 model_docs.append({'name':node,'description':description,'columns':[{'name':r['column_name'],'description':meaning(r['column_name'])} for r in cols]})
-        index.append(f'| `{key}` | {"持久表" if cols[0]["type"]=="U" else "dbt视图"} | {description} |')
+        form=('dbt派生表（可重建）' if paths else 'SQL持久表') if cols[0]['type']=='U' else 'dbt视图'
+        index.append(f'| `{key}` | {form} | {description} |')
         details += ['',f'## {key}','',description,'',f'定义与转换 SQL：[源码](../../{sql_path})。业务含义以第 2、4 章为准；视图实际 SELECT 表达式是逐列转换依据。',
           '', '| 字段 | SQL 类型 | 可空 | 键/引用 | 含义 |','| --- | --- | --- | --- | --- |']
         for r in cols:

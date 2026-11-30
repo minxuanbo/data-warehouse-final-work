@@ -1,0 +1,39 @@
+{
+  "checked_at_utc": "2026-11-30T05:47:30.097747+00:00",
+  "method": "Power BI Desktop native UI, isolated preview, actual import refresh and selection",
+  "database": "recruitment_dw_dev_repro_20261130",
+  "release_id": 1,
+  "all_core": 1620,
+  "all_body_denominator": 1620,
+  "all_skilled": 1190,
+  "meituan": {
+    "core": 358,
+    "body_denominator": 358,
+    "all_skilled": 257,
+    "selected_cpp": 50
+  },
+  "drillthrough": {
+    "source": "meituan",
+    "category": "待分类",
+    "skill": "C++",
+    "matching_core_jobs": 1,
+    "source_job_id": "4484924716",
+    "title": "机器人-Linux内核/平台软件工程专家",
+    "experience": "6年以上",
+    "selected_job_evidence": "精通C/C++及Shell脚本开发，Linux内核定制开发、驱动编程、内核级调试及性能调优",
+    "evidence_field": "requirements_raw",
+    "evidence_start": 38,
+    "evidence_end": 83,
+    "qualification_evidence": "6年以上Linux内核/平台开发经验"
+  },
+  "observed_interactions": [
+    "source slicer",
+    "skill slicer keeps body denominator",
+    "category/province expansion",
+    "context-menu drillthrough to snapshot evidence",
+    "selected job filters qualification and skill evidence"
+  ],
+  "main_changed": false,
+  "preview_model_sha256": "d3acfd87cba63f46147320641b484d4db290f877bf9cd5ffdb79fbcbd6367fb2",
+  "screenshot_artifact": "UI observed in this conversation; no saved screenshot artifact"
+}

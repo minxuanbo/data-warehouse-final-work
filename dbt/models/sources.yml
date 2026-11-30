@@ -256,7 +256,7 @@ sources:
     - name: source_key
       description: 来源维代理键；用于统一来源成员，不等于企业键。
     - name: source_code
-      description: 批准的来源代码 tencent/netease；与来源岗位 ID 组成自然身份。
+      description: 来源代码；当前批准腾讯/网易/京东/美团，历史小米保留；与来源岗位 ID 组成自然身份。
     - name: source_name
       description: 来源显示名称。
     - name: official_url
