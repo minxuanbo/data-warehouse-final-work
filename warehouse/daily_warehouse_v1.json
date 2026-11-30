@@ -1,0 +1,34 @@
+{
+  "version": "daily-warehouse-1.0",
+  "database": "recruitment_dw_dev_expansion_v1",
+  "timezone": "Asia/Shanghai",
+  "daily_time": "13:15",
+  "sources": [
+    "tencent",
+    "netease",
+    "jd",
+    "meituan"
+  ],
+  "source_set_version": "expansion-meituan-v1",
+  "processing_first_day": "2026-11-30",
+  "processing_last_day": "2026-12-10",
+  "automatic_technical_acceptance": true,
+  "automatic_publication": false,
+  "automatic_git_push": false,
+  "human_annotation": false,
+  "frozen_rules": {
+    "scripts/accept_expansion.py": "c2e2b5d12f81a0ae65c784903a2e66ae622232aac3340cbba435f920e5797b79",
+    "warehouse/meituan_scope.py": "e5774a9b1a8e57db4555139d169abf811cb5f301aa4ad5a7e80dc56d9dcfed05",
+    "warehouse/normalization.py": "fd27fa4c0ce8a3fee5000f5fa97f2fe130d0b23242414a903d2c48a5648aa498",
+    "warehouse/qualifications.py": "72ec4bfa2b840e01978bbd6047bd1e5e55a1c9046d4013bd9733632bb175f79a",
+    "etl/skills/extract.py": "f62c82e24b0168817d84598971ce5a138145ec62e9c7ac20544e1204034fec2a",
+    "etl/skills/dictionary.json": "1b66fbdf4d3eb86b772ac19b080757c49c94b7c81570d3c347d011226e6627be",
+    "warehouse/source_catalog.py": "36ead04fbe15cd6850b87d3577bea7a969cab4398a3afa85f568dcca2dc6265b",
+    "warehouse/validate.py": "9899bbfc18788c5d8259ae83b5d552bd1b5829d27747137998f077eb665b5199",
+    "warehouse/prepare_analysis.py": "90849ca50a4b9a3095e501393380f660d1bbdbf922d4cb7e687e7693fdc5b52f",
+    "warehouse/analysis_v11.py": "44a112220785dc473343167d5d0aee678f8c1afc9274a891fb83ec17902d0cde",
+    "warehouse/load.py": "4fa9dafdd4cb6464ac1c1b7cef0712d069ea9e47270d7b2793d7a9466f066244",
+    "warehouse/integrate_analysis.py": "83b482f0a84a51cb88494689d703e781260faf5021b14ba9f5b0fdf89e59b963",
+    "warehouse/release_build.py": "7f4f01c05714423079d3218b3acc582b13816ad6754e62e154cdcc84ad0cb372"
+  }
+}
