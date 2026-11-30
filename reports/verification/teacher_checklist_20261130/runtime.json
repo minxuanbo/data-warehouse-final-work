@@ -1,0 +1,351 @@
+{
+  "checked_at_utc": "2026-11-30T04:47:01.957490+00:00",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "dbt-core": "1.12.6",
+    "dbt-sqlserver": "1.12.1",
+    "pyodbc": "5.3.0",
+    "requests": "2.34.2"
+  },
+  "database": "recruitment_dw_dev_expansion_v1",
+  "sql_server": [
+    {
+      "product_version": "17.0.1000.7",
+      "edition": "Standard Developer Edition (64-bit)",
+      "major_version": "17"
+    }
+  ],
+  "database_files": [
+    {
+      "name": "recruitment_dw_dev_expansion_v1",
+      "type_desc": "ROWS",
+      "physical_name": "C:\\Program Files\\Microsoft SQL Server\\MSSQL17.MSSQLSERVER\\MSSQL\\DATA\\recruitment_dw_dev_expansion_v1.mdf",
+      "size_mb": "264.000000"
+    },
+    {
+      "name": "recruitment_dw_dev_expansion_v1_log",
+      "type_desc": "LOG",
+      "physical_name": "C:\\Program Files\\Microsoft SQL Server\\MSSQL17.MSSQLSERVER\\MSSQL\\DATA\\recruitment_dw_dev_expansion_v1_log.ldf",
+      "size_mb": "136.000000"
+    }
+  ],
+  "fact_primary_keys": [
+    {
+      "table_name": "fact_job_daily",
+      "column_name": "release_id",
+      "key_ordinal": 1
+    },
+    {
+      "table_name": "fact_job_daily",
+      "column_name": "date_key",
+      "key_ordinal": 2
+    },
+    {
+      "table_name": "fact_job_daily",
+      "column_name": "job_key",
+      "key_ordinal": 3
+    },
+    {
+      "table_name": "fact_posting_observation",
+      "column_name": "observation_key",
+      "key_ordinal": 1
+    }
+  ],
+  "publication_pointer": [
+    {
+      "channel": "sample",
+      "release_id": 3
+    }
+  ],
+  "candidate_sources": [
+    {
+      "source": "meituan",
+      "source_postings": 2771,
+      "core_jobs": 361
+    },
+    {
+      "source": "netease",
+      "source_postings": 456,
+      "core_jobs": 453
+    },
+    {
+      "source": "tencent",
+      "source_postings": 711,
+      "core_jobs": 636
+    },
+    {
+      "source": "jd",
+      "source_postings": 184,
+      "core_jobs": 183
+    }
+  ],
+  "candidate_quality_kpis": [
+    {
+      "build_id": 10,
+      "source": "jd",
+      "kpi_code": "collection_scope_complete",
+      "numerator": 0,
+      "denominator": 1,
+      "kpi_value": 0.0,
+      "status_value": -1
+    },
+    {
+      "build_id": 10,
+      "source": "jd",
+      "kpi_code": "core_body_coverage",
+      "numerator": 183,
+      "denominator": 183,
+      "kpi_value": 1.0,
+      "status_value": 1
+    },
+    {
+      "build_id": 10,
+      "source": "jd",
+      "kpi_code": "raw_traceability",
+      "numerator": 184,
+      "denominator": 184,
+      "kpi_value": 1.0,
+      "status_value": 1
+    },
+    {
+      "build_id": 11,
+      "source": "meituan",
+      "kpi_code": "collection_scope_complete",
+      "numerator": 1,
+      "denominator": 1,
+      "kpi_value": 1.0,
+      "status_value": 1
+    },
+    {
+      "build_id": 11,
+      "source": "meituan",
+      "kpi_code": "core_body_coverage",
+      "numerator": 361,
+      "denominator": 361,
+      "kpi_value": 1.0,
+      "status_value": 1
+    },
+    {
+      "build_id": 11,
+      "source": "meituan",
+      "kpi_code": "raw_traceability",
+      "numerator": 2771,
+      "denominator": 2771,
+      "kpi_value": 1.0,
+      "status_value": 1
+    },
+    {
+      "build_id": 9,
+      "source": "netease",
+      "kpi_code": "collection_scope_complete",
+      "numerator": 0,
+      "denominator": 1,
+      "kpi_value": 0.0,
+      "status_value": -1
+    },
+    {
+      "build_id": 9,
+      "source": "netease",
+      "kpi_code": "core_body_coverage",
+      "numerator": 453,
+      "denominator": 453,
+      "kpi_value": 1.0,
+      "status_value": 1
+    },
+    {
+      "build_id": 9,
+      "source": "netease",
+      "kpi_code": "raw_traceability",
+      "numerator": 456,
+      "denominator": 456,
+      "kpi_value": 1.0,
+      "status_value": 1
+    },
+    {
+      "build_id": 8,
+      "source": "tencent",
+      "kpi_code": "collection_scope_complete",
+      "numerator": 0,
+      "denominator": 1,
+      "kpi_value": 0.0,
+      "status_value": -1
+    },
+    {
+      "build_id": 8,
+      "source": "tencent",
+      "kpi_code": "core_body_coverage",
+      "numerator": 636,
+      "denominator": 636,
+      "kpi_value": 1.0,
+      "status_value": 1
+    },
+    {
+      "build_id": 8,
+      "source": "tencent",
+      "kpi_code": "raw_traceability",
+      "numerator": 711,
+      "denominator": 711,
+      "kpi_value": 1.0,
+      "status_value": 1
+    }
+  ],
+  "candidate_daily": [
+    {
+      "release_id": 2,
+      "date_key": 20261129,
+      "source_posting_count": 4122,
+      "core_posting_count": 1633,
+      "skill_denominator": 1633,
+      "expected_source_count": 4,
+      "observed_source_count": 4,
+      "complete_source_count": 1,
+      "is_complete": false
+    }
+  ],
+  "warehouse_history": [
+    {
+      "observation_rows": 16836
+    }
+  ],
+  "publication_history": [
+    {
+      "publication_id": 2,
+      "channel": "sample",
+      "release_id": 3,
+      "previous_release_id": 1,
+      "published_at": "2026-11-30T01:52:27.2592223Z"
+    },
+    {
+      "publication_id": 1,
+      "channel": "sample",
+      "release_id": 1,
+      "previous_release_id": null,
+      "published_at": "2026-11-20T16:40:16.1610737Z"
+    }
+  ],
+  "published_current_sources": [
+    {
+      "source": "jd",
+      "source_postings": 200,
+      "core_jobs": 199
+    },
+    {
+      "source": "netease",
+      "source_postings": 448,
+      "core_jobs": 444
+    },
+    {
+      "source": "tencent",
+      "source_postings": 431,
+      "core_jobs": 416
+    },
+    {
+      "source": "xiaomi",
+      "source_postings": 500,
+      "core_jobs": 497
+    }
+  ],
+  "candidate_validation_issues": 0,
+  "fact_unique_keys": [
+    {
+      "table_name": "fact_job_daily",
+      "index_name": "PK__fact_job__1A354BE2A647915C",
+      "column_name": "release_id",
+      "key_ordinal": 1
+    },
+    {
+      "table_name": "fact_job_daily",
+      "index_name": "PK__fact_job__1A354BE2A647915C",
+      "column_name": "date_key",
+      "key_ordinal": 2
+    },
+    {
+      "table_name": "fact_job_daily",
+      "index_name": "PK__fact_job__1A354BE2A647915C",
+      "column_name": "job_key",
+      "key_ordinal": 3
+    },
+    {
+      "table_name": "fact_job_daily",
+      "index_name": "UQ__fact_job__C0866F5DE269B113",
+      "column_name": "release_id",
+      "key_ordinal": 1
+    },
+    {
+      "table_name": "fact_job_daily",
+      "index_name": "UQ__fact_job__C0866F5DE269B113",
+      "column_name": "observation_key",
+      "key_ordinal": 2
+    },
+    {
+      "table_name": "fact_posting_observation",
+      "index_name": "PK__fact_pos__FD9722AA5BE319E0",
+      "column_name": "observation_key",
+      "key_ordinal": 1
+    },
+    {
+      "table_name": "fact_posting_observation",
+      "index_name": "UQ__fact_pos__36F619507069FFF8",
+      "column_name": "batch_id",
+      "key_ordinal": 1
+    },
+    {
+      "table_name": "fact_posting_observation",
+      "index_name": "UQ__fact_pos__36F619507069FFF8",
+      "column_name": "posting_key",
+      "key_ordinal": 2
+    }
+  ],
+  "powerbi_pinned_selection": {
+    "database": "recruitment_dw_dev_expansion_v1",
+    "release_id": 1,
+    "build_ids": [
+      7,
+      5,
+      4,
+      6
+    ],
+    "channel": "sample",
+    "queries": {
+      "QualityKpi": "SELECT * FROM ads.cd_quality_kpi WHERE build_id IN (7,5,4,6)",
+      "SnapshotSources": "SELECT DISTINCT source FROM ads.release_job_detail WHERE release_id=1",
+      "SnapshotJobs": "SELECT CONCAT(release_id,'|',date_key,'|',job_key) AS snapshot_key,* FROM ads.release_job_detail WHERE release_id=1",
+      "SnapshotCityJobs": "SELECT snapshot_key,city_name,province_name FROM ads.release_city_detail WHERE release_id=1",
+      "SnapshotSkillJobs": "SELECT snapshot_key,job_key,skill_name FROM ads.release_skill_detail WHERE release_id=1",
+      "SnapshotSkills": "SELECT DISTINCT skill_name FROM ads.release_skill_detail WHERE release_id=1",
+      "SnapshotEvidence": "SELECT * FROM ads.release_skill_evidence WHERE release_id=1",
+      "Calendar": "SELECT * FROM ads.release_calendar WHERE release_id=1",
+      "SnapshotDays": "SELECT * FROM ads.release_observed_change WHERE release_id=1",
+      "QualificationEvidence": "SELECT * FROM ads.release_qualification_evidence WHERE release_id=1"
+    },
+    "cd_scope": "latest selected input per source; historical pilot projection",
+    "note": "All queries pinned before refresh; no fact-to-fact/content relationship."
+  },
+  "today_collection": {
+    "tencent": {
+      "batch_id": "tencent_20261130T031805Z_5c4151a9",
+      "source_postings": 712,
+      "acceptance_status": "pending",
+      "coverage_status": "partial"
+    },
+    "netease": {
+      "batch_id": "netease_20261130T031805Z_72ca7203",
+      "source_postings": 451,
+      "acceptance_status": "pending",
+      "coverage_status": "partial"
+    },
+    "jd": {
+      "batch_id": "jd_20261130T031805Z_8d964662",
+      "source_postings": 178,
+      "acceptance_status": "pending",
+      "coverage_status": "partial"
+    },
+    "meituan": {
+      "batch_id": "meituan_20261130T031805Z_406faaee",
+      "source_postings": 2745,
+      "acceptance_status": "pending",
+      "coverage_status": "complete"
+    }
+  }
+}
