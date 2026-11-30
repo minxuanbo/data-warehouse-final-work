@@ -1,0 +1,37 @@
+"""Create an isolated rehearsal project; never change main publication or BI files."""
+import argparse
+import json
+from pathlib import Path
+import shutil
+
+from warehouse.load import ROOT
+
+
+def prepare(database,pipeline_path,output,cases_output):
+    if not database.startswith('recruitment_dw_dev_repro_'):raise ValueError('Preview requires an isolated reproduction database')
+    output=Path(output).resolve();cases_output=Path(cases_output).resolve()
+    if not output.is_relative_to((ROOT/'.local').resolve()):raise ValueError('Preview project must stay under .local')
+    if output.exists():raise FileExistsError(output)
+    shutil.copytree(ROOT/'dashboards/powerbi',output,ignore=shutil.ignore_patterns('.pbi','*.abf'))
+    from scripts import prepare_powerbi,extend_powerbi,powerbi_contract,pin_powerbi
+    for module in (prepare_powerbi,extend_powerbi,powerbi_contract,pin_powerbi):module.PROJECT=output
+    result=pin_powerbi.pin(database)
+    pipeline=json.loads(Path(pipeline_path).read_text(encoding='utf-8'))
+    def inputs():
+        for item in pipeline['inputs']:
+            batch=ROOT/item['batch_path'];source=json.loads((batch/'manifest.json').read_text(encoding='utf-8'))['source']
+            yield source,batch,ROOT/item['analysis_path'],ROOT/item.get('dictionary_path','etl/skills/dictionary.json')
+    from scripts import prepare_powerbi_checks,prepare_powerbi_release_checks
+    prepare_powerbi_checks.input_paths=inputs;prepare_powerbi_checks.PROJECT=output;prepare_powerbi_checks.ROOT=cases_output
+    prepare_powerbi_checks.main()
+    prepare_powerbi_release_checks.input_paths=inputs;prepare_powerbi_release_checks.ROOT=cases_output
+    path=cases_output/'powerbi_cases.json';prepare_powerbi_release_checks.main(path)
+    record={'status':'prepared_isolated_preview','project':str(output),'database':database,'model_pin':result,
+            'case_file':str(path),'main_publication_changed':False,'main_powerbi_files_changed':False}
+    (cases_output/'preview.json').write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    return record
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--database',required=True);p.add_argument('--pipeline',required=True);p.add_argument('--output',required=True);p.add_argument('--cases-output',required=True);a=p.parse_args()
+    print(json.dumps(prepare(a.database,ROOT/a.pipeline,ROOT/a.output,ROOT/a.cases_output),ensure_ascii=False))

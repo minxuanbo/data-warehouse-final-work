@@ -1,0 +1,332 @@
+﻿review_id,assigned_reviewer,source,source_job_id,title,locations,source_category,description,requirements,source_url,reviewer_name,reviewed_at,is_digital_core,education_required,experience_required,skills_explicitly_required,skills_preferred,evidence_quote,issue_or_disagreement
+R001,钟洋,meituan,4872917127,企业平台AI研发工程师,成都市,软件,"1.业务交付：负责美团采购、法务系统建设，进行需求分析、系统设计、功能开发、项目推动，保障业务需求的按时交付；
+2.架构治理：通过合理架构、设计模式、代码结构、建模等技术手段，持续建设可扩展可持续迭代的业务系统；
+3.质量保障：负责相关系统的稳定性保障，为客户和上下游系统提供稳定可靠的服务能力；
+4.团队建设：指导初级工程师，促进团队共同成长；技术影响力输出，打造团队品牌文化；
+5.AI落地：设计并构建面向业务场景的 AI Skill 体系和系统工程改造，推动工具能力标准化、可复用；基于大模型与 Agent 技术，打造覆盖企业办公场景的数字员工，提升组织效率；推动研发流程从半自动化向全自动化演进，探索 AI 驱动的代码生成、审查、测试全链路实践。","1.本科及以上学历，5年以上工作经验，扎实的计算机基础（操作系统，数据结构与算法）和软件开发；
+2.熟悉掌握常用的Java类库及开源框架，如多线程、并发处理、I/O与网络通讯、Spring等，掌握Java虚拟机原理，有JVM分析及调优的经验；
+3.有较强的逻辑思维能力，能够从客户视角出发，基于自身的技术积累和技术对标，分析、归纳和解决业务问题。
+4.熟悉主流大语言模型（LLM）API 调用、Prompt Engineering、Function Calling、Agent 编排等技术，能够将 AI 能力与业务系统高效集成；熟练使用 Claude、Codex、Cursor等 AI 编程工具，并有意愿推动团队研发模式向 AI 驱动转型。",https://zhaopin.meituan.com/web/position/detail?jobUnionId=4872917127&jobShareType=1,,,,,,,,,
+R005,钟洋,meituan,4419842142,Keeta 技术 - AI 全栈开发专家,北京市,软件,"1. 负责Keeta创新项目的全栈设计与开发，涵盖端到端交付。  
+2. 参与AI模型与业务系统的对接，优化系统性能与用户体验。  
+3. 主导技术方案设计，推动技术架构演进与工程效能提升。  
+4. 协同产品、算法与测试团队，确保项目高质量交付。","1. 大学本科及以上学历，计算机相关专业优先。  
+2. 精通至少一种主流前端框架和后端语言 。  
+3. AI Coding 深度实践：ClaudeCode / Codex 等工具为日常主力，代码 AI 生成比例 ≥70%
+4. 全栈交付能力：不局限单一技术栈，能端到端交付（需求拆解 → 架构 → 编码 → 测试 → 上线）
+5. 独立工程交付经历：作为项目/系统负责人，有完整的工程交付案例
+6. AI Native 思维：默认思考""人和 AI 怎么协作完成""，而非""我做完哪步用 AI 提效""",https://zhaopin.meituan.com/web/position/detail?jobUnionId=4419842142&jobShareType=1,,,,,,,,,
+R009,钟洋,netease,73830,IDC服务器硬件主管（杭州）,杭州市,技术,"负责领导服务器硬件团队，制定硬件技术战略，统筹硬件选型、测试及供应商管理工作，确保硬件平台满足业务发展需求。
+
+任职要求
+1、背景经验要求
+• 电子信息工程、计算机科学与技术、自动化等相关专业，本科及以上学历
+• 5年以上服务器硬件研发、选型或测试相关工作经验，2年以上团队管理经验
+• 具备数据中心、云计算、互联网行业大规模硬件部署管理经验者优先
+2、专业能力要求
+2.1、技术能力（必备项）
+• 精通服务器核心硬件（CPU、内存、硬盘、主板、电源、散热）的技术参数与选型逻辑
+• 深度掌握x86/ARM架构服务器硬件组成与工作原理
+• 熟练运用各类硬件测试工具和方法（stress-ng、sysbench、hpcc、mlc、stream等）
+• 具备硬件技术发展趋势洞察能力（DDR5、PCIe 5.0、NVMe 4.0等新技术）
+2.2、管理能力（必备项）
+• 具备团队建设、人才培养和绩效管理经验
+• 具备跨部门协作和项目管理能力
+• 具备供应商关系管理和商务谈判经验
+2.3、通用能力要求
+• 优秀的沟通表达和汇报能力，能够向高级管理层清晰传达技术方案
+• 强抗压能力和应急响应能力
+• 具备前瞻性思维和创新意识","1、战略规划与团队管理
+1.1、制定服务器硬件技术发展战略和年度规划，确保技术路线与业务需求匹配
+1.2、负责团队建设、人才梯队培养和绩效考核，提升团队整体技术能力
+1.3、建立完善的硬件技术标准、流程规范和质量体系
+
+2、硬件选型与技术决策
+2.1、主导关键硬件技术方案评估和决策，基于业务需求（性能、可靠性、功耗、成本等）输出选型报告
+2.2、跟踪行业主流硬件厂商产品路线图，前瞻性引入新技术、新组件
+2.3、 参与重大技术架构决策，为公司硬件投资提供专业建议
+
+3、供应链与合作管理
+3.1、建立健全硬件供应商评估体系，主导供应商技术对接与战略合作
+3.2、协同采购、运维团队优化供应链效率，确保硬件供应稳定性和成本竞争力
+
+4、测试体系与质量保障
+4.1、 建立完善的服务器硬件测试体系，包括性能、稳定性、兼容性、可靠性等全方位测试
+4.2、推动测试流程自动化和工具化，提升测试效率和质量
+4.3、制定硬件质量标准，确保批量部署前的质量校验
+
+5、知识管理与技术输出
+5.1、 组织编写技术白皮书、选型手册、测试规范等技术文档
+5.2、负责团队技术分享和对外技术交流，提升团队和公司技术影响力",https://hr.163.com/api/hr163/position/query?id=73830,,,,,,,,,
+R013,钟洋,tencent,1980938696614109184,腾讯会议-iOS 研发工程师,西安,技术,"1.负责腾讯会议iOS客户端功能开发、性能优化工作，提升用户体验及稳定性；
+2.参与移动端架构设计，推动模块化开发与工程效能提升；
+3.负责项目重点、难点的技术攻坚以及新技术预研等。","1.本科及以上学历，有扎实的计算机学科基础，熟悉常见的数据结构和算法；
+2.3年以上iOS平台开发经验, 熟练使用各种系统框架，熟练掌握Objective-C，熟练使用常用算法和数据结构；
+3.熟悉 TCP/IP、HTTP、UDP 等网络协议、性能调优（内存/启动/耗时等）；
+4.注：此岗位为腾讯集团旗下子公司编制岗位。",http://careers.tencent.com/jobdesc.html?postId=1980938696614109184,,,,,,,,,
+R017,钟洋,jd,227868,测试开发（具身）,北京市,研发类,"岗位职责
+1、分析测试问题并归因，流转问题并推动修复，随版本验证问题
+2、梳理算法系统架构，明确上下游责任边界，为专项测试方案提供有效输入
+3、跟踪版本缺陷数据、问题遗留率、回归通过率，定期输出质量报告；","任职要求
+1、本科及以上学历，3年以上系统研发/测试开发/质量相关经验；
+2、熟悉软件版本迭代流程、灰度发布、质量门禁、缺陷管理体系；
+3、具备机器人/智驾/嵌入式设备版本迭代、多组件合版本测试经验优先；
+4、细心严谨，具备跨团队协同、版本风险把控能力。
+符合京东价值观：客户为先、创新、拼搏、担当、感恩、诚信。",https://zhaopin.jd.com/web/job/job_info_list/3?requirementId=227868,,,,,,,,,
+R021,钟洋,jd,222116,地图搜索算法工程师,北京市,研发类,"1. 负责地图场景搜索推荐引擎构建与开发。
+2. 负责地图场景文本分类、命名实体识别、文本相似度等NLP模块开发。
+3. 负责地图场景搜索、推荐场景排序优化。
+4. 负责地图场景大模型智能搜索开发与应用。
+5. 跟踪大模型、机器学习、数据挖掘等方向的前沿算法，承担技术框架建设和落地实施优化。","（必选）计算机相关专业硕士及以上学历，有3年以上搜索/NLP/大模型相关实际落地经验
+（必选）对常见搜索、推荐、NLP相关算法有较为深入理解与落地经验
+（必选）有大数据处理经验，熟悉Hadoop/Hive/Spark/flink等大数据平台熟悉并有使用经验
+（必选）掌握常见深度学习框架，如pytorch/tensorflow等；
+（必选）熟练掌握C++/JAVA/Python任意一种开发语言
+（可选）从事过地图相关搜索推荐服务算法工作，例如POI搜索/输入提示/地理编码等。
+（可选）从事过地图相关文本理解相关工作，例如地址/POI的分类/相关性/聚合融合等
+
+符合京东价值观：客户为先、创新、拼搏、担当、感恩、诚信。",https://zhaopin.jd.com/web/job/job_info_list/3?requirementId=222116,,,,,,,,,
+R025,钟洋,tencent,1955829491829985280,大模型推理后台开发工程师（深圳/北京/上海/杭州）,深圳,技术,"1.负责设计与演进业界领先的大模型在线推理平台，构建支撑亿级日调用量的高性能、高可用、高扩展的服务体系，为公司AI业务提供坚实的推理能力基座；
+2.负责设计高性能推理服务架构，结合推理引擎与底层硬件的核心特性，优化动态调度、资源管理等核心后台策略，实现服务性能与成本效益的最优化；
+3.负责研发标准化的推理服务框架与配套工具链，打通从模型研发、性能优化到线上部署的全链路流程，提升推理服务工程化落地效率；
+4.负责构建平台的高可用架构与可观测性体系，落地故障容灾、限流熔断等核心能力，为容量规划、应急响应提供数据与技术支撑，保障服务的可靠性。","1.具备扎实的后端研发功底，熟练掌握 Golang/C++/Python 至少一门语言，对Linux环境下的分布式系统开发与挑战有深刻理解，具备复杂业务系统的设计与落地经验；
+2.具备解决大规模推理服务技术挑战的实践经验，尤其在状态感知的负载均衡、分布式推理的服务编排、长上下文管理或推理服务框架治理等方向有系统设计能力；
+3.具备出色的系统性思考和问题解决能力，能够从性能、成本、稳定性的全局视角进行技术选型与架构决策；
+4.具备以下一项或多项经验者优先：
+1).有AI推理平台核心模块的设计与研发经验；
+2).具备vLLM等主流推理框架的服务集成与性能调优经验，并深入理解其架构原理；
+3).熟悉推理请求调度机制，并具备复杂场景（文本/多模态/流式）的服务设计经验；
+4).有大规模GPU推理集群治理、可观测性体系的实践经验。",http://careers.tencent.com/jobdesc.html?postId=1955829491829985280,,,,,,,,,
+R029,钟洋,jd,228013,软件开发,北京市,研发类,"1. 设计高并发营销&用增系统架构，支撑 券/促/价、选品圈人、预算管控、活动招商、互动游戏、拉新复购、SEO&GEO 等核心业务场景落地；
+2. 分析国际电商增长需求，协同团队设计技术驱动增长方案，引入高并发与一致性领域前沿技术实践；
+3. 制定系统稳定性保障方案，通过监控告警与性能调优提升系统可用性与扩展性，快速线上问题定位排障；
+4. 灵活运用AI技能在自我提效、需求交付、架构升级、业务支撑方面；
+5. 总结架构实践经验，形成可复用的技术规范，通过文档沉淀与分享提升团队能力。","1. 具备高并发营销系统架构设计能力，能为优惠、券、价格等核心场景设计支撑百万级QPS的高吞吐架构，并运用AI及大模型辅助方案设计；
+2. 具备系统稳定性保障与架构缺陷诊断能力，能搭建监控告警体系，从复杂故障中定位底层缺陷并制定根治方案，持续提升系统可用性；
+3. 具备技术洞察与归因能力，能在高并发瓶颈中穿透表象定位架构缺陷，权衡容量、一致性与成本形成根治策略，并主动研究国际电商增长与高并发一致性最佳实践；
+4. 有技术驱动国际电商增长使命感，长期投入高并发系统建设，以创造稳定业务价值为目标，视野开阔，在跨国协作中能果断决策、敢想敢干；
+5. 符合京东价值观：客户为先、创新、拼搏、担当、感恩、诚信。",https://zhaopin.jd.com/web/job/job_info_list/3?requirementId=228013,,,,,,,,,
+R033,钟洋,jd,225242,大模型算法工程师,北京市,研发类,"1. 主导算法方案调研与设计，将多场景需求转化为可行技术方案；
+2. 统筹核心算法模块开发，推动能力标准化与产品化以支撑规模交付；
+3. 建立算法效果评估与迭代机制，通过数据反馈持续优化性能与任务完成率；
+4. 负责算法数据体系建设与推理性能优化，保障运行稳定性并沉淀质量保障方案；
+5. 总结算法开发经验形成知识沉淀，指导团队提升技术能力。","1. 具备医疗AI推理与Agent执行底层的系统性能优化经验，主导过推理执行引擎的整体优化，熟悉多模型串联下的延迟、成本与GPU利用率提升；
+2. 拥有AI推理系统架构经验，负责过Agent执行链路与训推协同设计，能从端到端视角统筹调度、缓存与通信环节，提升算力有效利用率；
+3. 能够建立算法效果的评估与持续迭代机制，通过数据反馈与评测分析优化算法性能，并具备问题洞察能力，从数据中识别根因并调整技术方案；
+4. 以推动医疗AI规模应用为目标，长期投入核心算法能力建设，在算法研发中坚持高标准质量要求，以严谨实验示范带动团队突破性能上限；
+5. 符合京东价值观：客户为先、创新、拼搏、担当、感恩、诚信。",https://zhaopin.jd.com/web/job/job_info_list/3?requirementId=225242,,,,,,,,,
+R037,钟洋,meituan,4896683041,小象超市—水果统采专家,北京市；上海市；深圳市,采购,"1.负责水果类商品的招商采购工作，包括市场调研、供应商筛选、谈判合作及合同签订等；
+2.负责建立和维护供应商关系，保证供应商的稳定供货，并不断优化供应商体系，提升供应链效率；
+3.负责采购成本的控制，制定合理的采购价格，确保公司的采购成本在合理范围内；
+4.协助解决采购过程中的问题和纠纷，保证采购工作的顺利进行；","1.大学专科及以上学历，专业不限，有供应链管理或相关领域背景优先；
+2.具备3年以上水果类商品的招商采购经验，熟悉水果市场和供应链管理流程；
+3.具备较强的市场分析和数据处理能力，能够准确把握市场需求和价格趋势；
+4.具备良好的供应商管理和谈判能力，能够与供应商建立互信合作的关系；
+5.具备良好的团队合作精神和沟通能力，能够与内外部团队有效协作，推动项目的顺利进行；
+6.具备较强的问题解决能力，能够应对采购过程中的各种挑战。
+7.掌握基本的AI工具，使用工具提升工作流程效率",https://zhaopin.meituan.com/web/position/detail?jobUnionId=4896683041&jobShareType=1,,,,,,,,,
+R041,钟洋,meituan,3008237497,Keeta技术-大模型算法工程师/专家,北京市,算法,"1. 在国际化场景下，负责 Keeta 智能客服、智能审核、智能判责等方向的算法建设，以及对应基座模型的后训练（SFT/RLHF/DPO 等）；
+2. 运用大模型、Agent、多模态及传统机器学习等算法能力，解决生成式 AI 在业务落地的关键问题，满足多语言、多模态的复杂业务场景需求，持续提升智能化覆盖率与业务运转效率；
+3. 紧跟业界大模型前沿进展，深入分析新模型结构与技术范式，并快速转化为业务可用的算法能力；
+4. 从业务需求中提炼通用、模块化的算法能力，加速算法迭代，提升 Keeta 开国、开城的效率；
+5. 积极将 AI 辅助工具（如 Copilot、AI 实验分析工具）融入日常研发流程，推动团队以 AI 协作方式提升模型迭代效率。","1. 数学、统计、运筹学、计算机或相关专业硕士及以上学历，3年以上相关工作经验；
+2. 在大模型、多模态、数据挖掘或传统深度学习领域具备独立负责项目的经验（有智能客服、审核、判责、外呼等方向经验更佳），并能在复杂业务场景中进行合理的算法选择与优化；
+3. 熟悉主流大模型，掌握 SFT、RLHF、RAG 等技术；精通 Python、Java 等编程语言，熟悉 TensorFlow、PyTorch 等常用机器学习框架；具备 AI 辅助工程开发的实践经验，能利用 Copilot、AI 实验分析等工具加速模型迭代与评估，以 AI 协作方式提升研发效率；
+4. 具备敏锐的业务洞察力和创新精神，对挑战性问题充满热情，能够将理论与实践相结合，主动学习并适应快速发展的业务环境；
+5. 良好的英语读写能力为加分项，能够与国际团队进行有效沟通。",https://zhaopin.meituan.com/web/position/detail?jobUnionId=3008237497&jobShareType=1,,,,,,,,,
+R045,钟洋,netease,77037,U3D客户端开发-GamePlay,上海市,游戏程序,"1.使用Unity引擎和C#语言进行功能开发；
+2.对游戏内核心玩法模块进行设计和开发；
+3.针对玩法中的疑难问题进行解决和性能优化；
+4.满足策划和美术需求，开发玩法配套的编辑器工具。","1.计算机本科及以上学历，五年及以上工作经验;
+2.热爱游戏行业，在游戏行业从业多年；
+3.对技术有热情，有较强的责任心、自驱力和学习能力；
+4.有过多种不同类型游戏GamePlay开发经验。",https://hr.163.com/api/hr163/position/query?id=77037,,,,,,,,,
+R049,钟洋,meituan,3316002808,无人车业务部-自动驾驶决策规划算法工程师,深圳市,算法,负责提升自动驾驶决策规划能力，结合自动车在实际场景中遇到的问题，开发安全、高效、拟人的行驶策略算法。包括场景理解、交互决策、运动规划等工作。,"'- 扎实的工程经验和计算机算法基础，包括算法、数据结构、复杂度分析等； 
+- 良好的C++语言基础； 
+- 良好的英语基础、沟通表达和团队合作能力；",https://zhaopin.meituan.com/web/position/detail?jobUnionId=3316002808&jobShareType=1,,,,,,,,,
+R053,钟洋,tencent,2092893584964628480,AI infra规划架构师,深圳,技术,1.负责公司整体AI平台架构设计和AI工程化技术。通过AI基础设施和软硬件协同优化来提升公司大模型训练和推理的效率。负责前沿异构计算芯片、大模型推理优化、大规模训练的技术演进跟踪和落地。,"1.2年以上相关开发经验，熟悉Go/C++/Python/Java等至少两门语言；
+2.有TensorFlow、Pytorch使用或者优化经验，有机器学习平台开发经验优先；
+3.了解GPU、CUDA、神经网络、RAG等技术，有大模型分布式训练和推理优化经验优先；
+4.对AI底层硬软件基础设施，AI工程化和大模型推理优化感兴趣。",http://careers.tencent.com/jobdesc.html?postId=2092893584964628480,,,,,,,,,
+R057,钟洋,tencent,2114963351808425984,腾讯安全-内容风控合规运营工程师,深圳,,"1.主要职责负责腾讯云上多类业务的安全合规工作，包括理解业务并针对性制定合规策略；
+2.善于合规类违规场景挖掘特征，运用AI与大模型技术辅助设计高效的检测与打击方案；
+3.结合相关政策要求及业务需求，探索AIGC、智能体（Agent）等技术在自动化风险识别与处置流程中的落地应用；
+4.提供安全运营支持、协调推进跨团队项目，熟练掌握AI能对安全事件进行分析及解决；
+5.通过培训/知识库/流程优化等手段，助力业务提升合规能力，沉淀AI驱动的安全运营实践与方法论。","1.熟悉网络安全和web安全相关技术与原理，具备违规识别/安全检测/黑灰产对抗等方面经验；
+2.较强的逻辑思维及数据分析能力，具备出色的需求分析及安全模型构建能力；
+3.具备复杂项目的管理推动相关工作经验，自驱力强；优秀的创造力、逻辑思维与系统分析能力；
+4.善于和他人合作，突出的文字组织能力和沟通能力，富有集体荣誉感。",http://careers.tencent.com/jobdesc.html?postId=2114963351808425984,,,,,,,,,
+R061,钟洋,netease,79036,游戏图形算法工程师（实习生）,杭州市,人工智能,"1. 参与游戏角色服装自动化生产相关专项研究，探索针对静态服装模型的自动骨架生成、骨骼绑定与蒙皮权重生成等算法；
+2. 研究静态服装模型的物理代理网格（Simulation / Proxy Mesh）自动生成技术，包括网格简化、拓扑处理、几何特征提取以及原始模型与代理模型之间的数据映射；
+3. 调研并复现计算机图形学、几何处理、角色绑定、蒙皮、布料模拟等相关领域的前沿论文与工业界方案，并结合实际游戏资产进行效果验证；
+4. 设计相关算法的评估方法和实验流程，从绑定质量、形变效果、泛化能力、性能等角度进行分析与优化；
+5. 将验证有效的算法开发为原型工具，并配合团队推动其在实际游戏美术生产流程中的落地。","• 计算机、软件工程、计算机图形学、数学或相关专业，本科在读及以上学历；
+• 扎实的计算机基础知识，熟悉常用数据结构与算法；
+• 熟悉 C/C++ 或 Python，能够独立完成算法原型开发与实验验证；
+• 对三维计算机图形学有基本了解，理解 Mesh、Skeleton、Skinning、Transform 等基本概念；
+• 具备较强的论文阅读、资料检索与技术调研能力，能够快速理解并复现新的算法方案；
+• 良好的逻辑分析能力，以及强烈的发现问题和解决问题的意愿；
+• 强烈的求知欲和与之相适应的学习能力；
+• 良好的沟通能力，能够清晰、准确地向团队成员表达自己的思路、实验结果与结论。
+
+具备以下条件尤佳，但不是必须：
+• 熟悉计算机图形学、几何处理（Geometry Processing）、角色动画、骨骼绑定或蒙皮相关技术；
+• 了解 Linear Blend Skinning、Dual Quaternion Skinning、Rigging、Skin Weight Transfer 等相关算法；
+• 有三维 Mesh 处理经验，了解网格简化、重拓扑、参数化、最近点查询、Signed Distance Field 等相关算法；
+• 了解布料模拟、碰撞代理网格或游戏角色服装制作流程；
+• 熟悉 Unreal Engine、Unity、Blender、Maya 等游戏引擎或 DCC 工具中的一种或多种；
+• 有 SIGGRAPH、SIGGRAPH Asia、SCA、CVPR 等计算机图形学 / 视觉方向论文阅读或复现经验；
+• 接触过深度学习、图神经网络、3D Learning 等方向，并对其在自动 Rigging、Skinning 或几何生成中的应用感兴趣；
+• 有相关课程项目、论文、开源项目、比赛经历或个人 Demo。",https://hr.163.com/api/hr163/position/query?id=79036,,,,,,,,,
+R065,钟洋,jd,227047,请求调度算法工程师,北京市,研发类,"团队介绍：
+我们是京东云事业部AI Infra团队，致力于前沿的大模型技术创新与应用。我们专注于研发业界领先的大模型算法，构建极致高效的大模型训练与推理平台，提供高吞吐高可用、低成本低延迟的大模型服务。我们的核心使命是高效支持和驱动京东集团内外部的大模型业务生态及智能体应用，涵盖业界主流开源模型和京东自研模型的训练与推理服务。我们团队秉承技术驱动、创新为本的理念，为每一位成员提供广阔的成长空间和富有挑战性的项目。
+
+1. 设计并落地调度策略，保障SLO/QoS与多租户隔离；
+2. 统筹调度体系架构，集成优先级调度、缓存感知与负载均衡；
+3. 协调调度层与底层引擎，设计联动机制确保策略稳定生效；
+4. 建立算法评估与监控机制，基于数据反馈持续优化迭代；
+5. 总结调度领域方法论，牵引技术方向长期演进。","1. 具备大规模分布式系统调度与资源管理的全局架构设计经验，熟悉多租户隔离及性能保障体系建设；
+2. 具备调度体系架构设计能力，能够统筹SLO/QoS保障、优先级调度、缓存感知与负载均衡，形成支撑多租户隔离的完整调度方案；
+3. 具备引擎协同调优能力，能梳理调度层与底层引擎的联动机制，确保策略在真实环境中稳定生效并持续优化；
+4. 具备问题本质洞察能力，能从系统性能波动中定位瓶颈根因，提炼可量化的算法优化问题；
+5. 具备策略迭代创新能力，能基于线上数据反馈持续识别薄弱环节，推动算法方案在真实场景中验证与完善；
+6. 符合京东价值观：客户为先、创新、拼搏、担当、感恩、诚信。",https://zhaopin.jd.com/web/job/job_info_list/3?requirementId=227047,,,,,,,,,
+R069,钟洋,meituan,4773392460,Key Account Team Lead,利雅得,销售,"As the Key Account Management Lead, you will be responsible for leading and guiding the key account management team in building and maintaining strong, long-lasting relationships with our key partners. You will oversee the development of key account plans, negotiate commercial terms, and enhance their performance on our platform through exceptional merchants services.
+
+Job Descriptions:
+1. Business Development and Negotiation: Lead team to build and strengthen relationships with key partners through strategic engagement and negotiation of mutually beneficial agreements; Utilize exceptional communication skills to interact effectively with senior executives, understanding their needs and aligning our services to their strategic goals.
+2. Key Account Planning and Execution: Develop and implement a comprehensive key account management strategy that aligns with both Keeta's business goals and partners' objectives; Allocate resources effectively to support strategic initiatives and maximize ROI for both the company and our partners; Regularly assess partner performance to optimize their success on our platform through data analysis.
+3. Leadership and Team Management: Lead the key account team by setting clear objectives, providing guidance, and offering professional development opportunities; Define and track key performance indicators (KPIs) for the key account managers to measure success and drive team performances; Foster a culture of excellence and accountability within the team, ensuring all members are equipped to meet and exceed their goals.
+4. Cross-functional Collaboration: Collaborate closely with operations, product managers, marketing, customer service, and finance teams to deliver a cohesive and superior service to brand partners.
+
+作为大客户团队负责人，领导和指导大客户团队，建立和维护与我们重点餐饮品牌合作伙伴的关系，并通过优质的商家服务为双方带来持续增长。
+职位描述：
+1、商务合作和谈判：领导团队与重点餐饮品牌建立共赢的战略合作关系；能够有效地与餐饮品牌的高级管理层互动，了解他们的需求，并使我们的服务与他们的战略目标一致。
+2、大客户运营策略规划与执行：制定与公司业务目标和品牌合作伙伴目标一致的大客户发展策略；能够有效分配资源以支持策略达成，并为公司及合作伙伴创造最大化的收益；通过数据分析定期评估业绩表现，不断优化品牌运营策略并驱动他们在平台上获得增长和收入。
+3、大客户团队管理：为大客户经理设定明确的目标和发展机会；定义并跟踪大客户经理的关键绩效指标，有效衡量团队的绩效表现并推动达成更好的结果；培养追求卓越的团队，提供有效指导，确保所有成员都有能力达成目标并超出预期。
+4、跨部门协作：与运营、产品、营销、客服和财务团队紧密合作，共同为品牌合作伙伴提供优质的服务。","Requirements:
+1.Key Account Management Experience: 5+ years of experience in key account management, with proven track record of engaging directly with senior brand executives (CXO/regional leadership) and closing win-win commercial agreements. Background in F&B, quick commerce, or local lifestyle services is a plus.
+2.Strategic Planning & Data-Driven Execution: Able to develop and execute key account strategies, assess partner performance through data analysis, allocate resources effectively, and drive sustained growth and revenue for both the company and its partners — not just relationship maintenance, but running it like a business.
+3.Leadership: Solid people management experience — setting clear objectives, building KPI frameworks, and coaching team members to meet and exceed their goals.
+4.Cross-Functional Collaboration: Excellent communication and coordination skills, working closely with operations, product, marketing, customer service, and finance to deliver an integrated service for brand partners.
+5.Language & Cross-Cultural Adaptability: English fluency; open-minded, adaptable to a multicultural environment. Prior cross-cultural work experience preferred.
+
+1、大客户管理经验：5年以上大客户/重点品牌客户管理经验，能独立主导商务谈判并落地共赢合作条款；有餐饮、即时零售或本地生活行业经验者优先。
+2、策略规划与数据驱动：具备大客户策略的规划与执行能力，能基于数据分析评估客户表现、优化资源分配，持续驱动品牌在平台的增长与收益；既懂“维护关系”，也懂“经营生意”。
+3、团队管理能力：有带团队经验，擅长目标设定、KPI体系搭建与人员辅导发展，能激发团队追求卓越、达成并超出预期。
+4、跨部门协同：具备优秀的沟通协调能力，能与运营、产品、营销、客服、财务等多方紧密协作，为客户交付整合型服务。
+5、语言与跨文化适应：英语流利；心态开放、适应多元文化环境，有海外或跨文化工作背景者优先。",https://zhaopin.meituan.com/web/position/detail?jobUnionId=4773392460&jobShareType=1,,,,,,,,,
+R073,钟洋,tencent,2082773271266373632,"Lead Game Development Expert, AI-Asset & Animation Production",伦敦,技术,"About the Hiring Team
+Tencent Overseas IT has the mission to empower Tencent’s rapid global growth with future ready, global IT platforms, applications and services. We are chartered to lead the Overseas IT strategy, architecture, roadmap and execution. Satisfying our internal/external customers and becoming a world class global IT team are our top aspirations.
+
+What the Role Entails
+We are looking for a senior game development expert with deep AAA production experience to strengthen co-development and technical partnership between Tencent and its overseas investment and partner studios.
+The successful candidate will bring a strong technical art and animation background, with a particular focus on asset production and animation workflows. Instead of covering the full breadth of art disciplines, this role concentrates on AI-enabled asset creation, asset performance optimisation, asset visual fidelity and on the animation side skeleton design, rigging and physics-based animation.Participate in co-development projects between Tencent and its overseas investment and partner studios, providing senior expertise in AI-enabled asset production, asset performance optimisation, asset visual quality, skeleton design, rigging and physics-based animation.
+Make AI-driven asset and animation improvement a central pillar of technical collaboration. Identify concrete opportunities across the full asset lifecycle (modelling, texturing, materials, LODs, performance profiling) and animation disciplines (skeleton generation, skinning, control rigs, cloth, hair, rigid-body dynamics and ragdoll setups).
+Lead or contribute to proof-of-concept projects that integrate AI tools with existing asset authoring tools, animation rigging environments, physics engines, and Unreal Engine or equivalent game engines.
+Evaluate the suitability, feasibility and expected value of AI solutions for asset and animation challenges. Define measurable metrics covering asset creation time, memory/performance budgets, visual fidelity, rigging speed, animation quality, physics stability and overall pipeline scalability.
+Work closely with Art Directors, Technical Artists, Animators, Riggers, Character Artists, Environment Artists, Engineers, Producers and AI specialists to translate creative and production requirements into practical, measurable solutions focused on assets and animation.
+Drive the transition of successful AI experiments into daily production workflows. Collect user feedback, refine asset and animation pipelines, and document repeatable implementation approaches for asset generation, optimisation, rigging automation and physics setup.
+Establish human-review and quality-control mechanisms for AI-assisted asset and animation workflows, ensuring visual consistency, animation fidelity, physical plausibility, performance targets and intellectual property/data security are respected.
+Lead technical investigations and solution designs for complex asset production challenges (e.g., automated LOD generation, material and texture optimisation, shader performance) and animation challenges (e.g., auto-rigging, physics-aware motion, real-time cloth simulation).
+Bridge overseas studio requirements with Tencent’s internal AI capabilities, asset platforms, animation technology stacks and subject-matter experts.
+Document reusable AI use cases, asset pipeline standards, rigging and physics best practices, performance guidelines and evaluation methods. Share knowledge through workshops, technical reviews and project retrospectives.
+Monitor trends in generative AI, neural rendering, procedural content generation, machine learning for deformation and physics, digital humans and real-time graphics, assessing their practical value for AAA asset and animation production.
+
+Who We Look For
+Bachelor’s degree or above in Computer Graphics, Digital Media, Game Development, Art and Design, Animation, Software Engineering or a related discipline. Equivalent professional experience will also be considered.
+At least 8 years of professional experience in technical art, animation technology or a closely related discipline, with significant exposure to AAA asset and animation pipelines.
+Experience operating as a Senior Technical Artist, Lead Technical Artist, Technical Art Director, Animation Pipeline Lead, Rigging Lead or equivalent senior role with a clear focus on assets and/or animation.
+Proven development experience on a recognised AAA game project, including at least one shipped AAA title where you were directly responsible for asset optimisation, rigging, or physics-animation workflows.
+Strong understanding of the complete AAA asset and animation lifecycle, from initial modelling and rigging, through version control and validation, to engine integration, performance profiling and runtime optimisation.
+Strong interest in generative AI, machine learning and intelligent automation, especially as applied to asset generation, asset optimisation, auto-rigging, motion synthesis, deformation prediction and physics simulation.
+Ability to identify high-value AI opportunities rooted in real asset and animation production challenges and progress them through proof-of-concept, workflow design, tool integration and production adoption.
+Strong experience with Unreal Engine or another major game engine, including real-time rendering, asset management, animation blueprints, physics assets and cross-platform performance constraints.
+Proficiency in Blender or Maya; working knowledge of Houdini is a plus.
+Experience with tools development or workflow automation using Python, C++, Blueprint or equivalent, particularly for asset processing, rigging automation or physics pipeline tools.
+Strong problem-solving, solution design and stakeholder-management skills, with the ability to balance asset quality, animation expressiveness, engineering feasibility and production efficiency.
+Excellent English communication skills, able to lead technical discussions, conduct solution reviews, prepare documentation and collaborate effectively in an international environment.
+Willingness to work across regions and time zones and to travel to partner studios in Europe or other locations when required.
+
+Deep expertise in several of the following areas:
+​​(1) AAA asset production pipelines (characters, environments, props) with a strong emphasis on performance optimisation, memory budgets, LOD strategies and visual consistency.
+(2) Asset visual quality and efficiency: material authoring, texture optimisation, shading models, draw call management and cross-platform asset validation.
+(3) Skeleton design and character/creature rigging: hierarchical structures, joint placement, modular rig systems, and auto-rigging methods.
+(4) Skinning and deformation: linear blend skinning, dual quaternion skinning, corrective blendshapes, muscle systems and deformation quality control.
+(5) Physics-based animation: cloth, hair, rigid-body dynamics, ragdoll setups, secondary motion, and real-time physics constraints in engine.
+
+Equal Employment Opportunity at Tencent
+As an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.
+Work Location: United Kingdom-London",岗位要求详情请见上方岗位职责内说明,https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/United-Kingdom-London/Senior-Game-Development-Expert--AI-Asset---Animation-Production_R107867,,,,,,,,,
+R077,钟洋,tencent,2112851436600733696,LLM & Agent Research Intern 108285,伦敦,技术,"Business Unit
+LIGHTSPEED STUDIOS is made up of passionate players who advance the art & science of game development through great stories, great gameplay, and advanced technology. We are focused on bringing next generation experiences to gamers who want to enjoy them anywhere, anytime, across multiple genres and devices.
+
+About the Hiring Team
+Lightspeed Tech Center is a R&D department under Lightspeed Studios which develop PUBG Mobile and other high-quality games. Our Tech Center leads the research, exploration, and discovery of innovative technologies and provides technical services for all games during all phases of life cycle, including engine, audio, QA, AI, next generation game, technical cooperation, etc.
+
+What the Role Entails
+LightSpeed Studios is one of the world’s most innovative and successful game developers. With team across China, United States, Singapore, Canada, United Kingdom, France, Japan, South Korea, New Zealand, and United Arab Emirates. We are expanding to more countries.
+Founded in 2008, LightSpeed Studios has created over 50 games across multiple platforms and genres for over 4 billion registered users. It is the co-developer of worldwide hits PUBG MOBILE, Apex Legends Mobile, and League of Legends: Wild Rift (Chinese Version).1. Drive and contribute to cutting-edge research projects in LLM/Agent/NLP.
+2. Develop benchmarks and baselines using publicly available datasets.
+3. Train large language models (LLMs) on innovative, practical tasks.
+4. Publish research findings at leading NLP/ML/AI conferences and in top journals.
+
+Who We Look For
+1. Currently in the PhD degree in NLP, Machine Learning, or a related area, or recently submitted the thesis. Candidates who have completed a Master's degree and have received a PhD offer in a relevant field will also be considered.
+2. At least one publication in a top-tier NLP/ML conference or journal (e.g., ACL, NAACL, EMNLP, EACL, NeurIPS, ICLR, ICML).
+3. Hands-on experience with Python and deep learning libraries, especially PyTorch, Hugging Face, and Transformers.
+4. Experience in one or more of the following areas: supervised fine-tuning of LLMs, LLM self-learning, LLM efficiency, LLM-based AI agents, or LLM applications in gaming, reasoning, or mathematical tasks.
+5. Available for a 6 months full-time internship.
+
+Equal Employment Opportunity at Tencent
+As an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.
+Work Location: United Kingdom-London",岗位要求详情请见上方岗位职责内说明,https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/United-Kingdom-London/LLM---Agent-Research-Intern_R108285,,,,,,,,,
+R081,钟洋,jd,224216,AI infra推理引擎专家,北京市,研发类,"1. 主导高性能推理解决方案的架构设计与技术规划，确保支撑业务目标达成；
+2. 优化大模型多模态生成场景的推理引擎，通过算子与编译优化实现低延迟高吞吐部署；
+3. 提升CTR场景分布式推理框架性能，通过GPU算子与图优化增强大规模稀疏模型服务效率；
+4. 推进端侧模型轻量化部署，运用量化、蒸馏等技术实现资源受限环境的高效运行；
+5. 跟踪前沿推理技术并主导攻关，推动性能与成本效率的持续突破。","1. 具备大模型多模态、CTR及端侧场景的推理引擎性能优化能力，能主导低延迟高吞吐方案设计；
+2. 能够运用模型量化、蒸馏、压缩及端上编译优化等方法，实现资源受限环境下端侧模型的高效部署与运行；
+3. 具备系统化问题诊断能力，能从复杂性能瓶颈中定位关键缺陷，在多重约束下形成最优技术路线；
+4. 具备前沿技术探索与创新能力，能跟踪推理加速进展，主导关键技术攻关或开源项目，推动性能与成本效率突破；
+5. 对推理优化有极致追求，致力于在性能与成本效率上做到行业领先，以推动业务增长和团队技术进步为己任；
+6. 严于律己、以身作则、挑战自我，在技术攻关中坚持高标准，持续挑战性能极限并推动团队突破；
+7. 符合京东价值观：客户为先、创新、拼搏、担当、感恩、诚信。",https://zhaopin.jd.com/web/job/job_info_list/3?requirementId=224216,,,,,,,,,
+R085,钟洋,tencent,2120809482392092672,混元AI平台SRE工程师（深圳/北京）,深圳,技术,"1.负责AI 产品/平台的日常运行保障、服务监控、故障处理、发布支持和稳定性治理；
+2.负责AI产品/平台可观测性体系建设，包括服务指标、接口调用、模型调用、工具调用、任务 Trace、日志、告警和运行看板；
+3.负责API模型调用与LLMOps运维，包括模型接口状态、调用延迟、Token 消耗、失败率、限流、模型切换、调用成本和质量变化监控；
+4.负责平台服务发布、灰度、回滚和配置变更管理，保障智能体、工具、模型、Prompt、知识库和工作流版本变更可追溯、可回退；
+5.负责平台服务故障诊断和问题闭环，定位模型、工具、数据、知识、记忆、权限、接口、配置和系统资源等问题根因；
+6.负责建设自动化运维和智能化运维能力，包括自动巡检、异常检测、告警聚合、根因分析、自动恢复、运行报告和运维知识库沉淀；
+7.负责与平台服务开发、算法、数据、产品运营和业务团队协同，推动高频问题修复、平台稳定性优化和运维能力持续演进。","1.本科及以上学历，并取得相应学位，计算机及相关专业优先；
+2.3年以上运维/SRE/基础架构经验，其中1年以上AI产品、大模型MaaS服务生产环境运维或支持经验；
+3.熟悉 Linux 操作系统原理，具备扎实的网络、存储、系统调优与分布式系统基础；
+4.熟练掌握至少一种编程语言（Python /Go优先），具备自动化平台、运维工具以及AICoding 工具开发经验；
+5.熟悉 AI产品、MaaS、LLMOps/ MLOps 相关技术栈，理解模型服务链路与推理架构；
+6.熟悉 Kubernetes、Docker、微服务架构及云原生技术体系，具备大规模容器平台使用或运维经验；
+7.具备较强的性能分析、容量规划与故障排查能力，能够在复杂场景下快速定位并解决系统问题；
+8.责任心强，具备优秀的跨团队协作与沟通能力，能够推动架构、平台、算法与业务团队高效协同。",http://careers.tencent.com/jobdesc.html?postId=2120809482392092672,,,,,,,,,
+R089,钟洋,meituan,4279128271,渠道经理（景点游玩方向）,太原市；沈阳市；郑州市；武汉市；长沙市,销售,"1. 精准招商与生态构建：根据业务战略与区域供需缺口，制定服务商招募画像与拓新策略；负责寻找、沟通、引入具备强景区客情关系、丰富行业资源或强代运营能力的高质量服务商；
+2. 深度赋能与过程运营：为入驻服务商提供系统化的运营培训与落地方案，对其业绩负责，过程中盯紧服务商核心关键动作的落地，形成可复制的SOP并向全国推广；
+3. 政策落地与激励管理：推进平台服务商激励政策在负责区域的落地，确保“以利驱动，导向结果”，监控大盘数据，针对尾部服务商进行诊断纠偏或清退。","1. 3年以上互联网OTA旅游、本地生活等行业的渠道管理、服务商运营经验；有酒旅门票相关背景者优先。
+2. 出色的人际沟通能力、团队协作精神与团队建设能力；
+3. 有强大的自驱力和执行力，渴望成功；
+3. 能接受区域内长期出差。",https://zhaopin.meituan.com/web/position/detail?jobUnionId=4279128271&jobShareType=1,,,,,,,,,
+R093,钟洋,netease,23198,资深/专家引擎开发工程师（在研新项目）,杭州市,游戏程序,"游戏引擎开发：渲染方向
+- 引擎底层功能扩展和各种维护工作；
+- 引擎渲染效率优化，CPU效率优化；
+- 引擎的性能优化，表现问题攻坚。","1、计算机相关专业本科以上学历，5年以上工作经验；
+2、良好的逻辑思维和编程习惯，协调多职能解决问题的能力
+3、有责任感，具备团队合作精神，对游戏开发充满热情
+4、有大型游戏群战、动作、物理相关优化工作经历者优先
+5、从事多年UE引擎开发工作，熟悉UE引擎底层
+6、可以基于UE引擎框架设计开发渲染管线，拥有多年的性能优化经验",https://hr.163.com/api/hr163/position/query?id=23198,,,,,,,,,
+R097,钟洋,netease,73399,游戏测试工程师（射击类）,广州市,游戏测试,"1. 对产品需求进行分析、评审，提前规避有问题需求，设计测试点、测试用例，制定详细的测试计划和测试方案并组织执行测试。
+2. 负责游戏核心功能模块的测试工作，推进测试中的问题解决，及时汇报和反馈进度风险。
+3. 使用和维护各种测试工具和测试框架，提高测试效率和测试覆盖率，推进流程优化来提升工作效率。
+4. 善于总结，能够及时沉淀自己的工作并输出文档，主动与他人进行知识经验分享。
+5. 对游戏可玩性关注，提出有效游戏玩法建议，帮助产品提升游戏品质和用户体验。","1. 本科及以上学历，2年及以上游戏测试经验；有经历过完整大型游戏项目研发上线者优先。
+2. 熟悉游戏开发及测试流程，对质量体系、流程、测试风险把控有很好的理解和应用，能针对问题给出解决方案以及推动解决。
+3. 较强的沟通协作能力。能够指导他人一起完成任务，有一定组织协调能力，抗压性强。
+4. 深入理解产品需求与技术实现原理。有很强的执行力和问题解决能力，具有良好的责任心，逻辑思维，持续学习。
+5. 掌握一门脚本语言（Lua/Python等），能编写测试脚本。",https://hr.163.com/api/hr163/position/query?id=73399,,,,,,,,,

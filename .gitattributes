@@ -31,3 +31,11 @@ warehouse/cd_policy.json -text
 
 # Preserve raw dbt console spacing and ANSI output as verification evidence.
 /reports/verification/meituan_20261129/*.dbt.txt -whitespace
+
+# Daily technical acceptance is hash-pinned by source manifests.
+/reports/verification/daily_warehouse/** -text whitespace=cr-at-eol
+/reports/verification/daily_warehouse/*.dbt.txt -whitespace
+/reports/verification/daily_warehouse/**/*.dbt.txt -whitespace
+/reports/verification/automation_20261130/** -text whitespace=cr-at-eol
+/reports/verification/automation_20261130/*.txt -whitespace
+/reports/review/manual_20261130/** -text whitespace=cr-at-eol

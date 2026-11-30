@@ -1,0 +1,356 @@
+﻿review_id,assigned_reviewer,source,source_job_id,title,locations,source_category,description,requirements,source_url,reviewer_name,reviewed_at,is_digital_core,education_required,experience_required,skills_explicitly_required,skills_preferred,evidence_quote,issue_or_disagreement
+R004,张淘然,tencent,2112372156364140544,推理框架研发工程师-国产GPU方向-深圳/北京/上海,上海,技术,"1.研发及优化大模型推理引擎、PD分离推理调度系统，提升大规模分布式推理系统的整体效率；
+2.支持主流GPU和异构AI芯片，优化大模型推理性能，打造极致性能成本优势。",1.熟练掌握C/C++、Python编程语言，具备良好的coding和调试能力； 2.熟悉主流大模型推理框架，如vllm，sglang，tensorrt-llm等，具备语言、多模态模型大规模部署和优化经验； 3.熟悉并行策略，如数据并行、流水线并行等，熟悉NVLINK、GPU RDMA通信者优先； 4.熟悉各类深度学习网络和算子底层实现细节，有实操经验优先； 5.熟悉主流开源模型及其架构特点，具备针对不同模型进行分析优化的能力优先； 6.具备GPU、AI芯片体系结构知识，熟悉芯片特性，具备系统性能分析和调优经验优先。,http://careers.tencent.com/jobdesc.html?postId=2112372156364140544,,,,,,,,,
+R008,张淘然,tencent,2056258524597628928,Game Engineer (Intern) 107485,东京,技术,"部署紹介/Business Unit
+LIGHTSPEED STUDIOS は、物語性の高いストーリー、没入感のあるゲームプレイ、最先端のテクノロジーを駆使し、ゲーム開発をアートとサイエンスの融合として追求し続けています。世界中のプレイヤー、そしてあらゆるデバイスに次世代のゲームエクスペリエンスを提供することを使命としています。
+LIGHTSPEED STUDIOS is made up of passionate players who advance the art & science of game development through great stories, great gameplay, and advanced technology. We are focused on bringing next generation experiences to gamers who want to enjoy them anywhere, anytime, across multiple genres and devices.
+
+チーム紹介/About the Hiring Team
+Lightspeed Tech Center は、PUBG モバイルを始めとする様々な高品質ゲームを手掛けた Lightspeed Studios の研究開発部門です。Tech Center は技術研究とイノベーションを牽引し、ゲーム作品にそのライフサイクルを通して、エンジン、音響、QA、AI、次世代技術、技術提携などのテクニカルサポートを提供しています。
+Lightspeed Tech Center is a R&D department under Lightspeed Studios which develop PUBG Mobile and other high-quality games. Our Tech Center leads the research, exploration, and discovery of innovative technologies and provides technical services for all games during all phases of life cycle, including engine, audio, QA, AI, next generation game, technical cooperation, etc.
+
+仕事内容/What the Role Entails
+Job Description
+- Game Feature Development: Participate in the design, development, and debugging of game client modules, implementing gameplay systems and interaction logic
+- Performance Optimization: Analyze and optimize client-side performance, addressing issues related to frame rate, memory usage, and loading times
+- Game AI: Contribute to the design and implementation of AI behaviors for NPCs, enemies, and bosses, including behavior trees and state machines
+- AI Harness Engineering: Build and iterate on the supporting framework for AI agents in games, including prompt design, tool calling, context management, evaluation pipelines, and the integration of LLMs / agents with the game runtime
+
+応募資格/Who We Look For
+Requirements
+- Currently pursuing a degree in Computer Science, Software Engineering, Game Development, or a related field (Junior year and above for undergraduates / Master's students)
+- Proficient in C++
+- Hands-on experience with Unreal Engine or Unity
+- English: Strong reading and writing skills
+- Japanese: JLPT N1 or equivalent proficiency
+- Solid foundation in data structures, algorithms, and object-oriented programming
+- Genuine passion for game development; an active gamer
+- Strong communication and teamwork skills
+Nice to Have
+- Personal or team-based game development projects (Demos / Game Jams / portfolio works)
+- Understanding of network synchronization, physics engines, and related systems
+- Experience in AI Harness / Agent framework development (e.g., prompt engineering, tool calling, agent pipeline design, LLM application evaluation)
+- Familiarity with reinforcement learning fundamentals (e.g., PPO, DQN, and other common algorithms)
+- Familiarity with mainstream LLM APIs or agent development frameworks (e.g., LangChain, LlamaIndex, AutoGen)
+- Knowledge of game AI techniques (behavior trees, GOAP, pathfinding algorithms, etc.)
+- An active GitHub profile, technical blog, or game portfolio
+- Experience with version control tools such as Git or Perforce
+
+一緒に働く魅力/Why Join Us?
+賃金
+年収額：応相談（昇給/賞与あり）
+※経験・スキル等を考慮し、当社規定により優遇します。
+※一般社員の場合、固定残業代月35時間分が含まれます。
+管理職の場合、固定残業代10時間分が含まれます。
+労働時間・休日
+就業時間 09:30 ~ 18:30　 休憩時間 60分
+フレックスタイムあり
+完全週休２日制（土日・祝日）
+有給休暇：入社初年度は、入社月により期間按分付与。在籍年数踏まえて最大22日
+年末年始休暇（12/30～1/3）
+病気休暇（有給）：12日/年（有給休暇とは別途付与）
+福利厚生
+＜各種保険＞
+健康保険 、雇用保険、 労災保険、 厚生年金保険、 総合福祉団体定期保険（GTL）
+業務災害安心総合保険（GPA）、団体長期障害所得補償保険（GLTD）
+海外旅行保険
+＜各種手当＞
+通勤手当(上限5万円/月) 、通信手当（上限1万円/月）、 自己啓発手当（上限2万円/月）、 平日に出社した場合食事補助1800円/日、 定期健診手当（上限7万5千円/年1回）
+＜支援制度・その他待遇＞
+フリードリンクコーナー 、ギフトカード（お盆、正月の2回支給、2万円/1回）
+従業員支援プログラム(EAP) 、慶弔見舞金 、永年勤続賞/休暇
+この求人広告に記載されているポリシー（給与、福利厚生、労働条件などを含むがこれに限らない）は、会社のリアルタイムポリシーに応じて調整される可能性があります。
+
+平等な雇用機会を重視するテンセント/Equal Employment Opportunity at Tencent
+テンセントは、雇用機会の均等を最重要視しています。私たちは、多様性がイノベーションを促進し、ユーザーやコミュニティに対してより良いサービスを提供する原動力になると確信しています。
+社員一人ひとりが十分なサポートを受け、自身の目標と会社の目標を共に達成できるよう、モチベーションを高められる環境づくりを大切にしています。
+As an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.
+Work Location: Japan-Tokyo-Business Tower",岗位要求详情请见上方岗位职责内说明,https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Japan-Tokyo-Business-Tower/Game-Engineer--Intern-_R107485-1,,,,,,,,,
+R012,张淘然,tencent,2110299617324351488,LLM Agent Research Intern 108250,伦敦,技术,"About the Hiring Team
+Level Infinite is Tencent’s global gaming brand. It is a global game publisher offering a comprehensive network of services for games, development teams, and studios around the world.
+We are dedicated to delivering engaging and original gaming experiences to a worldwide audience, whenever and wherever they choose to play while building a community that fosters inclusivity, connection, and accessibility. Level Infinite also provides a wide range of services and resources to our network of developers and partner studios around the world to help them unlock the true potential of their games.
+
+What the Role Entails
+We are hiring a research intern to train LLM agents that play in-game characters. The agent has to stay in persona across multi-turn dialogue, use memory and game context, and keep relationship, tone, and world rules intact. The work sits on a live role-play NPC model: supervised fine-tuning today, with preference optimization and verifiable-reward reinforcement learning as the next training stages.1. Train role-play agents with supervised fine-tuning (SFT), then post-train them with direct preference optimization (DPO) and reinforcement learning with verifiable rewards (RLVR). Iterate on persona consistency, multi-turn coherence, and instruction following.
+2. Build and curate SFT, preference, and verifiable-reward data for character dialogue, covering memory injection, relationship stage, language switching, emotion, and out-of-character resistance.
+3. Design checks that can be verified automatically, such as format, language, persona boundaries, and safety refusals, and use them both as RLVR rewards and as offline regression tests.
+4. Work with game designers and engineers to bring the agent into a live game, and keep latency, cost, and player experience within production constraints.
+
+Who We Look For
+1. Currently enrolled in a Master's or PhD program in Computer Science, NLP, Machine Learning, or a related field, or recently graduated. Available at least three days per week, with supervisor and university approval where required.
+2. Fluent English (written and spoken) and strong communication skills are required. You will work closely with game designers, engineers, and researchers across regions, and must be able to explain experiment results and trade-offs clearly.
+3. Hands-on experience with supervised fine-tuning (SFT) of LLMs, and with post-training methods including DPO and RLVR (or a closely related verifiable-reward RL method). You should be able to run the loop from data and training config through evaluation and the next iteration.
+4. Experience training or evaluating role-play or character-dialogue models, including persona consistency, multi-turn dialogue, and staying in character.
+5. Proficient in Python and PyTorch, and comfortable with the Hugging Face / Transformers training stack.
+6. Preferred: experience with LLM agents (memory, planning, or tool use), LLM applications in games, or a publication at a major NLP/ML venue (ACL, EMNLP, NAACL, NeurIPS, ICLR, ICML).
+
+Equal Employment Opportunity at Tencent
+As an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.
+Work Location: United Kingdom-London",岗位要求详情请见上方岗位职责内说明,https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/United-Kingdom-London/LLM-Agent-Research-Intern_R108250-1,,,,,,,,,
+R016,张淘然,netease,79019,游戏测试工程师（大世界/战斗/表现）,杭州市,游戏测试,"1.负责《遗忘之海》项目的重点业务质量保障工作；
+2.深度参与管线生产流程，在质量、效率、流程方面推进优化；
+3.自主识别产品及团队问题并推进迭代；
+4.负责团队内专项课题攻坚。","1. 具备扎实的计算机知识和工具开发能力，熟练掌握C++\Python；
+2. 喜爱专研，善于深入分析问题，善于学习；
+3.喜爱游戏，有海盗\航海题材游戏经验优先；
+4.有一定代码能力，能对复杂问题进行代码层面的分析和定位；
+5. 做事积极主动，执行力强，有责任感，能推动问题解决，有良好的团队精神和沟通能力；
+6.有人员管理、培养经验\有引擎功能测试经验为佳。",https://hr.163.com/api/hr163/position/query?id=79019,,,,,,,,,
+R020,张淘然,netease,73695,客户端开发工程师(大话2经典版),广州市,游戏程序,"1. 负责客户端系统模块设计与开发；
+2. 负责客户端系统迭代和性能优化；
+3. 负责客户端工具开发。","1. 本科及以上学历，3年以上游戏客户端开发经验；
+2. 熟悉C/C++，熟练使用Python优先；
+3. 熟悉游戏相关的，具备良好的算法和数学基础；
+4. 熟悉3D图形学和3d引擎知识，对至少一种游戏引擎源码有一定了解；
+5. 思维敏捷，具备独立研究并解决技术问题的能力;
+6. 熟练使用AI工具, 能有效使用AI辅助开发系统;",https://hr.163.com/api/hr163/position/query?id=73695,,,,,,,,,
+R024,张淘然,meituan,4830587877,快乐猴城市品控,杭州市,供应链,"1.根据标准完成生鲜水果蔬菜肉禽、标品等商品的验收工作，对问题商品及时与采购沟通，推进后续处理:
+2.开展对生鲜果蔬的农残药残检测检验:
+3.开展仓内存储环境检查、投线作业检查、车辆装载检查，并对不标准操作予以纠偏:
+4.客诉分析及跟进协同解决、退货数据分析及质量改善提升:
+5.品控团队成员的专业指导，门店、采购、仓配的业务培训:
+6.重点客诉商品的品质改善跟进。","1.大专及以上学历，食品相关专业:
+2.有蔬菜、水果、肉禽、蛋奶、熟食烘焙、水产相关工作经验，有生鲜仓端品控管理经验:
+3.有3年以上QA、QC工作经验（食品、零售、电商、生产等行业）；
+4.有较强的沟通协调能力、联动协同能力，能连接合作伙伴共同解决问题，推动项目。",https://zhaopin.meituan.com/web/position/detail?jobUnionId=4830587877&jobShareType=1,,,,,,,,,
+R028,张淘然,netease,79835,客户端开发实习生（在研项目）,上海市,游戏程序,"1. 参与三国题材回合制策略游戏（PC/Steam）的经营玩法开发，基于UE5宿主与自研C#引擎（ECS架构）实现对应功能。
+2. 负责经营相关游戏玩法的功能界面开发与对接，确保界面逻辑与玩法数据正确联动。
+3. 配合策划与程序团队，完成玩法需求的功能实现、调试与优化。
+4. 参与功能模块的联调测试，定位并修复开发过程中的问题。
+5. 按项目规范编写与维护相关开发文档。
+6. 完成团队安排的其他相关开发任务。","需要具备
+• 计算机或相关专业在读本科及以上。
+• 编程语言：C# 扎实（类、泛型、委托与事件、集合、LINQ），能读懂较大的 C# 工程（Unity 项目也算）；有 C++ 基础，能读懂 C++ 代码。
+• 计算机基础扎实：熟悉数据结构与算法、常用设计模式。
+• 有性能意识，会用工具定位问题：C#（GC、分配）、Web（渲染、重排、内存）、UE（帧率、Draw Call）至少熟悉一端，其余了解基本思路即可。
+• 用 UE（4 或 5）做过项目或 Demo，会看日志和调试。
+• 会用 Git。
+• 玩过三国志、文明、火焰纹章等回合制策略游戏，了解玩法和基本规则。
+• 会用 AI 编程助手，并自己读懂产出、跑测试、对结果负责。
+• 可连续实习 3 个月以上。
+
+加分项
+• 做过 UE5 C++ 开发（模块、插件等）。
+• 做过策略、模拟经营、回合制游戏或 Mod；对三国志系列有深度体验。
+• 写过前端（React / TypeScript / Vue 都行）或 Unity UGUI。
+• 了解 ECS（Arch、Unity DOTS 等）或技能 / 效果系统（GAS）的设计思路。",https://hr.163.com/api/hr163/position/query?id=79835,,,,,,,,,
+R032,张淘然,netease,61039,服务端开发（开放世界武侠项目）,杭州市,游戏程序,"职位描述
+1、负责产品服务端框架与模块的设计和开发；
+3、负责服务器相关工具开发和维护；
+4、负责深入优化服务端性能与质量，提升产品稳定性；
+5、同策划及客户端人员进行有效沟通，分析、解决各种服务端的问题；","职位要求
+1、本科及以上学历，计算机、软件工程及通信等相关专业优先；
+2、3年及以上服务端开发经验，有线上维护经验优先；
+3、熟悉C/C++/Golang任一，熟悉Python/Lua任一，熟悉常见的数据结构和算法；
+4、熟悉分布式架构，有大DAU和高承载优化经验优先；
+5、熟悉mongodb,redis相关优化优先；
+6、具备良好的团队精神和沟通能力，极强的自驱与执行力是核心要求；",https://hr.163.com/api/hr163/position/query?id=61039,,,,,,,,,
+R036,张淘然,meituan,4893025985,下沉技术-Agent工程开发,成都市,软件,"1. 负责面向下沉市场的合作商以及相关领域的 AI Agent 应用建设，围绕合作商经营提效、数据分析、资源引入和匹配等场景，提升合作商的工作效率和经营效果。
+2. 参与 AI Agent 基础框架能力建设，包括 Agent 编排、工具调用、任务规划、上下文管理、记忆机制、权限控制、工作流、人机协同、异常兜底等核心模块。
+3. 将业务的高频业务流程抽象为可复用的 Agent 能力与工具，如经营助手、数据分析助手、线索专家和业务专家等。
+4. 负责 Agent 与内部的系统和数据的集成与打通，构建更加完善的 Agent 工程体系。
+5. 建设 Agent 应用的工程化能力，包括上下文工程、工具注册发现、链路追踪和评测体系。
+6. 与业务和产品协作，完成从业务场景识别、方案设计、原型验证到上线迭代的闭环。","1. 本科及以上学历，计算机、软件工程、人工智能等相关专业优先。
+2. 熟悉 Java / Go / Python / TypeScript 中至少一种语言，具备扎实的后端或全栈开发能力。
+3. 有 B 端产品、SaaS、CRM、运营平台、工作流系统、AI 工具等业务系统建设经验。
+4. 理解 LLM 应用开发范式，熟悉 Prompt Engineering、RAG、Function Calling、Agent Workflow、工具调用等能力。
+5. 具备良好的平台化和抽象能力，能够从具体场景中沉淀通用 Agent 框架、组件和方法论。
+6. 对业务有敏感度，能够理解业务经营链路，并将复杂业务流程拆解为可自动化、可评估、可迭代的 Agent 任务。",https://zhaopin.meituan.com/web/position/detail?jobUnionId=4893025985&jobShareType=1,,,,,,,,,
+R040,张淘然,netease,57588,资深全栈开发工程师（MPC方向）,杭州市,技术,"1. 负责营销采购系统核心业务模块的设计、开发、交付与持续优化，对模块结果和线上质量负责。
+2. 面向采购申请、供应商、合同、订单、收货、发票、对账、付款等复杂业务场景，完成业务建模、流程设计及系统实现。
+3. 解决复杂业务系统中的数据一致性、接口幂等、异常补偿、性能优化及线上问题，持续提升系统稳定性和可维护性。
+4. 参与系统架构演进、老系统重构及研发效能建设，推动技术方案、Code Review和工程规范落地。
+5. 以 Java 后端开发为主，逐步承担 React 前端开发，实现前后端一体化交付。
+6. 使用 Claude Code、Cursor 等 AI 编程工具辅助需求分析、开发、测试与重构，并对最终代码质量负责。","1. 本科及以上学历，计算机相关专业优先；具备4年以上 Java 开发经验，有复杂业务系统或核心业务模块独立负责经验。
+2. Java 基础扎实，熟悉 Spring Boot / Spring Cloud，具备良好的系统设计及工程实践能力。
+3. 熟悉 MySQL 数据建模、事务、索引及 SQL 优化；熟悉 Redis、消息队列、任务调度等常用中间件。
+4. 具备较强的**复杂业务建模能力**，能够将业务流程抽象为清晰的数据模型、状态、规则、接口及异常处理机制。
+5. 具备端到端交付能力，能够独立完成需求理解、技术设计、开发联调、上线及问题闭环。
+6. 具备 AI Coding 实践经验，能够使用 AI 编程工具完成实际研发任务，并对生成代码进行验证、审查和修正。
+7. 具备良好的业务理解、沟通协作和 Owner 意识，能够主动推动复杂问题落地。
+
+## 加分项
+* 有采购、供应链、财务、ERP、合同、订单、结算或支付等复杂业务系统经验。
+* 有老系统重构、微服务治理或架构演进经验。
+* 有 React / TypeScript 开发经验；无前端经验亦可，但需要具备向全栈方向发展的意愿和学习能力。
+* 有技术方案评审、Code Review、研发规范建设或团队成员指导经验。",https://hr.163.com/api/hr163/position/query?id=57588,,,,,,,,,
+R044,张淘然,netease,76104,高级/资深Golang开发工程师,杭州市,技术,"1）负责网易游戏雷火事业群下游戏宣发增长业务的后端开发，确保系统的稳定性、可扩展性和安全性；
+2）使用 Golang 和 Gin 等技术进行高质量的代码编写；
+3）参与业务数据服务架构的设计和实现，重构优化现有系统提升性能优化资源利用；
+4）参与团队技术方案设计与团队成员共同开发和维护 RESTful API，提高接口的易用性和稳定性；
+5）参与团队内部技术分享和培训，促进团队技术的成长和交流。","1）本科及以上学历，计算机科学、软件工程等相关专业；
+2）3年以上Golang服务端开发经验，具备扎实的编程基础和良好的编程习惯；
+3）熟悉掌握 Gin 、go-zero等至少1个框架，具备实际项目开发经验；
+4）熟悉 RESTful API 设计规范，具备良好的 API 开发和调试能力；
+5）熟练掌握Golang生态的服务架构设计和开发，了解容器化技术和相关组件；
+6）熟练使用数据库中间件技术，如 MySQL、Redis 、Kafka、RocketMQ等；
+7）具备高并发业务相关经验，熟悉活动中台、数据流转场景等优先；
+8）具备良好的团队协作和沟通能力，能够与前后端工程师、产品经理、QA等协同工作；
+9）对技术有热情，具有较强的学习能力和问题解决能力。",https://hr.163.com/api/hr163/position/query?id=76104,,,,,,,,,
+R048,张淘然,jd,222557,无人车规控模型算法工程师,北京市,研发类,"1、负责无人配送场景下面向轻图/无图输入的端到端规控模型算法开发，探索L4场景下的安全兜底框架；
+2、负责无人车决策规划算法设计开发，包括但不限于时空联合决策规划、横纵联合控制、规划控制一体化等；
+3、负责高性能、高可靠性的自动驾驶架构设计和工程优化，满足车端嵌入式平台的性能要求；
+4、基于业务场景需要，协同自动驾驶其他功能模块完成全链路算法开发、测试和上线；","1、自动化、机器人、车辆工程、计算机等相关专业全日制硕士及以上学历；
+2、三年以上自动驾驶，ADAS，移动机器人等实际开发经验；
+3、熟练掌握常见的决策模型和规划算法，包括POMDP、决策树、A*/Hybrid A*、iLQR等；
+4、掌握扎实的强化学习理论基础，熟悉主流 RL 算法，理解 MDP 建模，有 RL 训练或仿真框架使用经验；
+5、良好的编程基础，熟悉Linux平台，熟练掌握C/C++，有ACM/ICPC/TopCoder获奖经历者优先
+
+符合京东价值观：客户为先、创新、拼搏、担当、感恩、诚信。",https://zhaopin.jd.com/web/job/job_info_list/3?requirementId=222557,,,,,,,,,
+R052,张淘然,jd,224137,数据开发,北京市,研发类,"1. 负责财务账目数据全链路建设，覆盖总账、应收、应付、成本、资金、税务、预算及费用等领域，保障数据准确及时稳定；
+2. 搭建统一财务指标体系，标准化指标定义、计算逻辑与数据口径，支撑财务报表及分析看板建设；
+3. 承担智能问数、财务分析助手等场景的数据准备工作，完成账务数据清洗、语义加工与知识库建设，支持大模型数据供给；
+4. 负责数据任务调度、监控与性能优化，提升数据链路稳定性与资源效率，协同跨团队将业务规则转化为数据模型与服务；
+5. 梳理财务流程中的堵点与标准缺失，推动流程优化与标准化，沉淀可复用的经验与规范。","1. 具备财务数据全链路开发能力，能够独立完成财务账目数据的同步、调度、加工与汇总，保障数据链路准确稳定；
+2. 具备流程诊断与标准化能力，能够识别财务数据与业务操作流程中的堵点与标准缺失，推动流程梳理与标准化落地；
+3. 拥有财务指标体系搭建经验，熟悉指标口径统一与数据标准化方法，能够支撑财务核算、管理分析与经营决策；
+4. 具备智能化数据应用经验，熟悉智能问数、大模型数据准备与知识库建设，能够处理数据质量与口径一致性问题；
+5. 具备系统化分析能力，能够从财务账务与流程卡点中识别问题根源，形成可验证的优化方案；
+6. 符合京东价值观：客户为先、创新、拼搏、担当、感恩、诚信。",https://zhaopin.jd.com/web/job/job_info_list/3?requirementId=224137,,,,,,,,,
+R056,张淘然,netease,71736,客户端开发工程师-玩法（无限大）,杭州市,游戏程序,"1.负责常规系统功能开发
+2.负责职业特殊玩法相关内容开发
+3.负责都市模拟及小游戏相关功能开发
+4.负责各模块配套UI及日常UI开发","1.熟练掌握Unity游戏引擎，精通C#/Lua编程语言，具有良好的编程习惯和代码管理能力
+2.有大中型玩法和系统的设计经验，能够独自承担复杂系统的设计和功能开发
+3.有良好的沟通协作能力，理解策划的需求，讲清楚自己的思路
+4.具备一定的编辑器工具开发经验，可以编写简单的调试工具",https://hr.163.com/api/hr163/position/query?id=71736,,,,,,,,,
+R060,张淘然,netease,79200,资深渲染开发工程师-在研项目,上海市,游戏程序,"1、负责优化和改造 URP，与TA对接进行管线的优化；
+2、负责 GI 和 TOD 系统的对接；
+3、负责优化 PBR 等 Shader 中的算法优化；
+4、负责性能优化和兼容适配；
+5、负责制定质量和标准的细节，使用并结合AI ，对以上内容设计质量门禁，严守产出质量。","1、本科及以上学历，计算机或数学相关专业优先；
+2、5年及以上 Unity 开发经验，其中至少2年以上渲染开经验，有上线项目经验者优先；
+3、精通 Unity，扎实的计算机图形学基础，熟悉实时渲染管线，熟悉至少一种主流图形 API（DirectX 12/ Vulkan /Metal），有 URP 改造经验者优先；
+4、积极跟进图形领域最新技术发展，对 Nanite（虚拟几何体）、硬件光线追踪（Ray Tracing）等前沿技术有深入理解；
+5、在渲染性能优化和兼容适配方面有一定的实践经验，能针对具体瓶颈进行针对性调优；
+6、良好的的代码风格和编程习惯，热爱游戏，能承受压力，热爱RPG品类游戏者优先；
+7、积极主动，善于沟通，有团队合作精神，对待工作有责任心；
+8、熟悉AI编程，对AI的应用有深入的思考。",https://hr.163.com/api/hr163/position/query?id=79200,,,,,,,,,
+R064,张淘然,meituan,4128699006,自动驾驶数据闭环工程师,北京市；深圳市,软件,"1、负责自动驾驶数据闭环的架构设计、系统建设及工具研发，保障其高可用和高扩展性，构建高效的工程化解决方案，提升系统性能、可维护性和稳定性。
+2、制定研发计划并协调前后端与算法团队，掌控项目进度与风险，确保高质量交付。推动系统的线上化、效能提升，优化开发流程与工具链，降低跨团队协作成本。
+3、设计前瞻性的架构方案，提升系统吞吐量与稳定性，通过持续的自动化测试与性能调优，保障系统可靠性，持续改进代码质量。
+4、数据闭环：包含但不限于 车端/云端数据管理、采集回流、挖掘、标注、数据集等环节。","1、精通至少一种主流技术栈（Java、Python、C++），具备复杂系统开发经验，熟悉分布式系统原理，掌握微服务、容器化、消息队列等技术的实际应用。
+2、拥有数据密集型系统开发经验，熟悉数据协议设计、元数据管理及高并发场景优化。主导过完整项目生命周期，涵盖需求分析、架构设计、开发、测试和落地交付。
+3、具备扎实的编程能力、优秀的设计能力和代码品味，具有强烈的责任心。",https://zhaopin.meituan.com/web/position/detail?jobUnionId=4128699006&jobShareType=1,,,,,,,,,
+R068,张淘然,tencent,2102462978543763456,Site Reliability Engineer (SRE) Intern — AI Infrastructure 108158,帕罗奥多,技术,"About the Hiring Team
+
+What the Role Entails
+Role Summary
+We are seeking a motivated Site Reliability Engineer (SRE) Intern to join our AI Compute team, supporting the daily operations of AI infrastructure. In this role, you will work closely with internal business teams and external engineering partners to build and operate AI infrastructure. This is a hands-on opportunity to gain knowledge and experience in  cutting-edge AI infrastructure.Key Responsibilities
+Support the deployment, configuration, and maintenance of high-performance AI infrastructure servers, storage servers, networking equipment, and software components in secure environments.
+Assist with hardware diagnostics, system functionality checks, and firmware updates as required.
+Collaborate with engineering teams to help deliver tailored customer environments (e.g., bare-metal systems, Kubernetes, Slurm, etc.).
+Provide first-line engineering support for onsite operational issues, including troubleshooting hardware, network, and software problems, and firmware compliance.
+Document incident details, resolutions, and lessons learned to improve future problem-solving.
+Maintain clear, accurate, and up-to-date documentation to support knowledge sharing across the team.
+Participate in team meetings and knowledge-sharing sessions to foster collaboration and continuous learning.
+
+Who We Look For
+Qualifications & RequirementsCurrently pursuing or recently completed a Bachelor's or Master's degree in computer engineering, computer science, or a related technical field.
+Basic understanding of server hardware, firmware lifecycle, and Linux environments, with an awareness of physical and system-level security standards.
+Exposure to scripting languages such as Bash or Python.
+Familiarity with — or strong interest in — configuration management, CI/CD tools, workload managers, and cluster software (e.g., Slurm, Kubernetes), and observability tools (e.g., Prometheus, Grafana, ELK).
+Strong problem-solving and analytical skills.
+Ability to work both independently and as part of a team.
+Professional fluency in English and Mandarin is highly preferred
+Preferred QualificationsCoursework, projects, or hands-on experience related to AI Infrastructure, distributed systems, or cloud infrastructure.
+Familiarity with networking fundamentals and Linux system administration.
+Genuine interest in AI/ML infrastructure.
+
+Location State(s)
+US-California-Palo Alto
+The expected base pay range for this position in the location(s) listed above is $27.12 to $51.93 per hour. Actual pay may vary depending on job-related  knowledge, skills, and experience.
+This position will be eligible for 1 hour of paid sick leave for every 30 hours worked and up to 13 paid holidays throughout the calendar year. Subject to the terms and conditions of the applicable plans then in effect, full-time interns are also eligible to enroll in the Company-sponsored medical plan.
+
+Equal Employment Opportunity at Tencent
+As an equal opportunity employer, we firmly believe that diverse voices fuel our innovation and allow us to better serve our users and the community. We foster an environment where every employee of Tencent feels supported and inspired to achieve individual and common goals.
+Work Location: US-California-Palo Alto",岗位要求详情请见上方岗位职责内说明,https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Site-Reliability-Engineer--SRE--Intern---AI-Infrastructure_R108158-1,,,,,,,,,
+R072,张淘然,jd,227309,后端开发专家（架构师）,北京市,研发类,"1、负责物流控制系统中的后端开发，完成具身机器人调度系统的整体架构设计、技术选型与系统实现；
+2、深入理解物流环境中的业务需求，支持多机器人协同作业下的任务调度、路径规划、设备控制与实时监控，并实现与各类硬件设备的通信与交互；
+3、负责后端控制系统系统与具身智能机器人设备的现场联调、产品功能迭代优化，以及系统上线后的运维支持与性能监控，持续关注系统性能、稳定性与可扩展性，参与技术难题攻关与系统优化，并运用AI工具提升研发效能与代码质量；
+4、协同团队成员落地复杂模块开发，制定培养方案，补齐设备通信与现场问题定位能力，提升团队整体技术水平。","1、计算机、软件工程、自动化等相关专业本科及以上学历，3年以上后端开发经验，有机器人调度系统（RCS）、工业自动化系统开发或物联网通信协议开发经验者优先；
+2、精通Java基础、JVM调优和高并发编程。具备丰富的Spring生态系统（Spring Boot、Spring Cloud）经验，熟悉ORM框架、RPC、消息队列和缓存机制；
+3、熟练使用MySQL、PostgreSQL等数据库，具备优秀的SQL编写、索引优化及事务处理能力（了解数据库分库分表方案者更佳），具备使用Docker及Kubernetes进行容器化的能力；
+4、具备较强的自主学习能力、团队协作意识和沟通表达能力，逻辑清晰，能独立分析并解决复杂技术问题；
+5、善于使用AI为开发提速，对使用AI工具有经验及较深入思考，注重代码质量与工程规范；
+6、具备系统洞察与技术深耕意识，能从故障与瓶颈中定位架构根因，跟进行业前沿技术并应用于架构演进与问题解决；
+7、符合京东价值观：客户为先、创新、拼搏、担当、感恩、诚信。",https://zhaopin.jd.com/web/job/job_info_list/3?requirementId=227309,,,,,,,,,
+R076,张淘然,netease,78675,专项测试工程师,广州市,游戏测试,"1、玩家测试管理 ：
+- 可玩性测试：组织并指导玩家参与测试，分析游戏内容、玩法机制、平衡性等，评估玩家满意度和游戏趣味性。 
+- 可用性测试：从玩家视角评估游戏界面设计、操作流程与用户体验，识别问题并提出优化建议。 
+- 撰写详细的测试报告，汇总玩家反馈，提供改进方向。
+2、玩家私域运营：
+- 负责搭建和维护玩家私域，包含但不限于社群管理、用户分层运营、活动策划等。 
+- 分析玩家行为与需求，制定并优化私域运营策略，提高玩家活跃度与留存率。 
+- 收集私域玩家反馈，为产品迭代提供数据支持。
+3、数据与分析：
+- 设计并完善用户反馈收集的问卷、访谈和测试工具。 
+- 通过数据分析和玩家洞察，发现产品改进机会，并推动相关部门完成优化。
+4、跨团队协作：
+- 与游戏策划、营销、UX及研发团队紧密合作，推动玩家测试结果的落地。 
+- 定期向团队汇报测试进展和运营成果。","1、专业背景： 全日制统招本科及以上学历，市场营销、心理学、游戏设计相关专业优先。 2年以上玩家私域运营或游戏测试相关经验，有大型项目经验者优先。
+2、技能要求：
+- 精通社群管理工具及玩家数据分析工具。 
+- 熟悉游戏玩家行为与需求，尤其是在可玩性和可用性测试方面有深入研究。 
+- 出色的逻辑分析能力和报告撰写能力，能够将复杂的问题清晰地表达给不同团队。需要通过AI来构建玩家测试基础运营工具。
+3、加分项：
+- 有丰富的游戏类型体验（MMO、开放世界、射击类、竞技类、沙盒等）并对行业趋势有深入洞察。 
+- 具备一线游戏公司玩家运营或测试经验。 - 熟悉游戏研发全流程。",https://hr.163.com/api/hr163/position/query?id=78675,,,,,,,,,
+R080,张淘然,jd,220487,数据算法工程师（大模型预训练）,北京市,研发类,"大数据工程部定位于为基座模型及业务提供高质量数据与 AI 化解决方案。我们以数据为核心，通过数据工程与模型算法相结合的方式，加速大模型在数据、实验与评测环节的迭代效率，持续沉淀高价值数据资产，支撑模型与应用的演进。在具体实践中，我们面向多语言、多模态大模型训练，开展数据清洗、去重、打标等关键算法与方法建设，并系统性构建预训练与后训练数据管道，从质量、覆盖度与多样性等维度提升数据整体水平，持续助力模型效果提升。同时，我们积极探索合成数据、数据规模扩展规律、多模态数据对齐等前沿数据方向，将数据侧的创新转化为可验证、可复用的模型收益。
+
+1.负责多语言、多模态大模型训练所需的数据清洗、质检、去重、理解等算法开发，通过构建完整的数据体系，为大模型的训练数据质量负责；
+2.负责大模型预训练数据管道建设系统性方法研究，通过质量／覆盖／多样性等方法构建高质量预训练、后训练数据，提升基座模型训练效果；
+3.探索前沿数据方案，包括不限于合成数据、数据扩展规模定律、多模态数据对齐等基础AI问题，推动数据驱动AI的性能突破；
+4.不断跟进业界前沿数据算法，提高数据算法效果和效率，持续提升模型训练效果","1.本科及以上学历，计算机、人工智能、自动化、机器人等相关专业；
+2.具备扎实的机器学习/深度学习基础，对大模型训练或应用有实际经验；
+3.能够将业务问题拆解为数据问题 + 模型问题，并形成可执行方案；
+4.具备良好的跨团队协作能力，能与业务、算法、工程多角色协同推进项目。
+5. 致力于构建高质量预训练数据体系，以支持模型效果持续提升为长期目标，坚持高标准交付与持续优化；
+6. 符合京东价值观：客户为先、创新、拼搏、担当、感恩、诚信。",https://zhaopin.jd.com/web/job/job_info_list/3?requirementId=220487,,,,,,,,,
+R084,张淘然,meituan,3529415963,交易系统平台-营销应用与工具中心-java工程师,北京市；成都市,软件,"1.负责 CLC 营销应用与工具平台化体系建设，主导营销选品引擎、会场召排渲染系统的架构设计与研发，支撑大促活动及日常营销场景的全链路技术需求；
+2.深入参与业务需求分析与核心功能开发，持续对现有营销模块进行性能优化与架构演进，推动系统能力的迭代升级；
+3.面向十万级并发场景，主导营销相关系统的高性能、高可用架构设计，在流量洪峰下保障系统的稳定性与响应效率；
+4.负责营销核心系统的稳定性建设，以 99.99% 可用性为基准目标，为神券、美团会员等重要业务场景提供坚实的技术底座保障。","1.大学本科以上学历，计算机或相关专业，3年以上Java实际项目开发经验；
+2.具备扎实的Java基础，扎实的多线程和高并发编程能力；
+3.熟悉MySQL、Redis、Kafka等各类中间件的常见问题诊断和优化技术；
+4.具备良好的抽象思维和逻辑思维能力，能够独立分析和解决问题；
+5.具备良好的沟通协作能力，能够发挥团队合作精神，与团队共同取得成功；
+6.拥有良好的业务理解力和产品认知。
+7.熟练使用 AI 辅助编码工具，能将 AI 工具有效融入日常开发流程，有AI技术在交易系统场景落地实践经验者优先。",https://zhaopin.meituan.com/web/position/detail?jobUnionId=3529415963&jobShareType=1,,,,,,,,,
+R088,张淘然,netease,74475,多模态数据标注实习生（图文方向）,杭州市,技术,"1、负责UI界面的图像数据的标注与质量检查，具体工作包括图像分类、图像文本描述、图像目标标注以及OCR文本校对等任务；
+2、根据算法训练需求，参与制定和优化图像/文本标注规范，确保标注结果的一致性和准确性；
+3、对标注数据进行统计分析，识别异常样本并反馈，协助团队迭代数据质量；
+4、配合完成数据集的版本管理与维护，支持多模态模型训练数据准备。","【2027年及之后毕业，保证每周到岗时间4天及3个月以上的实习期】
+1、在读本科或研究生，专业不限；需有视觉设计背景，设计、计算机、语言学、信息管理等相关专业优先；
+2、工作细致认真，责任心强，能专注处理图像+文本的多模态标注任务，对数据质量高度负责；
+3、能熟练使用至少一种图像标注工具（如CVAT、LabelImg、Labelme、RectLabel等），或具备文字校对/语料标注经验；
+4、具备良好的阅读理解与语言组织能力（图像描述任务），以及基本的图像观察力（分类与目标标注）。
+加分项（优先录用）：
+1、有图像分类、图文描述、目标标注或OCR校对中的多项或全部经验；
+2、参与过图文检索、视觉语言模型或自动驾驶场景的数据标注项目；",https://hr.163.com/api/hr163/position/query?id=74475,,,,,,,,,
+R092,张淘然,tencent,2064981110395420672,微信-语音识别算法工程师,北京,技术,"1.负责语音识别模型的研发与优化，重点建设低延迟、高准确率的流式语音识别能力，支持实时对话、按住说话、语音助手等场景；
+2.负责流式 ASR 模型架构、训练和解码策略优化，包括 Streaming Conformer、CTC、Transducer、Attention 等技术方向；
+3.负责语音理解模型研发，提升模型对语义上下文、用户意图、实体、热词及多轮对话信息的理解和利用能力；
+4.负责热词和上下文增强能力建设，包括通讯录、人名、地名、应用名称、业务词汇及动态热词召回；
+5.负责中英混说、方言、口音、噪声、远场、重叠语音、轻声及非标准表达等复杂场景的识别优化；
+6.负责端点检测、流式上屏、结果稳定、标点预测、文本规整及上下文纠错等链路优化；
+7.负责大规模语音数据清洗、伪标注、难例挖掘和数据配比，持续提升模型泛化能力；
+8.建立语音识别与语音理解评测体系，推动模型训练、推理优化和产品上线。","1.计算机、人工智能、语音信号处理等相关专业，硕士及以上学历优先；
+2.具备流式语音识别模型研发经验，熟悉模型训练、流式解码、状态缓存和延迟优化；
+3.熟悉 CTC、Transducer、Conformer、Transformer、语言模型融合等技术；
+4.具备语音理解或上下文建模经验，熟悉热词增强、语义纠错、意图理解、实体识别或多轮对话建模中的一种或多种；
+5.熟悉语音数据处理流程，具备数据清洗、伪标注、难例分析和效果归因能力；
+6.熟练使用 PyTorch，具备较强的模型训练、实验设计和问题定位能力；
+7.具备良好的工程意识，关注识别准确率、首字延迟、尾字延迟、实时率及线上稳定性。",http://careers.tencent.com/jobdesc.html?postId=2064981110395420672,,,,,,,,,
+R096,张淘然,meituan,3329975530,搜推营销-Keeta搜推算法架构师,北京市,算法,"1、负责keeta零售业务搜索算法，和产品、运营深度协作，提升多语言搜索用户体验、支持业务目标达成；
+2、跟进业界大语言模型、排序机制、强化学习等方向前沿技术，探索在Keeta搜推业务场景落地；
+3、团队算法人才的招聘和培养。","1、5年以上工作经验，有相关大厂在搜索、推荐算法领域的深度工作经验，对业界搜推算法各方向的业务、技术、路径等均有较好理解；
+2、优秀的分析及解决问题的能力，业务理解力强，善于通过技术前置帮助业务，形成策略驱动型合作模式；
+3、有良好的沟通能力，工作积极主动、责任心强，极度关注客户。",https://zhaopin.meituan.com/web/position/detail?jobUnionId=3329975530&jobShareType=1,,,,,,,,,
+R100,张淘然,tencent,1810211324303515648,应用网关高级开发工程师,深圳,技术,"1.负责腾讯应用层流量接入网关以及前沿AI网关的软件设计与研发；
+2.负责协议栈的研发与优化，保障用户快速和安全可靠的传输体验；
+3.负责网关的高可用能力持续建设，持续打磨稳定性、快速响应并解决线上问题；
+4.负责前沿AI网关技术预研及设计研发，包括多模型统一接入、协议适配、请求路由及负载均衡等能力；建设针对多种LLM模型接入治理、token 限流、缓存等核心能力。","1.熟悉Linux操作系统，熟悉C/C++/Go/Python等(至少一种语言）有扎实的编程功底和良好的代码规范，加分项：熟练使用AI编程工具；
+2.熟悉流量网关或AI网关原理，熟悉Nginx/Envoy/Kong/LiteLLM 等至少一种开源软件具备实际二次开发经验者优先；
+3.熟悉 TCP/HTTP/HTTPS/QUIC/AI传输协议中的一种或多种，加分项：熟悉 MCP 协议，熟悉AI Agent SKILL开发应用者优先；
+4.熟悉大模型原理、AI Agent原理、有模型相关研究经验者，热爱技术，勇于探索，追根究底，追求极致者优先。",http://careers.tencent.com/jobdesc.html?postId=1810211324303515648,,,,,,,,,

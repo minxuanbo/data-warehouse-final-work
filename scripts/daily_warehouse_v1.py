@@ -151,6 +151,11 @@ def process_day(day,config):
     state=json.loads(journal.read_text(encoding='utf-8')) if journal.exists() else {
         'day':day,'status':'running','started_at':datetime.now(BEIJING).isoformat(),'reviews':{},'input_revision':None}
     if state.get('status')=='passed':write(LOCAL/'latest.json',state);return 0
+    if state.get('status')=='failed':
+        state.setdefault('previous_failures',[]).append({'at':state.get('failed_at'),'error':state.get('error')})
+        for name in ('error','traceback','failed_at'):state.pop(name,None)
+    state.update(status='running',processing_config_version=config['version'],frozen_rule_hashes=config['frozen_rules'])
+    write(journal,state)
     try:
         selected,unavailable=select_day_batches(day,config);state['unavailable_sources']=unavailable
         if not selected:raise ValueError('No eligible completed source batches')
@@ -206,5 +211,6 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--day');p.add_argument('--check',type=Path);a=p.parse_args()
     try:code=run(a.day,a.check)
     except Exception as exc:
-        write(LOCAL/'entry_failure.json',{'status':'failed','error':str(exc),'at':datetime.now(BEIJING).isoformat()});code=2
+        failure={'status':'failed','stage':'entry_or_rule_guard','error':str(exc),'at':datetime.now(BEIJING).isoformat()}
+        write(LOCAL/'entry_failure.json',failure);write(LOCAL/'latest.json',failure);code=2
     raise SystemExit(code)

@@ -2,7 +2,8 @@ param(
     [Parameter(Mandatory=$true)][ValidateRange(1,65535)][int]$Port,
     [string]$DesktopBin = 'C:\Program Files\Microsoft Power BI Desktop\bin',
     [string]$CasesPath,
-    [string]$OutputPath
+    [string]$OutputPath,
+    [string]$DefinitionPath
 )
 $ErrorActionPreference='Stop'
 $projectRoot=Split-Path -Parent $PSScriptRoot
@@ -11,7 +12,8 @@ if (-not $OutputPath) { $OutputPath=Join-Path $projectRoot 'reports\analysis\pow
 $assemblyPath=Join-Path $DesktopBin 'Microsoft.PowerBI.AdomdClient.dll'
 [System.Reflection.Assembly]::LoadFrom($assemblyPath) | Out-Null
 [System.Reflection.Assembly]::LoadFrom((Join-Path $DesktopBin 'Microsoft.PowerBI.Tabular.dll')) | Out-Null
-$definitionPath=Join-Path $projectRoot 'dashboards\powerbi\Recruitment.SemanticModel\model.bim'
+if (-not $DefinitionPath) { $DefinitionPath=Join-Path $projectRoot 'dashboards\powerbi\Recruitment.SemanticModel\model.bim' }
+$definitionPath=$DefinitionPath
 $definition=Get-Content -LiteralPath $definitionPath -Raw -Encoding UTF8 | ConvertFrom-Json
 $tomServer=New-Object Microsoft.AnalysisServices.Tabular.Server
 $tomServer.Connect("localhost:$Port")

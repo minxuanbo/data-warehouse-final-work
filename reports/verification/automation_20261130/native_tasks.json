@@ -1,0 +1,38 @@
+[
+    {
+        "TaskName":  "RecruitmentDW-Collect-FourSources-1118",
+        "State":  "Ready",
+        "Arguments":  "-X utf8 -m scripts.scheduled_collection_v3",
+        "NextRunTime":  "2026-12-01T11:18:00.0000000+08:00",
+        "LastTaskResult":  0,
+        "EndBoundary":  [
+                            "2026-12-10T23:59:59"
+                        ],
+        "LogonType":  "Interactive",
+        "RunLevel":  "Limited"
+    },
+    {
+        "TaskName":  "RecruitmentDW-ReviewWarehouse-1315",
+        "State":  "Ready",
+        "Arguments":  "-X utf8 -m scripts.daily_warehouse_v1",
+        "NextRunTime":  "2026-11-30T13:15:00.0000000+08:00",
+        "LastTaskResult":  267011,
+        "EndBoundary":  [
+                            "2026-12-10T23:59:59"
+                        ],
+        "LogonType":  "Interactive",
+        "RunLevel":  "Limited"
+    },
+    {
+        "TaskName":  "RecruitmentDW-AcceptedBatch-2230",
+        "State":  "Disabled",
+        "Arguments":  "-X utf8 -m scripts.run_pipeline --config \"C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\warehouse\\pipeline.json\"",
+        "NextRunTime":  "2026-11-30T22:30:00.0000000+08:00",
+        "LastTaskResult":  0,
+        "EndBoundary":  [
+                            null
+                        ],
+        "LogonType":  "Interactive",
+        "RunLevel":  "Limited"
+    }
+]

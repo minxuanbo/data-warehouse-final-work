@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "database": "recruitment_dw_dev_expansion_v1",
+  "release_id": 4,
+  "candidate": true,
+  "analysis_date_key": 20261130,
+  "user": "人才培训课程规划与就业指导人员",
+  "preset_cohort": {
+    "city": "北京",
+    "education": "本科",
+    "skill_case_category": "开发"
+  },
+  "B01": {
+    "question": "为北京本科背景学员选择关注的岗位方向",
+    "core_cohort_jobs": 213,
+    "directions": {
+      "算法/AI": 82,
+      "开发": 100,
+      "测试": 6,
+      "数据开发/分析": 9,
+      "运维/安全": 8,
+      "待分类": 8
+    },
+    "decision": "依据本范围方向结构安排分方向训练；不外推市场规模或录用概率"
+  },
+  "B02": {
+    "question": "为开发方向学员选择技能模块和组合练习",
+    "body_denominator": 100,
+    "zero_skill_jobs": 20,
+    "top_skills": [
+      [
+        "Java",
+        40
+      ],
+      [
+        "MySQL",
+        23
+      ],
+      [
+        "Cursor",
+        17
+      ],
+      [
+        "C++",
+        16
+      ],
+      [
+        "Python",
+        15
+      ],
+      [
+        "Redis",
+        13
+      ],
+      [
+        "RAG",
+        10
+      ],
+      [
+        "Linux",
+        9
+      ]
+    ],
+    "python_jobs": 15,
+    "java_jobs": 40,
+    "mysql_jobs": 23,
+    "python_or_java_jobs": 52,
+    "python_and_java_jobs": 3,
+    "java_and_mysql_jobs": 18,
+    "decision": "以覆盖情况选择候选训练模块，组合按交集、多选按并集；技能选择不缩小正文分母"
+  },
+  "B03": {
+    "question": "如何区分明确经验门槛与需要进一步核实的岗位",
+    "same_cohort_experience": {
+      "3-5年": 5,
+      "未注明": 17,
+      "3年以上": 40,
+      "2年以上": 8,
+      "5-10年": 2,
+      "1年以上": 2,
+      "5年以上": 14,
+      "8年以上": 2,
+      "4年": 1,
+      "4年以上": 4,
+      "待确认": 4,
+      "3-6年": 1
+    },
+    "decision": "依据逐岗门槛和原文做指导；未注明不当不限，仅优先不改硬性门槛，不自动宣称学员符合全部要求"
+  },
+  "coverage": [
+    {
+      "release_id": 4,
+      "date_key": 20261130,
+      "source_posting_count": 4086,
+      "core_posting_count": 1620,
+      "skill_denominator": 1620,
+      "expected_source_count": 4,
+      "observed_source_count": 4,
+      "complete_source_count": 1,
+      "is_complete": false
+    }
+  ],
+  "lineage_examples": [
+    {
+      "job": {
+        "source": "meituan",
+        "source_job_id": "2717831123",
+        "date_key": 20261130,
+        "job_key": 3691,
+        "category_group": "开发",
+        "education_group": "本科",
+        "experience_group": "3年以上",
+        "title_raw": "交易系统平台部-权益平台-高级Java开发工程师",
+        "source_url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=2717831123&jobShareType=1",
+        "batch_id": "meituan_20261130T031805Z_406faaee",
+        "build_id": 15,
+        "version_key": 4638,
+        "is_core": true,
+        "body_valid": true,
+        "raw_ref": "raw/list_000042.json",
+        "raw_sha256": "8f3dde5f4ac7b665249f6d678759de40574e31a4d83488f97971c2b275d3bb72"
+      },
+      "original_record": {
+        "batch_id": "meituan_20261130T031805Z_406faaee",
+        "category_raw": "软件",
+        "company_raw": "美团",
+        "description_raw": "1.支撑美团会员、大促玩法、13+业务权益体系的业务迭代与创新\n2.负责美团权益平台（凌云）建设，沉淀权益投发、互通等体系能力及场景化解决方案，持续推进系统架构演进，高效支持灵活多变的权益玩法，快速支撑新业态探索\n3.参与稳定性保障和高性能体系建设。持续迭代稳定性架构、优化应用性能，保障线上系统高可用，并持续探索以成本/质量为目标的高性能解决方案\n4.借助 AI Coding 工具提升日常研发与代码评审效率",
+        "education_raw": null,
+        "employment_type_raw": "社会招聘",
+        "experience_raw": null,
+        "headcount_raw": null,
+        "locations_raw": [
+          "北京市"
+        ],
+        "observed_at": "2026-11-30T03:20:23Z",
+        "parser_version": "meituan-public-1.0.0",
+        "raw_refs": [
+          {
+            "path": "raw/list_000042.json",
+            "sha256": "8f3dde5f4ac7b665249f6d678759de40574e31a4d83488f97971c2b275d3bb72"
+          }
+        ],
+        "requirements_raw": "知识&技能：\n1.本科及以上学历，扎实的计算机基础，良好的数据结果与算法能力\n2.熟悉掌握常用的Java类库及框架，如多线程、并发处理、I/O与网络通讯，Spring、MyBatis等，对Java虚拟机有较深了解，有运行态JVM分析及调优的实际经验\n3.精通 MySQL 应用开发，熟悉数据库原理和常用性能优化技术，了解分布式数据库、NoSQL、Queue的原理、使用场景以及限制\n4.研究过 http 协议、搜索引擎、缓存、jvm 调优、序列化、nio、RPC 调用框架等，并且有相关实践经验\n5. 熟悉分布式系统设计，微服务架构原理\n6.熟练使用 AI 辅助编码工具，能将 AI 工具有效融入日常开发流程，有AI技术在交易系统场景落地实践经验者优先\n经验:\n1.参与过复杂分布式互联网 WEB 系统的设计，拥有和工作年限相称的广度和（或）深度\n2.参与或主导过交易类系统的架构设计，能结合行业特点及业务发展阶段，前瞻性的做出系统规划并推动落地\n3.三年以上研发经验，长期使用JAVA及开源框架进行项目开发，并有一定的项目管理经验\n能力：\n1.优秀的执行力，以客户为中心，快速响应各类业务问题和系统问题\n2.具备良好的分析解决问题能力，协同相关方推进进度并落地解决方案\n3.强烈的责任心和Ownership、良好的沟通和协调能力、勇于接受挑战，善于主动思考和自我驱动",
+        "salary_raw": null,
+        "schema_version": "1.0",
+        "source": "meituan",
+        "source_job_id": "2717831123",
+        "source_published_at_raw": null,
+        "source_updated_at_raw": "1789007270000",
+        "source_url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=2717831123&jobShareType=1",
+        "title_raw": "交易系统平台部-权益平台-高级Java开发工程师"
+      },
+      "skill_evidence": [
+        {
+          "skill_name": "Java",
+          "evidence_json": "[{\"alternative_group\":null,\"batch_id\":\"meituan_20261130T031805Z_406faaee\",\"body_hash_version\":\"skills-body-1.1\",\"body_sha256\":\"3bc0e6879053a08708f0c013e8ec65d51a98934a7ef096470b755e46e2f0fb82\",\"context_polarity\":\"positive\",\"dictionary_version\":\"skills-dict-0.2.0\",\"eligible_for_metric\":true,\"evidence\":\"2.熟悉掌握常用的Java类库及框架，如多线程、并发处理、I/O与网络通讯，Spring、MyBatis等，对Java虚拟机有较深了解\",\"evidence_end\":106,\"evidence_field\":\"requirements_raw\",\"evidence_start\":39,\"is_core\":true,\"match_end\":52,\"match_start\":48,\"matched_alias\":\"Java\",\"matched_text\":\"Java\",\"raw_field_name\":\"jobRequirement\",\"raw_ref\":\"raw/list_000042.json\",\"raw_sha256\":\"8f3dde5f4ac7b665249f6d678759de40574e31a4d83488f97971c2b275d3bb72\",\"requirement_level\":\"必需\",\"rule_version\":\"skills-rules-0.3.1\",\"scope_rule_version\":\"digital_jobs_cn_core_v3.1\",\"skill_category\":\"编程语言/标记语言\",\"skill_name\":\"Java\",\"source\":\"meituan\",\"source_job_id\":\"2717831123\"},{\"alternative_group\":null,\"batch_id\":\"meituan_20261130T031805Z_406faaee\",\"body_hash_version\":\"skills-body-1.1\",\"body_sha256\":\"3bc0e6879053a08708f0c013e8ec65d51a98934a7ef096470b755e46e2f0fb82\",\"context_polarity\":\"positive\",\"dictionary_version\":\"skills-dict-0.2.0\",\"eligible_for_metric\":true,\"evidence\":\"2.熟悉掌握常用的Java类库及框架，如多线程、并发处理、I/O与网络通讯，Spring、MyBatis等，对Java虚拟机有较深了解\",\"evidence_end\":106,\"evidence_field\":\"requirements_raw\",\"evidence_start\":39,\"is_core\":true,\"match_end\":98,\"match_start\":94,\"matched_alias\":\"Java\",\"matched_text\":\"Java\",\"raw_field_name\":\"jobRequirement\",\"raw_ref\":\"raw/list_000042.json\",\"raw_sha256\":\"8f3dde5f4ac7b665249f6d678759de40574e31a4d83488f97971c2b275d3bb72\",\"requirement_level\":\"必需\",\"rule_version\":\"skills-rules-0.3.1\",\"scope_rule_version\":\"digital_jobs_cn_core_v3.1\",\"skill_category\":\"编程语言/标记语言\",\"skill_name\":\"Java\",\"source\":\"meituan\",\"source_job_id\":\"2717831123\"},{\"alternative_group\":null,\"batch_id\":\"meituan_20261130T031805Z_406faaee\",\"body_hash_version\":\"skills-body-1.1\",\"body_sha256\":\"3bc0e6879053a08708f0c013e8ec65d51a98934a7ef096470b755e46e2f0fb82\",\"context_polarity\":\"positive\",\"dictionary_version\":\"skills-dict-0.2.0\",\"eligible_for_metric\":true,\"evidence\":\"3.三年以上研发经验，长期使用JAVA及开源框架进行项目开发，并有一定的项目管理经验\",\"evidence_end\":466,\"evidence_field\":\"requirements_raw\",\"evidence_start\":424,\"is_core\":true,\"match_end\":443,\"match_start\":439,\"matched_alias\":\"Java\",\"matched_text\":\"JAVA\",\"raw_field_name\":\"jobRequirement\",\"raw_ref\":\"raw/list_000042.json\",\"raw_sha256\":\"8f3dde5f4ac7b665249f6d678759de40574e31a4d83488f97971c2b275d3bb72\",\"requirement_level\":\"必需\",\"rule_version\":\"skills-rules-0.3.1\",\"scope_rule_version\":\"digital_jobs_cn_core_v3.1\",\"skill_category\":\"编程语言/标记语言\",\"skill_name\":\"Java\",\"source\":\"meituan\",\"source_job_id\":\"2717831123\"}]"
+        },
+        {
+          "skill_name": "MySQL",
+          "evidence_json": "[{\"alternative_group\":null,\"batch_id\":\"meituan_20261130T031805Z_406faaee\",\"body_hash_version\":\"skills-body-1.1\",\"body_sha256\":\"3bc0e6879053a08708f0c013e8ec65d51a98934a7ef096470b755e46e2f0fb82\",\"context_polarity\":\"positive\",\"dictionary_version\":\"skills-dict-0.2.0\",\"eligible_for_metric\":true,\"evidence\":\"3.精通 MySQL 应用开发\",\"evidence_end\":140,\"evidence_field\":\"requirements_raw\",\"evidence_start\":125,\"is_core\":true,\"match_end\":135,\"match_start\":130,\"matched_alias\":\"MySQL\",\"matched_text\":\"MySQL\",\"raw_field_name\":\"jobRequirement\",\"raw_ref\":\"raw/list_000042.json\",\"raw_sha256\":\"8f3dde5f4ac7b665249f6d678759de40574e31a4d83488f97971c2b275d3bb72\",\"requirement_level\":\"必需\",\"rule_version\":\"skills-rules-0.3.1\",\"scope_rule_version\":\"digital_jobs_cn_core_v3.1\",\"skill_category\":\"框架/数据库/开发工具\",\"skill_name\":\"MySQL\",\"source\":\"meituan\",\"source_job_id\":\"2717831123\"}]"
+        }
+      ]
+    },
+    {
+      "job": {
+        "source": "meituan",
+        "source_job_id": "2853037190",
+        "date_key": 20261130,
+        "job_key": 3016,
+        "category_group": "开发",
+        "education_group": "本科",
+        "experience_group": "3年以上",
+        "title_raw": "交易系统平台-营销活动配置研发-高级Java开发工程师",
+        "source_url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=2853037190&jobShareType=1",
+        "batch_id": "meituan_20261130T031805Z_406faaee",
+        "build_id": 15,
+        "version_key": 3963,
+        "is_core": true,
+        "body_valid": true,
+        "raw_ref": "raw/list_000029.json",
+        "raw_sha256": "b449445bd07d58fb7e79c8105b94c40960caee998d072eb8ab8e7725c7df5347"
+      },
+      "original_record": {
+        "batch_id": "meituan_20261130T031805Z_406faaee",
+        "category_raw": "软件",
+        "company_raw": "美团",
+        "description_raw": "1.参与到家多业务线的商家营销系统及平台营销运营系统建设，实现优惠促销、券、玩法活动、海报/落地页、触达、招商等核心子领域在B端、M端的高质量、高效率运营；\n2.参与营销运营系统架构升级，提供可复用、可扩展的业务需求解决方案，为到家20+业务发展提供有力支撑； \n3.参与系统的稳定性建设，建设业务正确性保障机制和高可用机制，实现系统0资损和99.99%可用； \n4.负责对外沟通和项目推动，联合其他产研共同发现合作过程中的问题、制定研发流程规范，实现高效率支持业务迭代。\n5.借助 AI Coding 工具提升日常研发与代码评审效率。",
+        "education_raw": null,
+        "employment_type_raw": "社会招聘",
+        "experience_raw": null,
+        "headcount_raw": null,
+        "locations_raw": [
+          "北京市"
+        ],
+        "observed_at": "2026-11-30T03:19:44Z",
+        "parser_version": "meituan-public-1.0.0",
+        "raw_refs": [
+          {
+            "path": "raw/list_000029.json",
+            "sha256": "b449445bd07d58fb7e79c8105b94c40960caee998d072eb8ab8e7725c7df5347"
+          }
+        ],
+        "requirements_raw": "1.本科及以上学历，3年及以上Java实际项目开发经验； \n2.有扎实的Java基础（数据结构和算法），在多线程、并发以及网络通信方面有丰富的经验，能够熟悉使用主流开源应用框架，如Spring、MyBatis、Maven等开发技术； \n3.具备架构设计能力，善于使用设计模式和领域驱动设计（DDD）等方法解决复杂业务问题； \n4.熟悉关系型数据库、KV存储、缓存、消息、负载均衡等机制和实现，并有丰富的使用和调优经验； \n5.熟悉检索引擎的常见架构，精通Lucene的基本原理，对ElasticSearch有丰富的实践经验； \n6.热爱技术，对技术有不懈的追求，喜欢研究开源代码；\n7.具备良好的编码习惯，代码整洁、高效、可读性强。\n8.熟练使用 AI 辅助编码工具，能将 AI 工具有效融入日常开发流程，有AI技术在交易系统场景。",
+        "salary_raw": null,
+        "schema_version": "1.0",
+        "source": "meituan",
+        "source_job_id": "2853037190",
+        "source_published_at_raw": null,
+        "source_updated_at_raw": "1793167510000",
+        "source_url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=2853037190&jobShareType=1",
+        "title_raw": "交易系统平台-营销活动配置研发-高级Java开发工程师"
+      },
+      "skill_evidence": [
+        {
+          "skill_name": "Elasticsearch",
+          "evidence_json": "[{\"alternative_group\":null,\"batch_id\":\"meituan_20261130T031805Z_406faaee\",\"body_hash_version\":\"skills-body-1.1\",\"body_sha256\":\"5356dff3c54dd3a061abb2a377e0af895a18bd359a4750cf867eb9503b1bbc27\",\"context_polarity\":\"positive\",\"dictionary_version\":\"skills-dict-0.2.0\",\"eligible_for_metric\":true,\"evidence\":\"精通Lucene的基本原理，对ElasticSearch有丰富的实践经验\",\"evidence_end\":261,\"evidence_field\":\"requirements_raw\",\"evidence_start\":225,\"is_core\":true,\"match_end\":253,\"match_start\":240,\"matched_alias\":\"Elasticsearch\",\"matched_text\":\"ElasticSearch\",\"raw_field_name\":\"jobRequirement\",\"raw_ref\":\"raw/list_000029.json\",\"raw_sha256\":\"b449445bd07d58fb7e79c8105b94c40960caee998d072eb8ab8e7725c7df5347\",\"requirement_level\":\"必需\",\"rule_version\":\"skills-rules-0.3.1\",\"scope_rule_version\":\"digital_jobs_cn_core_v3.1\",\"skill_category\":\"框架/数据库/开发工具\",\"skill_name\":\"Elasticsearch\",\"source\":\"meituan\",\"source_job_id\":\"2853037190\"}]"
+        },
+        {
+          "skill_name": "Java",
+          "evidence_json": "[{\"alternative_group\":null,\"batch_id\":\"meituan_20261130T031805Z_406faaee\",\"body_hash_version\":\"skills-body-1.1\",\"body_sha256\":\"5356dff3c54dd3a061abb2a377e0af895a18bd359a4750cf867eb9503b1bbc27\",\"context_polarity\":\"positive\",\"dictionary_version\":\"skills-dict-0.2.0\",\"eligible_for_metric\":true,\"evidence\":\"1.本科及以上学历，3年及以上Java实际项目开发经验\",\"evidence_end\":27,\"evidence_field\":\"requirements_raw\",\"evidence_start\":0,\"is_core\":true,\"match_end\":19,\"match_start\":15,\"matched_alias\":\"Java\",\"matched_text\":\"Java\",\"raw_field_name\":\"jobRequirement\",\"raw_ref\":\"raw/list_000029.json\",\"raw_sha256\":\"b449445bd07d58fb7e79c8105b94c40960caee998d072eb8ab8e7725c7df5347\",\"requirement_level\":\"必需\",\"rule_version\":\"skills-rules-0.3.1\",\"scope_rule_version\":\"digital_jobs_cn_core_v3.1\",\"skill_category\":\"编程语言/标记语言\",\"skill_name\":\"Java\",\"source\":\"meituan\",\"source_job_id\":\"2853037190\"},{\"alternative_group\":null,\"batch_id\":\"meituan_20261130T031805Z_406faaee\",\"body_hash_version\":\"skills-body-1.1\",\"body_sha256\":\"5356dff3c54dd3a061abb2a377e0af895a18bd359a4750cf867eb9503b1bbc27\",\"context_polarity\":\"positive\",\"dictionary_version\":\"skills-dict-0.2.0\",\"eligible_for_metric\":true,\"evidence\":\"2.有扎实的Java基础（数据结构和算法），在多线程、并发以及网络通信方面有丰富的经验，能够熟悉使用主流开源应用框架，如Spring、MyBatis、Maven等开发技术\",\"evidence_end\":115,\"evidence_field\":\"requirements_raw\",\"evidence_start\":30,\"is_core\":true,\"match_end\":40,\"match_start\":36,\"matched_alias\":\"Java\",\"matched_text\":\"Java\",\"raw_field_name\":\"jobRequirement\",\"raw_ref\":\"raw/list_000029.json\",\"raw_sha256\":\"b449445bd07d58fb7e79c8105b94c40960caee998d072eb8ab8e7725c7df5347\",\"requirement_level\":\"必需\",\"rule_version\":\"skills-rules-0.3.1\",\"scope_rule_version\":\"digital_jobs_cn_core_v3.1\",\"skill_category\":\"编程语言/标记语言\",\"skill_name\":\"Java\",\"source\":\"meituan\",\"source_job_id\":\"2853037190\"}]"
+        }
+      ]
+    },
+    {
+      "job": {
+        "source": "meituan",
+        "source_job_id": "2971035554",
+        "date_key": 20261130,
+        "job_key": 3877,
+        "category_group": "开发",
+        "education_group": "本科",
+        "experience_group": "4年以上",
+        "title_raw": "高级开发工程师-工程效能方向",
+        "source_url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=2971035554&jobShareType=1",
+        "batch_id": "meituan_20261130T031805Z_406faaee",
+        "build_id": 15,
+        "version_key": 4824,
+        "is_core": true,
+        "body_valid": true,
+        "raw_ref": "raw/list_000046.json",
+        "raw_sha256": "9b26eefb8c521bbf110b95b42b809e41ac15f584a4f9659b3ff7637ac4872762"
+      },
+      "original_record": {
+        "batch_id": "meituan_20261130T031805Z_406faaee",
+        "category_raw": "软件",
+        "company_raw": "美团",
+        "description_raw": "1. 负责公司级研发效能平台和工具的建设，包括但不限于构建平台、发布平台、测试平台、代码平台、流水线平台等；\n2. 参与公司级研发交付流程的制定与优化，深度了解业务研发场景，提供一站式、全流程的解决方案；\n3. 把控整体项目进度，负责核心模块的技术演进和产品迭代。",
+        "education_raw": null,
+        "employment_type_raw": "社会招聘",
+        "experience_raw": null,
+        "headcount_raw": null,
+        "locations_raw": [
+          "北京市",
+          "上海市"
+        ],
+        "observed_at": "2026-11-30T03:20:35Z",
+        "parser_version": "meituan-public-1.0.0",
+        "raw_refs": [
+          {
+            "path": "raw/list_000046.json",
+            "sha256": "9b26eefb8c521bbf110b95b42b809e41ac15f584a4f9659b3ff7637ac4872762"
+          }
+        ],
+        "requirements_raw": "1.本科及以上学历，计算机相关专业，4年以上开发经验；\n2.精通至少一门主流编程语言（如Java/Python/Go等），具备扎实的编码能力和系统设计能力；\n3.有 DevOps 落地实践经验，熟悉CI/CD、自动化测试、代码质量管理等工程效能相关技术；\n4.良好的沟通能力和团队协作精神，能够独立承担复杂模块的开发与优化工作；\n5. 拥抱 AI Coding，熟悉 AI Coding 工具的应用与集成，有AI辅助开发实践经验者优先。",
+        "salary_raw": null,
+        "schema_version": "1.0",
+        "source": "meituan",
+        "source_job_id": "2971035554",
+        "source_published_at_raw": null,
+        "source_updated_at_raw": "1786690210000",
+        "source_url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=2971035554&jobShareType=1",
+        "title_raw": "高级开发工程师-工程效能方向"
+      },
+      "skill_evidence": [
+        {
+          "skill_name": "CI/CD",
+          "evidence_json": "[{\"alternative_group\":null,\"batch_id\":\"meituan_20261130T031805Z_406faaee\",\"body_hash_version\":\"skills-body-1.1\",\"body_sha256\":\"03b82a337bbc2b238bcb2f10cf9a52bfa58495eecf24ca56a3cb22e935bb1cbd\",\"context_polarity\":\"positive\",\"dictionary_version\":\"skills-dict-0.2.0\",\"eligible_for_metric\":true,\"evidence\":\"熟悉CI/CD、自动化测试、代码质量管理等工程效能相关技术\",\"evidence_end\":126,\"evidence_field\":\"requirements_raw\",\"evidence_start\":97,\"is_core\":true,\"match_end\":104,\"match_start\":99,\"matched_alias\":\"CI/CD\",\"matched_text\":\"CI/CD\",\"raw_field_name\":\"jobRequirement\",\"raw_ref\":\"raw/list_000046.json\",\"raw_sha256\":\"9b26eefb8c521bbf110b95b42b809e41ac15f584a4f9659b3ff7637ac4872762\",\"requirement_level\":\"必需\",\"rule_version\":\"skills-rules-0.3.1\",\"scope_rule_version\":\"digital_jobs_cn_core_v3.1\",\"skill_category\":\"框架/数据库/开发工具\",\"skill_name\":\"CI/CD\",\"source\":\"meituan\",\"source_job_id\":\"2971035554\"}]"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "各企业采集选择范围不同，不按目录条数给企业排名",
+    "职业方向为规则初分类，不是人工准确率结论",
+    "四来源日覆盖不完整，B04不发布趋势",
+    "这是培训规划情境，不虚构真实客户委托或课程就业效果"
+  ]
+}

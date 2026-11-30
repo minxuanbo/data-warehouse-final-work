@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "original_rows": 15387,
+  "new_rows": 15387,
+  "exact_tuple_population_equal": true,
+  "object_type": "USER_TABLE",
+  "unique_index": "ix_cd_eligible_job_skill_grain",
+  "cd_metric_bounds_seconds": 1.58,
+  "previous_test_cancelled_after_seconds_at_least": 190,
+  "main_publication_pointer": 3
+}

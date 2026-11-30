@@ -1,0 +1,9 @@
+{
+  "id": "automation",
+  "name": "数仓每日质量与交付维护",
+  "status": "ACTIVE",
+  "time_beijing": "14:30 daily",
+  "end_date": "2026-12-20",
+  "execution": "local Codex heartbeat; requires computer and Codex available",
+  "native_collection_and_processing_end": "2026-12-10"
+}

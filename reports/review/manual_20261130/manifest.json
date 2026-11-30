@@ -1,0 +1,58 @@
+{
+  "status": "prepared_not_reviewed",
+  "observation_day": "2026-11-30",
+  "jobs": 100,
+  "assigned_counts": {
+    "钟洋": 25,
+    "石雨衡": 25,
+    "闵煊博": 25,
+    "张淘然": 25
+  },
+  "human_labels_generated": false,
+  "strata": {
+    "tencent": {
+      "population": 712,
+      "sample": 25,
+      "planned_strata": {
+        "True": 13,
+        "False": 12
+      },
+      "note": "Stratified audit, not a uniform unseen generalization test; never pool unweighted precision/recall"
+    },
+    "netease": {
+      "population": 451,
+      "sample": 25,
+      "planned_strata": {
+        "True": 13,
+        "False": 3
+      },
+      "note": "Stratified audit, not a uniform unseen generalization test; never pool unweighted precision/recall"
+    },
+    "jd": {
+      "population": 178,
+      "sample": 25,
+      "planned_strata": {
+        "True": 13,
+        "False": 1
+      },
+      "note": "Stratified audit, not a uniform unseen generalization test; never pool unweighted precision/recall"
+    },
+    "meituan": {
+      "population": 2745,
+      "sample": 25,
+      "planned_strata": {
+        "True": 13,
+        "False": 12
+      },
+      "note": "Stratified audit, not a uniform unseen generalization test; never pool unweighted precision/recall"
+    }
+  },
+  "instructions": "Review CSV shows source text, not machine labels. Assigned names do not mean work has been done.",
+  "files": {
+    "source_records.jsonl": "b2fc096ae0a4b7316ff00c0cd277d3c944f9096ebd07a561ede2ba08804a15aa",
+    "张淘然_待填写.csv": "49c533f9df121254a53a9366141d9efee416dfe95d58208b2b694930958d4b88",
+    "石雨衡_待填写.csv": "b71dea866ef0e83a584e531dc224abd0c238076bb0231ab11e5a1c384b727ee7",
+    "钟洋_待填写.csv": "b88b48515bfb5d765fcb8e43c4c39d7d0f6148fd2bdcb9211ba466df39eda73d",
+    "闵煊博_待填写.csv": "8b48ca26ae1ff026d8b2db04f8074706e0a1ecc6fc2709e35b7c783baedcb62f"
+  }
+}
