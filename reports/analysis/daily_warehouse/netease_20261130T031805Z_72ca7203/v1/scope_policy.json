@@ -1,0 +1,29 @@
+{
+  "scope_version": "digital_jobs_cn_core_v3.1",
+  "enrichment_version": "daily_four_source_v1",
+  "body_hash_version": "skills-body-1.1",
+  "skill_input_fields": [
+    "description_raw",
+    "requirements_raw",
+    "additional_requirements_raw"
+  ],
+  "review_actor": "deterministic_technical_scope_rules_not_human_labels",
+  "business_scope": "Mainland public software, data, algorithms, software/game QA and operations/security roles; excludes design creation, manual annotation, pure hardware, operations and nontechnical management",
+  "sources": {
+    "netease": {
+      "excluded_jobs": {
+        "74090": "非本期软件数据数字技术职责或管理/运营岗位",
+        "74475": "非本期软件数据数字技术职责或管理/运营岗位",
+        "73830": "标题未明确属于本期数字技术方向，保守排除"
+      },
+      "additional_locations": {},
+      "experience_hint_only": []
+    }
+  },
+  "scope_notes": {
+    "input_policy": "New per-batch frozen decisions; no inherited old job-ID exceptions",
+    "source_set": "expansion-meituan-v1",
+    "human_annotation": false,
+    "changes": "v3.1 standardizes daily scope provenance; rebuild day29 before multi-day comparison"
+  }
+}

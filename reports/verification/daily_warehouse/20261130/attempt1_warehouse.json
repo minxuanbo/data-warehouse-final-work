@@ -1,0 +1,159 @@
+{
+  "status": "failed",
+  "database": "recruitment_dw_dev_expansion_v1",
+  "source_set_version": "expansion-meituan-v1",
+  "started_at": "2026-11-30T05:00:34.306074+00:00",
+  "inputs": [
+    {
+      "source": "tencent",
+      "batch_id": "tencent_20261130T031805Z_5c4151a9",
+      "load": {
+        "status": "loaded_trial",
+        "batch_id": "tencent_20261130T031805Z_5c4151a9",
+        "jobs": 712,
+        "files": 922,
+        "issues": 1339,
+        "requests": 918
+      },
+      "repeat_load": "unchanged",
+      "analysis": {
+        "status": "prepared",
+        "analysis_path": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\reports\\analysis\\daily_warehouse\\tencent_20261130T031805Z_5c4151a9\\v1",
+        "source_postings": 712,
+        "core_postings": 637,
+        "posting_skill_pairs": 2060,
+        "input_hash": "07c771794032fed10b41bfe8f2402d84cb022f1f6b1a4d65eaca09a77b127468"
+      },
+      "integrated": {
+        "status": "ready",
+        "build_id": 12,
+        "jobs": 712,
+        "core_jobs": 637,
+        "evidence": 3591,
+        "bridge_rows": 3391
+      }
+    },
+    {
+      "source": "netease",
+      "batch_id": "netease_20261130T031805Z_72ca7203",
+      "load": {
+        "status": "loaded_trial",
+        "batch_id": "netease_20261130T031805Z_72ca7203",
+        "jobs": 451,
+        "files": 264,
+        "issues": 2095,
+        "requests": 260
+      },
+      "repeat_load": "unchanged",
+      "analysis": {
+        "status": "prepared",
+        "analysis_path": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\reports\\analysis\\daily_warehouse\\netease_20261130T031805Z_72ca7203\\v1",
+        "source_postings": 451,
+        "core_postings": 448,
+        "posting_skill_pairs": 1280,
+        "input_hash": "f30ec2893913b5175bb19fe8e40d99b1f6e0329ef2a652cedc1c79536fa646df"
+      },
+      "integrated": {
+        "status": "ready",
+        "build_id": 13,
+        "jobs": 451,
+        "core_jobs": 448,
+        "evidence": 2109,
+        "bridge_rows": 1997
+      }
+    },
+    {
+      "source": "jd",
+      "batch_id": "jd_20261130T031805Z_8d964662",
+      "load": {
+        "status": "loaded_trial",
+        "batch_id": "jd_20261130T031805Z_8d964662",
+        "jobs": 178,
+        "files": 152,
+        "issues": 1276,
+        "requests": 148
+      },
+      "repeat_load": "unchanged",
+      "analysis": {
+        "status": "prepared",
+        "analysis_path": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\reports\\analysis\\daily_warehouse\\jd_20261130T031805Z_8d964662\\v1",
+        "source_postings": 178,
+        "core_postings": 177,
+        "posting_skill_pairs": 214,
+        "input_hash": "b895eead23481b5e17025b5d224e71475411447cc65ce62be663288af7a8b335"
+      },
+      "integrated": {
+        "status": "ready",
+        "build_id": 14,
+        "jobs": 178,
+        "core_jobs": 177,
+        "evidence": 325,
+        "bridge_rows": 317
+      }
+    },
+    {
+      "source": "meituan",
+      "batch_id": "meituan_20261130T031805Z_406faaee",
+      "load": {
+        "status": "loaded_trial",
+        "batch_id": "meituan_20261130T031805Z_406faaee",
+        "jobs": 2745,
+        "files": 64,
+        "issues": 5,
+        "requests": 60
+      },
+      "repeat_load": "unchanged",
+      "analysis": {
+        "status": "prepared",
+        "analysis_path": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\reports\\analysis\\daily_warehouse\\meituan_20261130T031805Z_406faaee\\v1",
+        "source_postings": 2745,
+        "core_postings": 358,
+        "posting_skill_pairs": 774,
+        "input_hash": "f41d5ca577c44c57a2097039205f7202dea9e878cea4a8ad5e474228663f6478"
+      },
+      "integrated": {
+        "status": "ready",
+        "build_id": 15,
+        "jobs": 2745,
+        "core_jobs": 358,
+        "evidence": 1817,
+        "bridge_rows": 1747
+      }
+    }
+  ],
+  "selected_release_before": {
+    "release_id": 3,
+    "snapshot_rows": 1579,
+    "core_rows": 1556,
+    "skill_pairs": 4000,
+    "release_inputs": [
+      [
+        "jd_20261120T152717Z_b825c288",
+        7
+      ],
+      [
+        "netease_20261120T145742Z_a2a9c5c5",
+        5
+      ],
+      [
+        "tencent_20261120T145742Z_cb8952ee",
+        4
+      ],
+      [
+        "xiaomi_20261120T152702Z_470b8a89",
+        6
+      ]
+    ]
+  },
+  "candidate_release": {
+    "status": "ready",
+    "release_id": 4,
+    "channel": "sample",
+    "source_observations": 4086,
+    "dates": [
+      "2026-11-30"
+    ]
+  },
+  "error": "dbt validation failed; publication unchanged",
+  "finished_at": "2026-11-30T05:08:09.565569+00:00"
+}
