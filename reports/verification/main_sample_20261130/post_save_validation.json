@@ -1,0 +1,114 @@
+{
+  "builds": [
+    {
+      "source": "jd",
+      "build_id": 14,
+      "batch_id": "jd_20261130T031805Z_8d964662",
+      "scope_version": "digital_jobs_cn_core_v3.1",
+      "rule_version": "skills-rules-0.3.1",
+      "dictionary_version": "skills-dict-0.2.0",
+      "body_hash_version": "skills-body-1.1",
+      "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
+      "source_posting_count": 178,
+      "core_posting_count": 177,
+      "skill_denominator": 177,
+      "additional_requirements_count": 0,
+      "location_conflict_count": 0,
+      "experience_conflict_count": 0,
+      "education_conflict_count": 0,
+      "experience_hint_count": 0
+    },
+    {
+      "source": "meituan",
+      "build_id": 15,
+      "batch_id": "meituan_20261130T031805Z_406faaee",
+      "scope_version": "digital_jobs_cn_core_v3.1",
+      "rule_version": "skills-rules-0.3.1",
+      "dictionary_version": "skills-dict-0.2.0",
+      "body_hash_version": "skills-body-1.1",
+      "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
+      "source_posting_count": 2745,
+      "core_posting_count": 358,
+      "skill_denominator": 358,
+      "additional_requirements_count": 0,
+      "location_conflict_count": 0,
+      "experience_conflict_count": 0,
+      "education_conflict_count": 0,
+      "experience_hint_count": 0
+    },
+    {
+      "source": "netease",
+      "build_id": 13,
+      "batch_id": "netease_20261130T031805Z_72ca7203",
+      "scope_version": "digital_jobs_cn_core_v3.1",
+      "rule_version": "skills-rules-0.3.1",
+      "dictionary_version": "skills-dict-0.2.0",
+      "body_hash_version": "skills-body-1.1",
+      "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
+      "source_posting_count": 451,
+      "core_posting_count": 448,
+      "skill_denominator": 448,
+      "additional_requirements_count": 0,
+      "location_conflict_count": 0,
+      "experience_conflict_count": 0,
+      "education_conflict_count": 0,
+      "experience_hint_count": 0
+    },
+    {
+      "source": "tencent",
+      "build_id": 12,
+      "batch_id": "tencent_20261130T031805Z_5c4151a9",
+      "scope_version": "digital_jobs_cn_core_v3.1",
+      "rule_version": "skills-rules-0.3.1",
+      "dictionary_version": "skills-dict-0.2.0",
+      "body_hash_version": "skills-body-1.1",
+      "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
+      "source_posting_count": 712,
+      "core_posting_count": 637,
+      "skill_denominator": 637,
+      "additional_requirements_count": 226,
+      "location_conflict_count": 0,
+      "experience_conflict_count": 0,
+      "education_conflict_count": 0,
+      "experience_hint_count": 0
+    }
+  ],
+  "results": [
+    {
+      "passed": true,
+      "name": "all_sources",
+      "actual": {
+        "job_skill_pairs": 4328,
+        "core": 1620,
+        "denominator": 1620,
+        "skill_share": 0.7345679012345679,
+        "skilled_jobs": 1190,
+        "combination_jobs": 980,
+        "eligible_evidence": 5044
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_all",
+      "actual": {
+        "newly_observed": null,
+        "core": 1620,
+        "denominator": 1620,
+        "skilled": 1190,
+        "share": 0.7345679012345679
+      }
+    },
+    {
+      "passed": true,
+      "name": "evidence_population_meituan_cpp_unknown",
+      "actual": {
+        "visible": 1
+      }
+    }
+  ],
+  "model_definition_sha256": "eea51da377227d78ea0faf473777daf84a672fe1cdf916699957c79664a6f301",
+  "checked_at_utc": "2026-11-30T06:07:23.4356184Z",
+  "cases_sha256": "da6b3cae0bc92a1ab67f15b86ee5615682222805d48158e48609e6fa6b175289",
+  "case_count": 3,
+  "status": "passed"
+}

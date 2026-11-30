@@ -2,17 +2,27 @@ param(
     [Parameter(Mandatory=$true)][int]$Port,
     [Parameter(Mandatory=$true)][string]$DefinitionPath,
     [Parameter(Mandatory=$true)][string]$OutputPath,
+    [int]$ApprovedMainRelease=0,
     [string]$DesktopBin='C:\Program Files\Microsoft Power BI Desktop\bin'
 )
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
 $localRoot=[IO.Path]::GetFullPath((Join-Path $root '.local'))+[IO.Path]::DirectorySeparatorChar
 $resolved=[IO.Path]::GetFullPath($DefinitionPath)
-if (-not $resolved.StartsWith($localRoot,[StringComparison]::OrdinalIgnoreCase)) { throw 'Only .local preview definitions are allowed' }
+$mainRepair=$ApprovedMainRelease -gt 0
+if ($mainRepair) {
+    $selection=Get-Content -LiteralPath (Join-Path $root 'dashboards/powerbi/release_selection.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+    if ($selection.release_id -ne $ApprovedMainRelease -or $selection.database -ne 'recruitment_dw_dev_expansion_v1') { throw 'Approved main release does not match current report selection' }
+} elseif (-not $resolved.StartsWith($localRoot,[StringComparison]::OrdinalIgnoreCase)) { throw 'Only .local preview definitions are allowed without an explicitly approved main release' }
 $definition=Get-Content -LiteralPath $resolved -Raw -Encoding UTF8 | ConvertFrom-Json
 if (@($definition.model.relationships | Where-Object { $_.name -notlike 'DW_*' }).Count -or @($definition.model.relationships).Count -ne 17) { throw 'Expected exactly 17 explicit DW relationships in the pre-refresh contract' }
 $expressions=@($definition.model.tables | ForEach-Object { $_.partitions[0].source.expression -join "`n" })
-if (@($expressions | Where-Object { $_ -notmatch 'database=recruitment_dw_dev_repro_' }).Count) { throw 'All preview queries must use isolated reproduction databases' }
+$databasePattern=if ($mainRepair) {'database='+[regex]::Escape($selection.database)+';'} else {'database=recruitment_dw_dev_repro_'}
+if (@($expressions | Where-Object { $_ -notmatch $databasePattern }).Count) { throw 'All queries must use the selected preview or approved main database' }
+if ($mainRepair) {
+    $snapshot=$definition.model.tables | Where-Object name -eq 'SnapshotJobs'
+    if (($snapshot.partitions[0].source.expression -join "`n") -notmatch ('release_id='+$ApprovedMainRelease+'\b')) { throw 'Expected definition does not pin the approved main release' }
+}
 [Reflection.Assembly]::LoadFrom((Join-Path $DesktopBin 'Microsoft.PowerBI.Tabular.dll')) | Out-Null
 $server=New-Object Microsoft.AnalysisServices.Tabular.Server
 $server.Connect("localhost:$Port")
@@ -38,7 +48,7 @@ try {
     if ($kept.Count -ne $expectedKeys.Count) { throw 'Missing explicit relationships; inspect manually' }
     foreach($item in $removed) { $model.Relationships.Remove($item.name) }
     if ($removed.Count) { $model.SaveChanges() }
-    $record=@{status='removed_automatic_preview_relations';checked_at_utc=[DateTime]::UtcNow.ToString('o');definition=$resolved;removed=$removed;remaining=$model.Relationships.Count;main_changed=$false}
+    $record=@{status='checked_explicit_relations';checked_at_utc=[DateTime]::UtcNow.ToString('o');definition=$resolved;removed=$removed;remaining=$model.Relationships.Count;main_report_target=$mainRepair;main_changed=($mainRepair -and $removed.Count -gt 0);approved_main_release=$ApprovedMainRelease}
     [IO.File]::WriteAllText([IO.Path]::GetFullPath($OutputPath),($record | ConvertTo-Json -Depth 8)+"`n",[Text.UTF8Encoding]::new($false))
-    Write-Output "Preview: removed $($removed.Count) automatic relations; kept $($model.Relationships.Count) explicit relations"
+    Write-Output "Selected report: removed $($removed.Count) automatic relations; kept $($model.Relationships.Count) explicit relations"
 } finally { $server.Disconnect() }

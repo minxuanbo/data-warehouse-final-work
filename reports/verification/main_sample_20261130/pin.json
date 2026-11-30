@@ -1,0 +1,22 @@
+{
+  "pin": {
+    "database": "recruitment_dw_dev_expansion_v1",
+    "release_id": 4,
+    "build_ids": [
+      14,
+      15,
+      13,
+      12
+    ],
+    "status": "passed",
+    "relationship_count": 17,
+    "tables": 17
+  },
+  "detail": {
+    "status": "refined_selected_report_detail",
+    "project": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\dashboards\\powerbi",
+    "core_only": true,
+    "selected_skill_union_only": true,
+    "zero_skill_retained_when_unfiltered": true
+  }
+}

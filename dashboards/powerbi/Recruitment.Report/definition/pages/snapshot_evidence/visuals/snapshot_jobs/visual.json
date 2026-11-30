@@ -134,6 +134,21 @@
               "queryRef": "SnapshotJobs.education_basis_label",
               "nativeQueryRef": "education_basis_label",
               "displayName": "学历依据"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SnapshotJobs"
+                    }
+                  },
+                  "Property": "快照证据行可见"
+                }
+              },
+              "queryRef": "SnapshotJobs.快照证据行可见",
+              "nativeQueryRef": "快照证据行可见",
+              "displayName": "分析人群内岗位"
             }
           ]
         }

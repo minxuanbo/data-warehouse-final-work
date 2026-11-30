@@ -1,18 +1,35 @@
 {
-  "input": "fixed source + C scope policy; no SQL aggregates used",
   "builds": [
     {
       "source": "jd",
-      "build_id": 7,
-      "batch_id": "jd_20261120T152717Z_b825c288",
-      "scope_version": "digital_jobs_cn_core_v2.1",
+      "build_id": 14,
+      "batch_id": "jd_20261130T031805Z_8d964662",
+      "scope_version": "digital_jobs_cn_core_v3.1",
       "rule_version": "skills-rules-0.3.1",
       "dictionary_version": "skills-dict-0.2.0",
       "body_hash_version": "skills-body-1.1",
       "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
-      "source_posting_count": 200,
-      "core_posting_count": 199,
-      "skill_denominator": 199,
+      "source_posting_count": 178,
+      "core_posting_count": 177,
+      "skill_denominator": 177,
+      "additional_requirements_count": 0,
+      "location_conflict_count": 0,
+      "experience_conflict_count": 0,
+      "education_conflict_count": 0,
+      "experience_hint_count": 0
+    },
+    {
+      "source": "meituan",
+      "build_id": 15,
+      "batch_id": "meituan_20261130T031805Z_406faaee",
+      "scope_version": "digital_jobs_cn_core_v3.1",
+      "rule_version": "skills-rules-0.3.1",
+      "dictionary_version": "skills-dict-0.2.0",
+      "body_hash_version": "skills-body-1.1",
+      "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
+      "source_posting_count": 2745,
+      "core_posting_count": 358,
+      "skill_denominator": 358,
       "additional_requirements_count": 0,
       "location_conflict_count": 0,
       "experience_conflict_count": 0,
@@ -21,96 +38,79 @@
     },
     {
       "source": "netease",
-      "build_id": 5,
-      "batch_id": "netease_20261120T145742Z_a2a9c5c5",
-      "scope_version": "digital_jobs_cn_core_v2.1",
+      "build_id": 13,
+      "batch_id": "netease_20261130T031805Z_72ca7203",
+      "scope_version": "digital_jobs_cn_core_v3.1",
       "rule_version": "skills-rules-0.3.1",
       "dictionary_version": "skills-dict-0.2.0",
       "body_hash_version": "skills-body-1.1",
       "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
-      "source_posting_count": 448,
-      "core_posting_count": 444,
-      "skill_denominator": 444,
+      "source_posting_count": 451,
+      "core_posting_count": 448,
+      "skill_denominator": 448,
       "additional_requirements_count": 0,
       "location_conflict_count": 0,
-      "experience_conflict_count": 0,
-      "education_conflict_count": 5,
-      "experience_hint_count": 0
-    },
-    {
-      "source": "tencent",
-      "build_id": 4,
-      "batch_id": "tencent_20261120T145742Z_cb8952ee",
-      "scope_version": "digital_jobs_cn_core_v2.1",
-      "rule_version": "skills-rules-0.3.1",
-      "dictionary_version": "skills-dict-0.2.0",
-      "body_hash_version": "skills-body-1.1",
-      "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
-      "source_posting_count": 431,
-      "core_posting_count": 416,
-      "skill_denominator": 416,
-      "additional_requirements_count": 143,
-      "location_conflict_count": 31,
       "experience_conflict_count": 0,
       "education_conflict_count": 0,
       "experience_hint_count": 0
     },
     {
-      "source": "xiaomi",
-      "build_id": 6,
-      "batch_id": "xiaomi_20261120T152702Z_470b8a89",
-      "scope_version": "digital_jobs_cn_core_v2.1",
+      "source": "tencent",
+      "build_id": 12,
+      "batch_id": "tencent_20261130T031805Z_5c4151a9",
+      "scope_version": "digital_jobs_cn_core_v3.1",
       "rule_version": "skills-rules-0.3.1",
       "dictionary_version": "skills-dict-0.2.0",
       "body_hash_version": "skills-body-1.1",
       "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
-      "source_posting_count": 500,
-      "core_posting_count": 497,
-      "skill_denominator": 497,
-      "additional_requirements_count": 0,
+      "source_posting_count": 712,
+      "core_posting_count": 637,
+      "skill_denominator": 637,
+      "additional_requirements_count": 226,
       "location_conflict_count": 0,
       "experience_conflict_count": 0,
       "education_conflict_count": 0,
       "experience_hint_count": 0
     }
   ],
+  "input": "fixed source files + independent Python sets; approved sources and body populations are data-derived; skill multi-select is union",
   "cases": [
     {
       "name": "all_sources",
       "dax": "EVALUATE ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数])",
       "expected": {
-        "core": 1556,
-        "denominator": 1556,
-        "job_skill_pairs": 4000,
-        "skilled_jobs": 1148,
-        "skill_share": 0.7377892030848329,
-        "eligible_evidence": 4761,
-        "combination_jobs": 939
+        "core": 1620,
+        "denominator": 1620,
+        "job_skill_pairs": 4328,
+        "skilled_jobs": 1190,
+        "skill_share": 0.7345679012345679,
+        "eligible_evidence": 5044,
+        "combination_jobs": 980
       }
     },
     {
       "name": "jd",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]))",
       "expected": {
-        "core": 199,
-        "denominator": 199,
-        "job_skill_pairs": 263,
-        "skilled_jobs": 75,
-        "skill_share": 0.3768844221105528,
-        "eligible_evidence": 297,
-        "combination_jobs": 56
+        "core": 177,
+        "denominator": 177,
+        "job_skill_pairs": 214,
+        "skilled_jobs": 61,
+        "skill_share": 0.3446327683615819,
+        "eligible_evidence": 239,
+        "combination_jobs": 48
       }
     },
     {
       "name": "jd_city_上海",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"上海\"}, CityJobs[city]))",
       "expected": {
-        "core": 16,
-        "denominator": 16,
-        "job_skill_pairs": 10,
-        "skilled_jobs": 5,
-        "skill_share": 0.3125,
-        "eligible_evidence": 12,
+        "core": 13,
+        "denominator": 13,
+        "job_skill_pairs": 7,
+        "skilled_jobs": 2,
+        "skill_share": 0.15384615384615385,
+        "eligible_evidence": 9,
         "combination_jobs": 2
       }
     },
@@ -118,13 +118,13 @@
       "name": "jd_city_北京",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"北京\"}, CityJobs[city]))",
       "expected": {
-        "core": 152,
-        "denominator": 152,
-        "job_skill_pairs": 228,
-        "skilled_jobs": 62,
-        "skill_share": 0.40789473684210525,
-        "eligible_evidence": 260,
-        "combination_jobs": 48
+        "core": 136,
+        "denominator": 136,
+        "job_skill_pairs": 189,
+        "skilled_jobs": 52,
+        "skill_share": 0.38235294117647056,
+        "eligible_evidence": 212,
+        "combination_jobs": 41
       }
     },
     {
@@ -157,13 +157,13 @@
       "name": "jd_city_广东省",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"广东省\"}, CityJobs[city]))",
       "expected": {
-        "core": 22,
-        "denominator": 22,
-        "job_skill_pairs": 20,
-        "skilled_jobs": 6,
-        "skill_share": 0.2727272727272727,
-        "eligible_evidence": 20,
-        "combination_jobs": 5
+        "core": 20,
+        "denominator": 20,
+        "job_skill_pairs": 13,
+        "skilled_jobs": 5,
+        "skill_share": 0.25,
+        "eligible_evidence": 13,
+        "combination_jobs": 4
       }
     },
     {
@@ -183,11 +183,11 @@
       "name": "jd_city_海南省",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"海南省\"}, CityJobs[city]))",
       "expected": {
-        "core": 3,
-        "denominator": 3,
+        "core": 2,
+        "denominator": 2,
         "job_skill_pairs": 1,
         "skilled_jobs": 1,
-        "skill_share": 0.3333333333333333,
+        "skill_share": 0.5,
         "eligible_evidence": 1,
         "combination_jobs": 0
       }
@@ -248,26 +248,26 @@
       "name": "jd_experience_3-5年",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"3-5年\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 7,
-        "denominator": 7,
-        "job_skill_pairs": 22,
-        "skilled_jobs": 7,
+        "core": 5,
+        "denominator": 5,
+        "job_skill_pairs": 15,
+        "skilled_jobs": 5,
         "skill_share": 1.0,
-        "eligible_evidence": 26,
-        "combination_jobs": 5
+        "eligible_evidence": 17,
+        "combination_jobs": 4
       }
     },
     {
       "name": "jd_experience_3年以上",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"3年以上\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 12,
-        "denominator": 12,
-        "job_skill_pairs": 42,
-        "skilled_jobs": 9,
-        "skill_share": 0.75,
-        "eligible_evidence": 42,
-        "combination_jobs": 9
+        "core": 11,
+        "denominator": 11,
+        "job_skill_pairs": 37,
+        "skilled_jobs": 8,
+        "skill_share": 0.7272727272727273,
+        "eligible_evidence": 37,
+        "combination_jobs": 8
       }
     },
     {
@@ -287,13 +287,13 @@
       "name": "jd_experience_5年以上",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"5年以上\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 10,
-        "denominator": 10,
-        "job_skill_pairs": 36,
-        "skilled_jobs": 6,
-        "skill_share": 0.6,
-        "eligible_evidence": 39,
-        "combination_jobs": 6
+        "core": 9,
+        "denominator": 9,
+        "job_skill_pairs": 29,
+        "skilled_jobs": 5,
+        "skill_share": 0.5555555555555556,
+        "eligible_evidence": 31,
+        "combination_jobs": 5
       }
     },
     {
@@ -313,65 +313,65 @@
       "name": "jd_experience_未注明",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"未注明\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 160,
-        "denominator": 160,
-        "job_skill_pairs": 125,
-        "skilled_jobs": 44,
-        "skill_share": 0.275,
-        "eligible_evidence": 146,
-        "combination_jobs": 28
+        "core": 142,
+        "denominator": 142,
+        "job_skill_pairs": 95,
+        "skilled_jobs": 34,
+        "skill_share": 0.23943661971830985,
+        "eligible_evidence": 110,
+        "combination_jobs": 23
       }
     },
     {
       "name": "jd_education_未注明",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"未注明\"}, Jobs[education_group]))",
       "expected": {
-        "core": 141,
-        "denominator": 141,
-        "job_skill_pairs": 73,
-        "skilled_jobs": 30,
-        "skill_share": 0.2127659574468085,
-        "eligible_evidence": 86,
-        "combination_jobs": 16
+        "core": 125,
+        "denominator": 125,
+        "job_skill_pairs": 54,
+        "skilled_jobs": 22,
+        "skill_share": 0.176,
+        "eligible_evidence": 66,
+        "combination_jobs": 13
       }
     },
     {
       "name": "jd_education_本科",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"本科\"}, Jobs[education_group]))",
       "expected": {
-        "core": 43,
-        "denominator": 43,
-        "job_skill_pairs": 138,
-        "skilled_jobs": 31,
-        "skill_share": 0.7209302325581395,
-        "eligible_evidence": 157,
-        "combination_jobs": 27
+        "core": 39,
+        "denominator": 39,
+        "job_skill_pairs": 117,
+        "skilled_jobs": 27,
+        "skill_share": 0.6923076923076923,
+        "eligible_evidence": 129,
+        "combination_jobs": 24
       }
     },
     {
       "name": "jd_education_硕士",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"硕士\"}, Jobs[education_group]))",
       "expected": {
-        "core": 15,
-        "denominator": 15,
-        "job_skill_pairs": 52,
-        "skilled_jobs": 14,
-        "skill_share": 0.9333333333333333,
-        "eligible_evidence": 54,
-        "combination_jobs": 13
+        "core": 13,
+        "denominator": 13,
+        "job_skill_pairs": 43,
+        "skilled_jobs": 12,
+        "skill_share": 0.9230769230769231,
+        "eligible_evidence": 44,
+        "combination_jobs": 11
       }
     },
     {
       "name": "jd_Python_denominator",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"Python\"}, Skills[skill_name]))",
       "expected": {
-        "core": 199,
-        "denominator": 199,
-        "job_skill_pairs": 19,
-        "skilled_jobs": 19,
-        "skill_share": 0.09547738693467336,
-        "eligible_evidence": 19,
-        "combination_jobs": 56
+        "core": 177,
+        "denominator": 177,
+        "job_skill_pairs": 16,
+        "skilled_jobs": 16,
+        "skill_share": 0.0903954802259887,
+        "eligible_evidence": 16,
+        "combination_jobs": 48
       }
     },
     {
@@ -391,12 +391,12 @@
       "name": "jd_Python_SQL_pair",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"Python + SQL\"}, Pairs[pair_label]))",
       "expected": {
-        "core": 199,
-        "denominator": 199,
-        "job_skill_pairs": 263,
-        "skilled_jobs": 75,
-        "skill_share": 0.3768844221105528,
-        "eligible_evidence": 297,
+        "core": 177,
+        "denominator": 177,
+        "job_skill_pairs": 214,
+        "skilled_jobs": 61,
+        "skill_share": 0.3446327683615819,
+        "eligible_evidence": 239,
         "combination_jobs": 1
       }
     },
@@ -415,20 +415,20 @@
     },
     {
       "name": "jd_city_experience_category",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"未注明\"}, Jobs[experience_group]),TREATAS({\"研发类\"}, Jobs[source_category_group]),TREATAS({\"广东省\"}, CityJobs[city]))",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"未注明\"}, Jobs[experience_group]),TREATAS({\"研发类\"}, Jobs[source_category_group]),TREATAS({\"北京\"}, CityJobs[city]))",
       "expected": {
-        "core": 16,
-        "denominator": 16,
-        "job_skill_pairs": 11,
-        "skilled_jobs": 3,
-        "skill_share": 0.1875,
-        "eligible_evidence": 11,
-        "combination_jobs": 2
+        "core": 103,
+        "denominator": 103,
+        "job_skill_pairs": 84,
+        "skilled_jobs": 29,
+        "skill_share": 0.2815533980582524,
+        "eligible_evidence": 99,
+        "combination_jobs": 20
       }
     },
     {
       "name": "jd_no_match_body_kept",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"228051\"}, Jobs[source_job_id]))",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"jd\"}, Builds[source]),TREATAS({\"228262\"}, Jobs[source_job_id]))",
       "expected": {
         "core": 1,
         "denominator": 1,
@@ -453,29 +453,497 @@
       }
     },
     {
+      "name": "meituan",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]))",
+      "expected": {
+        "core": 358,
+        "denominator": 358,
+        "job_skill_pairs": 774,
+        "skilled_jobs": 257,
+        "skill_share": 0.7178770949720671,
+        "eligible_evidence": 869,
+        "combination_jobs": 194
+      }
+    },
+    {
+      "name": "meituan_city_上海",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"上海\"}, CityJobs[city]))",
+      "expected": {
+        "core": 120,
+        "denominator": 120,
+        "job_skill_pairs": 256,
+        "skilled_jobs": 91,
+        "skill_share": 0.7583333333333333,
+        "eligible_evidence": 281,
+        "combination_jobs": 65
+      }
+    },
+    {
+      "name": "meituan_city_北京",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"北京\"}, CityJobs[city]))",
+      "expected": {
+        "core": 322,
+        "denominator": 322,
+        "job_skill_pairs": 692,
+        "skilled_jobs": 228,
+        "skill_share": 0.7080745341614907,
+        "eligible_evidence": 783,
+        "combination_jobs": 176
+      }
+    },
+    {
+      "name": "meituan_city_广州",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"广州\"}, CityJobs[city]))",
+      "expected": {
+        "core": 1,
+        "denominator": 1,
+        "job_skill_pairs": 2,
+        "skilled_jobs": 1,
+        "skill_share": 1.0,
+        "eligible_evidence": 2,
+        "combination_jobs": 1
+      }
+    },
+    {
+      "name": "meituan_city_成都",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"成都\"}, CityJobs[city]))",
+      "expected": {
+        "core": 24,
+        "denominator": 24,
+        "job_skill_pairs": 54,
+        "skilled_jobs": 21,
+        "skill_share": 0.875,
+        "eligible_evidence": 65,
+        "combination_jobs": 14
+      }
+    },
+    {
+      "name": "meituan_city_杭州",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"杭州\"}, CityJobs[city]))",
+      "expected": {
+        "core": 2,
+        "denominator": 2,
+        "job_skill_pairs": 3,
+        "skilled_jobs": 2,
+        "skill_share": 1.0,
+        "eligible_evidence": 3,
+        "combination_jobs": 1
+      }
+    },
+    {
+      "name": "meituan_city_武汉",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"武汉\"}, CityJobs[city]))",
+      "expected": {
+        "core": 1,
+        "denominator": 1,
+        "job_skill_pairs": 2,
+        "skilled_jobs": 1,
+        "skill_share": 1.0,
+        "eligible_evidence": 2,
+        "combination_jobs": 1
+      }
+    },
+    {
+      "name": "meituan_city_深圳",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"深圳\"}, CityJobs[city]))",
+      "expected": {
+        "core": 48,
+        "denominator": 48,
+        "job_skill_pairs": 100,
+        "skilled_jobs": 38,
+        "skill_share": 0.7916666666666666,
+        "eligible_evidence": 109,
+        "combination_jobs": 30
+      }
+    },
+    {
+      "name": "meituan_city_石家庄",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"石家庄\"}, CityJobs[city]))",
+      "expected": {
+        "core": 1,
+        "denominator": 1,
+        "job_skill_pairs": 2,
+        "skilled_jobs": 1,
+        "skill_share": 1.0,
+        "eligible_evidence": 2,
+        "combination_jobs": 1
+      }
+    },
+    {
+      "name": "meituan_city_西安",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"西安\"}, CityJobs[city]))",
+      "expected": {
+        "core": 1,
+        "denominator": 1,
+        "job_skill_pairs": 2,
+        "skilled_jobs": 1,
+        "skill_share": 1.0,
+        "eligible_evidence": 2,
+        "combination_jobs": 1
+      }
+    },
+    {
+      "name": "meituan_experience_1-3年",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"1-3年\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 2,
+        "denominator": 2,
+        "job_skill_pairs": 0,
+        "skilled_jobs": 0,
+        "skill_share": 0.0,
+        "eligible_evidence": 0,
+        "combination_jobs": 0
+      }
+    },
+    {
+      "name": "meituan_experience_1-5年",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"1-5年\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 2,
+        "denominator": 2,
+        "job_skill_pairs": 7,
+        "skilled_jobs": 2,
+        "skill_share": 1.0,
+        "eligible_evidence": 7,
+        "combination_jobs": 1
+      }
+    },
+    {
+      "name": "meituan_experience_1年以上",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"1年以上\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 7,
+        "denominator": 7,
+        "job_skill_pairs": 26,
+        "skilled_jobs": 6,
+        "skill_share": 0.8571428571428571,
+        "eligible_evidence": 28,
+        "combination_jobs": 6
+      }
+    },
+    {
+      "name": "meituan_experience_2-3年",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"2-3年\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 1,
+        "denominator": 1,
+        "job_skill_pairs": 7,
+        "skilled_jobs": 1,
+        "skill_share": 1.0,
+        "eligible_evidence": 9,
+        "combination_jobs": 1
+      }
+    },
+    {
+      "name": "meituan_experience_2年以上",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"2年以上\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 26,
+        "denominator": 26,
+        "job_skill_pairs": 51,
+        "skilled_jobs": 17,
+        "skill_share": 0.6538461538461539,
+        "eligible_evidence": 56,
+        "combination_jobs": 14
+      }
+    },
+    {
+      "name": "meituan_experience_3-5年",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"3-5年\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 1,
+        "denominator": 1,
+        "job_skill_pairs": 1,
+        "skilled_jobs": 1,
+        "skill_share": 1.0,
+        "eligible_evidence": 1,
+        "combination_jobs": 0
+      }
+    },
+    {
+      "name": "meituan_experience_3-6年",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"3-6年\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 1,
+        "denominator": 1,
+        "job_skill_pairs": 3,
+        "skilled_jobs": 1,
+        "skill_share": 1.0,
+        "eligible_evidence": 4,
+        "combination_jobs": 1
+      }
+    },
+    {
+      "name": "meituan_experience_3年以上",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"3年以上\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 106,
+        "denominator": 106,
+        "job_skill_pairs": 238,
+        "skilled_jobs": 86,
+        "skill_share": 0.8113207547169812,
+        "eligible_evidence": 261,
+        "combination_jobs": 63
+      }
+    },
+    {
+      "name": "meituan_experience_4年",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"4年\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 1,
+        "denominator": 1,
+        "job_skill_pairs": 5,
+        "skilled_jobs": 1,
+        "skill_share": 1.0,
+        "eligible_evidence": 5,
+        "combination_jobs": 1
+      }
+    },
+    {
+      "name": "meituan_experience_4年以上",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"4年以上\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 11,
+        "denominator": 11,
+        "job_skill_pairs": 16,
+        "skilled_jobs": 6,
+        "skill_share": 0.5454545454545454,
+        "eligible_evidence": 18,
+        "combination_jobs": 4
+      }
+    },
+    {
+      "name": "meituan_experience_5年",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"5年\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 2,
+        "denominator": 2,
+        "job_skill_pairs": 7,
+        "skilled_jobs": 2,
+        "skill_share": 1.0,
+        "eligible_evidence": 16,
+        "combination_jobs": 2
+      }
+    },
+    {
+      "name": "meituan_experience_5年以上",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"5年以上\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 31,
+        "denominator": 31,
+        "job_skill_pairs": 85,
+        "skilled_jobs": 23,
+        "skill_share": 0.7419354838709677,
+        "eligible_evidence": 97,
+        "combination_jobs": 21
+      }
+    },
+    {
+      "name": "meituan_experience_6年以上",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"6年以上\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 3,
+        "denominator": 3,
+        "job_skill_pairs": 6,
+        "skilled_jobs": 2,
+        "skill_share": 0.6666666666666666,
+        "eligible_evidence": 11,
+        "combination_jobs": 2
+      }
+    },
+    {
+      "name": "meituan_experience_8年以上",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"8年以上\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 2,
+        "denominator": 2,
+        "job_skill_pairs": 0,
+        "skilled_jobs": 0,
+        "skill_share": 0.0,
+        "eligible_evidence": 0,
+        "combination_jobs": 0
+      }
+    },
+    {
+      "name": "meituan_experience_待确认",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"待确认\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 8,
+        "denominator": 8,
+        "job_skill_pairs": 18,
+        "skilled_jobs": 6,
+        "skill_share": 0.75,
+        "eligible_evidence": 20,
+        "combination_jobs": 2
+      }
+    },
+    {
+      "name": "meituan_experience_未注明",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"未注明\"}, Jobs[experience_group]))",
+      "expected": {
+        "core": 154,
+        "denominator": 154,
+        "job_skill_pairs": 304,
+        "skilled_jobs": 103,
+        "skill_share": 0.6688311688311688,
+        "eligible_evidence": 336,
+        "combination_jobs": 76
+      }
+    },
+    {
+      "name": "meituan_education_未注明",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"未注明\"}, Jobs[education_group]))",
+      "expected": {
+        "core": 123,
+        "denominator": 123,
+        "job_skill_pairs": 260,
+        "skilled_jobs": 88,
+        "skill_share": 0.7154471544715447,
+        "eligible_evidence": 298,
+        "combination_jobs": 66
+      }
+    },
+    {
+      "name": "meituan_education_本科",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"本科\"}, Jobs[education_group]))",
+      "expected": {
+        "core": 166,
+        "denominator": 166,
+        "job_skill_pairs": 354,
+        "skilled_jobs": 120,
+        "skill_share": 0.7228915662650602,
+        "eligible_evidence": 410,
+        "combination_jobs": 85
+      }
+    },
+    {
+      "name": "meituan_education_硕士",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"硕士\"}, Jobs[education_group]))",
+      "expected": {
+        "core": 69,
+        "denominator": 69,
+        "job_skill_pairs": 160,
+        "skilled_jobs": 49,
+        "skill_share": 0.7101449275362319,
+        "eligible_evidence": 161,
+        "combination_jobs": 43
+      }
+    },
+    {
+      "name": "meituan_Python_denominator",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"Python\"}, Skills[skill_name]))",
+      "expected": {
+        "core": 358,
+        "denominator": 358,
+        "job_skill_pairs": 73,
+        "skilled_jobs": 73,
+        "skill_share": 0.20391061452513967,
+        "eligible_evidence": 73,
+        "combination_jobs": 194
+      }
+    },
+    {
+      "name": "meituan_city_Python",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"Python\"}, Skills[skill_name]),TREATAS({\"杭州\"}, CityJobs[city]))",
+      "expected": {
+        "core": 2,
+        "denominator": 2,
+        "job_skill_pairs": 1,
+        "skilled_jobs": 1,
+        "skill_share": 0.5,
+        "eligible_evidence": 1,
+        "combination_jobs": 1
+      }
+    },
+    {
+      "name": "meituan_Python_SQL_pair",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"Python + SQL\"}, Pairs[pair_label]))",
+      "expected": {
+        "core": 358,
+        "denominator": 358,
+        "job_skill_pairs": 774,
+        "skilled_jobs": 257,
+        "skill_share": 0.7178770949720671,
+        "eligible_evidence": 869,
+        "combination_jobs": 11
+      }
+    },
+    {
+      "name": "meituan_city_pair",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"杭州\"}, CityJobs[city]),TREATAS({\"Python + SQL\"}, Pairs[pair_label]))",
+      "expected": {
+        "core": 2,
+        "denominator": 2,
+        "job_skill_pairs": 3,
+        "skilled_jobs": 2,
+        "skill_share": 1.0,
+        "eligible_evidence": 3,
+        "combination_jobs": 0
+      }
+    },
+    {
+      "name": "meituan_city_experience_category",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"3年以上\"}, Jobs[experience_group]),TREATAS({\"软件\"}, Jobs[source_category_group]),TREATAS({\"北京\"}, CityJobs[city]))",
+      "expected": {
+        "core": 63,
+        "denominator": 63,
+        "job_skill_pairs": 135,
+        "skilled_jobs": 52,
+        "skill_share": 0.8253968253968254,
+        "eligible_evidence": 156,
+        "combination_jobs": 36
+      }
+    },
+    {
+      "name": "meituan_no_match_body_kept",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"4875184969\"}, Jobs[source_job_id]))",
+      "expected": {
+        "core": 1,
+        "denominator": 1,
+        "job_skill_pairs": 0,
+        "skilled_jobs": 0,
+        "skill_share": 0.0,
+        "eligible_evidence": 0,
+        "combination_jobs": 0
+      }
+    },
+    {
+      "name": "meituan_extension_excluded",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"meituan\"}, Builds[source]),TREATAS({\"3871974899\"}, Jobs[source_job_id]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "job_skill_pairs": 0,
+        "skilled_jobs": 0,
+        "skill_share": null,
+        "eligible_evidence": 0,
+        "combination_jobs": 0
+      }
+    },
+    {
       "name": "netease",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]))",
       "expected": {
-        "core": 444,
-        "denominator": 444,
-        "job_skill_pairs": 1263,
-        "skilled_jobs": 356,
-        "skill_share": 0.8018018018018018,
-        "eligible_evidence": 1489,
-        "combination_jobs": 302
+        "core": 448,
+        "denominator": 448,
+        "job_skill_pairs": 1280,
+        "skilled_jobs": 355,
+        "skill_share": 0.7924107142857143,
+        "eligible_evidence": 1514,
+        "combination_jobs": 301
       }
     },
     {
       "name": "netease_city_上海",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"上海\"}, CityJobs[city]))",
       "expected": {
-        "core": 83,
-        "denominator": 83,
-        "job_skill_pairs": 184,
+        "core": 82,
+        "denominator": 82,
+        "job_skill_pairs": 191,
         "skilled_jobs": 63,
-        "skill_share": 0.7590361445783133,
-        "eligible_evidence": 205,
-        "combination_jobs": 50
+        "skill_share": 0.7682926829268293,
+        "eligible_evidence": 217,
+        "combination_jobs": 52
       }
     },
     {
@@ -484,10 +952,10 @@
       "expected": {
         "core": 11,
         "denominator": 11,
-        "job_skill_pairs": 43,
+        "job_skill_pairs": 49,
         "skilled_jobs": 11,
         "skill_share": 1.0,
-        "eligible_evidence": 54,
+        "eligible_evidence": 60,
         "combination_jobs": 11
       }
     },
@@ -508,13 +976,13 @@
       "name": "netease_city_广州",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"广州\"}, CityJobs[city]))",
       "expected": {
-        "core": 89,
-        "denominator": 89,
-        "job_skill_pairs": 322,
-        "skilled_jobs": 71,
-        "skill_share": 0.797752808988764,
-        "eligible_evidence": 394,
-        "combination_jobs": 66
+        "core": 92,
+        "denominator": 92,
+        "job_skill_pairs": 330,
+        "skilled_jobs": 73,
+        "skill_share": 0.7934782608695652,
+        "eligible_evidence": 406,
+        "combination_jobs": 67
       }
     },
     {
@@ -534,13 +1002,13 @@
       "name": "netease_city_杭州",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"杭州\"}, CityJobs[city]))",
       "expected": {
-        "core": 255,
-        "denominator": 255,
-        "job_skill_pairs": 702,
-        "skilled_jobs": 208,
-        "skill_share": 0.8156862745098039,
-        "eligible_evidence": 822,
-        "combination_jobs": 172
+        "core": 257,
+        "denominator": 257,
+        "job_skill_pairs": 698,
+        "skilled_jobs": 205,
+        "skill_share": 0.7976653696498055,
+        "eligible_evidence": 817,
+        "combination_jobs": 168
       }
     },
     {
@@ -549,10 +1017,10 @@
       "expected": {
         "core": 21,
         "denominator": 21,
-        "job_skill_pairs": 48,
+        "job_skill_pairs": 47,
         "skilled_jobs": 16,
         "skill_share": 0.7619047619047619,
-        "eligible_evidence": 55,
+        "eligible_evidence": 53,
         "combination_jobs": 15
       }
     },
@@ -573,12 +1041,12 @@
       "name": "netease_experience_3-5年",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"3-5年\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 159,
-        "denominator": 159,
-        "job_skill_pairs": 524,
-        "skilled_jobs": 137,
-        "skill_share": 0.8616352201257862,
-        "eligible_evidence": 632,
+        "core": 161,
+        "denominator": 161,
+        "job_skill_pairs": 544,
+        "skilled_jobs": 138,
+        "skill_share": 0.8571428571428571,
+        "eligible_evidence": 656,
         "combination_jobs": 115
       }
     },
@@ -586,38 +1054,38 @@
       "name": "netease_experience_5-10年",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"5-10年\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 60,
-        "denominator": 60,
-        "job_skill_pairs": 181,
-        "skilled_jobs": 53,
-        "skill_share": 0.8833333333333333,
-        "eligible_evidence": 220,
-        "combination_jobs": 45
+        "core": 57,
+        "denominator": 57,
+        "job_skill_pairs": 172,
+        "skilled_jobs": 50,
+        "skill_share": 0.8771929824561403,
+        "eligible_evidence": 210,
+        "combination_jobs": 43
       }
     },
     {
       "name": "netease_experience_不限",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"不限\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 200,
-        "denominator": 200,
-        "job_skill_pairs": 506,
-        "skilled_jobs": 148,
-        "skill_share": 0.74,
-        "eligible_evidence": 578,
-        "combination_jobs": 125
+        "core": 205,
+        "denominator": 205,
+        "job_skill_pairs": 513,
+        "skilled_jobs": 149,
+        "skill_share": 0.7268292682926829,
+        "eligible_evidence": 591,
+        "combination_jobs": 126
       }
     },
     {
       "name": "netease_education_不限",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"不限\"}, Jobs[education_group]))",
       "expected": {
-        "core": 43,
-        "denominator": 43,
-        "job_skill_pairs": 92,
-        "skilled_jobs": 33,
-        "skill_share": 0.7674418604651163,
-        "eligible_evidence": 110,
+        "core": 44,
+        "denominator": 44,
+        "job_skill_pairs": 94,
+        "skilled_jobs": 32,
+        "skill_share": 0.7272727272727273,
+        "eligible_evidence": 111,
         "combination_jobs": 21
       }
     },
@@ -625,26 +1093,26 @@
       "name": "netease_education_冲突待确认",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"冲突待确认\"}, Jobs[education_group]))",
       "expected": {
-        "core": 105,
-        "denominator": 105,
-        "job_skill_pairs": 284,
-        "skilled_jobs": 77,
-        "skill_share": 0.7333333333333333,
-        "eligible_evidence": 326,
-        "combination_jobs": 70
+        "core": 113,
+        "denominator": 113,
+        "job_skill_pairs": 298,
+        "skilled_jobs": 83,
+        "skill_share": 0.7345132743362832,
+        "eligible_evidence": 348,
+        "combination_jobs": 75
       }
     },
     {
       "name": "netease_education_本科",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"本科\"}, Jobs[education_group]))",
       "expected": {
-        "core": 284,
-        "denominator": 284,
-        "job_skill_pairs": 855,
-        "skilled_jobs": 237,
-        "skill_share": 0.8345070422535211,
-        "eligible_evidence": 1017,
-        "combination_jobs": 206
+        "core": 279,
+        "denominator": 279,
+        "job_skill_pairs": 856,
+        "skilled_jobs": 231,
+        "skill_share": 0.8279569892473119,
+        "eligible_evidence": 1019,
+        "combination_jobs": 200
       }
     },
     {
@@ -664,70 +1132,70 @@
       "name": "netease_Python_denominator",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"Python\"}, Skills[skill_name]))",
       "expected": {
-        "core": 444,
-        "denominator": 444,
-        "job_skill_pairs": 155,
-        "skilled_jobs": 155,
-        "skill_share": 0.3490990990990991,
-        "eligible_evidence": 165,
-        "combination_jobs": 302
+        "core": 448,
+        "denominator": 448,
+        "job_skill_pairs": 152,
+        "skilled_jobs": 152,
+        "skill_share": 0.3392857142857143,
+        "eligible_evidence": 159,
+        "combination_jobs": 301
       }
     },
     {
       "name": "netease_city_Python",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"Python\"}, Skills[skill_name]),TREATAS({\"杭州\"}, CityJobs[city]))",
       "expected": {
-        "core": 255,
-        "denominator": 255,
-        "job_skill_pairs": 89,
-        "skilled_jobs": 89,
-        "skill_share": 0.34901960784313724,
-        "eligible_evidence": 96,
-        "combination_jobs": 172
+        "core": 257,
+        "denominator": 257,
+        "job_skill_pairs": 85,
+        "skilled_jobs": 85,
+        "skill_share": 0.33073929961089493,
+        "eligible_evidence": 90,
+        "combination_jobs": 168
       }
     },
     {
       "name": "netease_Python_SQL_pair",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"Python + SQL\"}, Pairs[pair_label]))",
       "expected": {
-        "core": 444,
-        "denominator": 444,
-        "job_skill_pairs": 1263,
-        "skilled_jobs": 356,
-        "skill_share": 0.8018018018018018,
-        "eligible_evidence": 1489,
-        "combination_jobs": 9
+        "core": 448,
+        "denominator": 448,
+        "job_skill_pairs": 1280,
+        "skilled_jobs": 355,
+        "skill_share": 0.7924107142857143,
+        "eligible_evidence": 1514,
+        "combination_jobs": 8
       }
     },
     {
       "name": "netease_city_pair",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"杭州\"}, CityJobs[city]),TREATAS({\"Python + SQL\"}, Pairs[pair_label]))",
       "expected": {
-        "core": 255,
-        "denominator": 255,
-        "job_skill_pairs": 702,
-        "skilled_jobs": 208,
-        "skill_share": 0.8156862745098039,
-        "eligible_evidence": 822,
-        "combination_jobs": 7
-      }
-    },
-    {
-      "name": "netease_city_experience_category",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"3-5年\"}, Jobs[experience_group]),TREATAS({\"游戏程序\"}, Jobs[source_category_group]),TREATAS({\"广州\"}, CityJobs[city]))",
-      "expected": {
-        "core": 9,
-        "denominator": 9,
-        "job_skill_pairs": 18,
-        "skilled_jobs": 6,
-        "skill_share": 0.6666666666666666,
-        "eligible_evidence": 25,
+        "core": 257,
+        "denominator": 257,
+        "job_skill_pairs": 698,
+        "skilled_jobs": 205,
+        "skill_share": 0.7976653696498055,
+        "eligible_evidence": 817,
         "combination_jobs": 6
       }
     },
     {
+      "name": "netease_city_experience_category",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"0-3年\"}, Jobs[experience_group]),TREATAS({\"技术\"}, Jobs[source_category_group]),TREATAS({\"杭州\"}, CityJobs[city]))",
+      "expected": {
+        "core": 5,
+        "denominator": 5,
+        "job_skill_pairs": 16,
+        "skilled_jobs": 5,
+        "skill_share": 1.0,
+        "eligible_evidence": 21,
+        "combination_jobs": 5
+      }
+    },
+    {
       "name": "netease_no_match_body_kept",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"80046\"}, Jobs[source_job_id]))",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"77748\"}, Jobs[source_job_id]))",
       "expected": {
         "core": 1,
         "denominator": 1,
@@ -740,7 +1208,7 @@
     },
     {
       "name": "netease_extension_excluded",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"78482\"}, Jobs[source_job_id]))",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"netease\"}, Builds[source]),TREATAS({\"74090\"}, Jobs[source_job_id]))",
       "expected": {
         "core": 0,
         "denominator": 0,
@@ -755,52 +1223,52 @@
       "name": "tencent",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]))",
       "expected": {
-        "core": 416,
-        "denominator": 416,
-        "job_skill_pairs": 1304,
-        "skilled_jobs": 339,
-        "skill_share": 0.8149038461538461,
-        "eligible_evidence": 1537,
-        "combination_jobs": 276
+        "core": 637,
+        "denominator": 637,
+        "job_skill_pairs": 2060,
+        "skilled_jobs": 517,
+        "skill_share": 0.8116169544740973,
+        "eligible_evidence": 2422,
+        "combination_jobs": 437
       }
     },
     {
       "name": "tencent_city_上海",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"上海\"}, CityJobs[city]))",
       "expected": {
-        "core": 22,
-        "denominator": 22,
-        "job_skill_pairs": 88,
-        "skilled_jobs": 18,
-        "skill_share": 0.8181818181818182,
-        "eligible_evidence": 110,
-        "combination_jobs": 15
+        "core": 50,
+        "denominator": 50,
+        "job_skill_pairs": 225,
+        "skilled_jobs": 45,
+        "skill_share": 0.9,
+        "eligible_evidence": 282,
+        "combination_jobs": 39
       }
     },
     {
-      "name": "tencent_city_冲突待确认",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"冲突待确认\"}, CityJobs[city]))",
+      "name": "tencent_city_东京",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"东京\"}, CityJobs[city]))",
       "expected": {
-        "core": 31,
-        "denominator": 31,
-        "job_skill_pairs": 94,
-        "skilled_jobs": 25,
-        "skill_share": 0.8064516129032258,
-        "eligible_evidence": 119,
-        "combination_jobs": 21
+        "core": 2,
+        "denominator": 2,
+        "job_skill_pairs": 6,
+        "skilled_jobs": 2,
+        "skill_share": 1.0,
+        "eligible_evidence": 10,
+        "combination_jobs": 2
       }
     },
     {
       "name": "tencent_city_北京",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"北京\"}, CityJobs[city]))",
       "expected": {
-        "core": 71,
-        "denominator": 71,
-        "job_skill_pairs": 264,
-        "skilled_jobs": 60,
-        "skill_share": 0.8450704225352113,
-        "eligible_evidence": 302,
-        "combination_jobs": 50
+        "core": 108,
+        "denominator": 108,
+        "job_skill_pairs": 379,
+        "skilled_jobs": 89,
+        "skill_share": 0.8240740740740741,
+        "eligible_evidence": 421,
+        "combination_jobs": 71
       }
     },
     {
@@ -817,42 +1285,68 @@
       }
     },
     {
+      "name": "tencent_city_帕罗奥多",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"帕罗奥多\"}, CityJobs[city]))",
+      "expected": {
+        "core": 2,
+        "denominator": 2,
+        "job_skill_pairs": 9,
+        "skilled_jobs": 2,
+        "skill_share": 1.0,
+        "eligible_evidence": 11,
+        "combination_jobs": 2
+      }
+    },
+    {
       "name": "tencent_city_广州",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"广州\"}, CityJobs[city]))",
       "expected": {
-        "core": 48,
-        "denominator": 48,
-        "job_skill_pairs": 148,
-        "skilled_jobs": 39,
-        "skill_share": 0.8125,
-        "eligible_evidence": 161,
-        "combination_jobs": 31
+        "core": 81,
+        "denominator": 81,
+        "job_skill_pairs": 260,
+        "skilled_jobs": 66,
+        "skill_share": 0.8148148148148148,
+        "eligible_evidence": 293,
+        "combination_jobs": 57
       }
     },
     {
       "name": "tencent_city_成都",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"成都\"}, CityJobs[city]))",
       "expected": {
-        "core": 9,
-        "denominator": 9,
-        "job_skill_pairs": 29,
-        "skilled_jobs": 8,
-        "skill_share": 0.8888888888888888,
-        "eligible_evidence": 34,
-        "combination_jobs": 6
+        "core": 14,
+        "denominator": 14,
+        "job_skill_pairs": 45,
+        "skilled_jobs": 13,
+        "skill_share": 0.9285714285714286,
+        "eligible_evidence": 51,
+        "combination_jobs": 10
+      }
+    },
+    {
+      "name": "tencent_city_曼谷",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"曼谷\"}, CityJobs[city]))",
+      "expected": {
+        "core": 2,
+        "denominator": 2,
+        "job_skill_pairs": 1,
+        "skilled_jobs": 1,
+        "skill_share": 0.5,
+        "eligible_evidence": 1,
+        "combination_jobs": 0
       }
     },
     {
       "name": "tencent_city_杭州",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"杭州\"}, CityJobs[city]))",
       "expected": {
-        "core": 4,
-        "denominator": 4,
-        "job_skill_pairs": 24,
-        "skilled_jobs": 4,
-        "skill_share": 1.0,
-        "eligible_evidence": 26,
-        "combination_jobs": 4
+        "core": 17,
+        "denominator": 17,
+        "job_skill_pairs": 67,
+        "skilled_jobs": 16,
+        "skill_share": 0.9411764705882353,
+        "eligible_evidence": 87,
+        "combination_jobs": 15
       }
     },
     {
@@ -872,51 +1366,90 @@
       "name": "tencent_city_深圳",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"深圳\"}, CityJobs[city]))",
       "expected": {
-        "core": 224,
-        "denominator": 224,
-        "job_skill_pairs": 628,
-        "skilled_jobs": 180,
-        "skill_share": 0.8035714285714286,
-        "eligible_evidence": 751,
-        "combination_jobs": 144
+        "core": 349,
+        "denominator": 349,
+        "job_skill_pairs": 1026,
+        "skilled_jobs": 275,
+        "skill_share": 0.7879656160458453,
+        "eligible_evidence": 1217,
+        "combination_jobs": 233
       }
     },
     {
       "name": "tencent_city_西安",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"西安\"}, CityJobs[city]))",
       "expected": {
-        "core": 2,
-        "denominator": 2,
-        "job_skill_pairs": 3,
-        "skilled_jobs": 1,
-        "skill_share": 0.5,
-        "eligible_evidence": 4,
-        "combination_jobs": 1
+        "core": 3,
+        "denominator": 3,
+        "job_skill_pairs": 6,
+        "skilled_jobs": 2,
+        "skill_share": 0.6666666666666666,
+        "eligible_evidence": 7,
+        "combination_jobs": 2
       }
     },
     {
       "name": "tencent_city_重庆",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"重庆\"}, CityJobs[city]))",
       "expected": {
-        "core": 2,
-        "denominator": 2,
+        "core": 3,
+        "denominator": 3,
         "job_skill_pairs": 13,
         "skilled_jobs": 2,
-        "skill_share": 1.0,
+        "skill_share": 0.6666666666666666,
         "eligible_evidence": 15,
         "combination_jobs": 2
+      }
+    },
+    {
+      "name": "tencent_city_阿姆斯特丹",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"阿姆斯特丹\"}, CityJobs[city]))",
+      "expected": {
+        "core": 1,
+        "denominator": 1,
+        "job_skill_pairs": 7,
+        "skilled_jobs": 1,
+        "skill_share": 1.0,
+        "eligible_evidence": 7,
+        "combination_jobs": 1
+      }
+    },
+    {
+      "name": "tencent_city_雅加达",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"雅加达\"}, CityJobs[city]))",
+      "expected": {
+        "core": 1,
+        "denominator": 1,
+        "job_skill_pairs": 0,
+        "skilled_jobs": 0,
+        "skill_share": 0.0,
+        "eligible_evidence": 0,
+        "combination_jobs": 0
+      }
+    },
+    {
+      "name": "tencent_city_首尔",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"首尔\"}, CityJobs[city]))",
+      "expected": {
+        "core": 1,
+        "denominator": 1,
+        "job_skill_pairs": 3,
+        "skilled_jobs": 1,
+        "skill_share": 1.0,
+        "eligible_evidence": 5,
+        "combination_jobs": 1
       }
     },
     {
       "name": "tencent_experience_10年以上",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"10年以上\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 2,
-        "denominator": 2,
-        "job_skill_pairs": 1,
-        "skilled_jobs": 1,
-        "skill_share": 0.5,
-        "eligible_evidence": 2,
+        "core": 1,
+        "denominator": 1,
+        "job_skill_pairs": 0,
+        "skilled_jobs": 0,
+        "skill_share": 0.0,
+        "eligible_evidence": 0,
         "combination_jobs": 0
       }
     },
@@ -924,91 +1457,91 @@
       "name": "tencent_experience_1年以上",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"1年以上\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 88,
-        "denominator": 88,
-        "job_skill_pairs": 268,
-        "skilled_jobs": 73,
-        "skill_share": 0.8295454545454546,
-        "eligible_evidence": 306,
-        "combination_jobs": 61
+        "core": 118,
+        "denominator": 118,
+        "job_skill_pairs": 369,
+        "skilled_jobs": 100,
+        "skill_share": 0.847457627118644,
+        "eligible_evidence": 423,
+        "combination_jobs": 86
       }
     },
     {
       "name": "tencent_experience_2年以上",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"2年以上\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 82,
-        "denominator": 82,
-        "job_skill_pairs": 256,
-        "skilled_jobs": 68,
-        "skill_share": 0.8292682926829268,
-        "eligible_evidence": 301,
-        "combination_jobs": 55
+        "core": 114,
+        "denominator": 114,
+        "job_skill_pairs": 379,
+        "skilled_jobs": 97,
+        "skill_share": 0.8508771929824561,
+        "eligible_evidence": 448,
+        "combination_jobs": 83
       }
     },
     {
       "name": "tencent_experience_3年以上",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"3年以上\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 157,
-        "denominator": 157,
-        "job_skill_pairs": 555,
-        "skilled_jobs": 131,
-        "skill_share": 0.8343949044585988,
-        "eligible_evidence": 674,
-        "combination_jobs": 109
+        "core": 250,
+        "denominator": 250,
+        "job_skill_pairs": 885,
+        "skilled_jobs": 201,
+        "skill_share": 0.804,
+        "eligible_evidence": 1054,
+        "combination_jobs": 172
       }
     },
     {
       "name": "tencent_experience_5年以上",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"5年以上\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 69,
-        "denominator": 69,
-        "job_skill_pairs": 171,
-        "skilled_jobs": 50,
-        "skill_share": 0.7246376811594203,
-        "eligible_evidence": 198,
-        "combination_jobs": 39
+        "core": 110,
+        "denominator": 110,
+        "job_skill_pairs": 287,
+        "skilled_jobs": 81,
+        "skill_share": 0.7363636363636363,
+        "eligible_evidence": 341,
+        "combination_jobs": 65
       }
     },
     {
       "name": "tencent_experience_8年以上",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"8年以上\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 4,
-        "denominator": 4,
-        "job_skill_pairs": 8,
-        "skilled_jobs": 3,
-        "skill_share": 0.75,
-        "eligible_evidence": 8,
-        "combination_jobs": 2
+        "core": 10,
+        "denominator": 10,
+        "job_skill_pairs": 21,
+        "skilled_jobs": 8,
+        "skill_share": 0.8,
+        "eligible_evidence": 22,
+        "combination_jobs": 6
       }
     },
     {
       "name": "tencent_experience_不限",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"不限\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 13,
-        "denominator": 13,
-        "job_skill_pairs": 44,
-        "skilled_jobs": 12,
-        "skill_share": 0.9230769230769231,
-        "eligible_evidence": 46,
-        "combination_jobs": 10
+        "core": 24,
+        "denominator": 24,
+        "job_skill_pairs": 88,
+        "skilled_jobs": 22,
+        "skill_share": 0.9166666666666666,
+        "eligible_evidence": 95,
+        "combination_jobs": 18
       }
     },
     {
       "name": "tencent_experience_未注明",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"未注明\"}, Jobs[experience_group]))",
       "expected": {
-        "core": 1,
-        "denominator": 1,
-        "job_skill_pairs": 1,
-        "skilled_jobs": 1,
-        "skill_share": 1.0,
-        "eligible_evidence": 2,
-        "combination_jobs": 0
+        "core": 10,
+        "denominator": 10,
+        "job_skill_pairs": 31,
+        "skilled_jobs": 8,
+        "skill_share": 0.8,
+        "eligible_evidence": 39,
+        "combination_jobs": 7
       }
     },
     {
@@ -1028,109 +1561,109 @@
       "name": "tencent_education_未注明",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"未注明\"}, Jobs[education_group]))",
       "expected": {
-        "core": 170,
-        "denominator": 170,
-        "job_skill_pairs": 560,
-        "skilled_jobs": 134,
-        "skill_share": 0.788235294117647,
-        "eligible_evidence": 683,
-        "combination_jobs": 114
+        "core": 259,
+        "denominator": 259,
+        "job_skill_pairs": 854,
+        "skilled_jobs": 208,
+        "skill_share": 0.803088803088803,
+        "eligible_evidence": 1039,
+        "combination_jobs": 179
       }
     },
     {
       "name": "tencent_education_本科",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"本科\"}, Jobs[education_group]))",
       "expected": {
-        "core": 186,
-        "denominator": 186,
-        "job_skill_pairs": 550,
-        "skilled_jobs": 154,
-        "skill_share": 0.8279569892473119,
-        "eligible_evidence": 645,
-        "combination_jobs": 123
+        "core": 290,
+        "denominator": 290,
+        "job_skill_pairs": 935,
+        "skilled_jobs": 239,
+        "skill_share": 0.8241379310344827,
+        "eligible_evidence": 1089,
+        "combination_jobs": 202
       }
     },
     {
       "name": "tencent_education_硕士",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"硕士\"}, Jobs[education_group]))",
       "expected": {
-        "core": 56,
-        "denominator": 56,
-        "job_skill_pairs": 189,
-        "skilled_jobs": 48,
-        "skill_share": 0.8571428571428571,
-        "eligible_evidence": 204,
-        "combination_jobs": 37
+        "core": 84,
+        "denominator": 84,
+        "job_skill_pairs": 266,
+        "skilled_jobs": 67,
+        "skill_share": 0.7976190476190477,
+        "eligible_evidence": 289,
+        "combination_jobs": 54
       }
     },
     {
       "name": "tencent_Python_denominator",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"Python\"}, Skills[skill_name]))",
       "expected": {
-        "core": 416,
-        "denominator": 416,
-        "job_skill_pairs": 99,
-        "skilled_jobs": 99,
-        "skill_share": 0.23798076923076922,
-        "eligible_evidence": 104,
-        "combination_jobs": 276
+        "core": 637,
+        "denominator": 637,
+        "job_skill_pairs": 169,
+        "skilled_jobs": 169,
+        "skill_share": 0.2653061224489796,
+        "eligible_evidence": 177,
+        "combination_jobs": 437
       }
     },
     {
       "name": "tencent_city_Python",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"Python\"}, Skills[skill_name]),TREATAS({\"深圳\"}, CityJobs[city]))",
       "expected": {
-        "core": 224,
-        "denominator": 224,
-        "job_skill_pairs": 34,
-        "skilled_jobs": 34,
-        "skill_share": 0.15178571428571427,
-        "eligible_evidence": 36,
-        "combination_jobs": 144
+        "core": 349,
+        "denominator": 349,
+        "job_skill_pairs": 63,
+        "skilled_jobs": 63,
+        "skill_share": 0.18051575931232092,
+        "eligible_evidence": 65,
+        "combination_jobs": 233
       }
     },
     {
       "name": "tencent_Python_SQL_pair",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"Python + SQL\"}, Pairs[pair_label]))",
       "expected": {
-        "core": 416,
-        "denominator": 416,
-        "job_skill_pairs": 1304,
-        "skilled_jobs": 339,
-        "skill_share": 0.8149038461538461,
-        "eligible_evidence": 1537,
-        "combination_jobs": 13
+        "core": 637,
+        "denominator": 637,
+        "job_skill_pairs": 2060,
+        "skilled_jobs": 517,
+        "skill_share": 0.8116169544740973,
+        "eligible_evidence": 2422,
+        "combination_jobs": 20
       }
     },
     {
       "name": "tencent_city_pair",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"深圳\"}, CityJobs[city]),TREATAS({\"Python + SQL\"}, Pairs[pair_label]))",
       "expected": {
-        "core": 224,
-        "denominator": 224,
-        "job_skill_pairs": 628,
-        "skilled_jobs": 180,
-        "skill_share": 0.8035714285714286,
-        "eligible_evidence": 751,
-        "combination_jobs": 3
+        "core": 349,
+        "denominator": 349,
+        "job_skill_pairs": 1026,
+        "skilled_jobs": 275,
+        "skill_share": 0.7879656160458453,
+        "eligible_evidence": 1217,
+        "combination_jobs": 8
       }
     },
     {
       "name": "tencent_city_experience_category",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"5年以上\"}, Jobs[experience_group]),TREATAS({\"技术\"}, Jobs[source_category_group]),TREATAS({\"深圳\"}, CityJobs[city]))",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"3年以上\"}, Jobs[experience_group]),TREATAS({\"技术\"}, Jobs[source_category_group]),TREATAS({\"北京\"}, CityJobs[city]))",
       "expected": {
-        "core": 35,
-        "denominator": 35,
-        "job_skill_pairs": 73,
-        "skilled_jobs": 22,
-        "skill_share": 0.6285714285714286,
-        "eligible_evidence": 86,
-        "combination_jobs": 17
+        "core": 39,
+        "denominator": 39,
+        "job_skill_pairs": 137,
+        "skilled_jobs": 30,
+        "skill_share": 0.7692307692307693,
+        "eligible_evidence": 158,
+        "combination_jobs": 24
       }
     },
     {
       "name": "tencent_no_match_body_kept",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"2007743926701805568\"}, Jobs[source_job_id]))",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"2067161119168053248\"}, Jobs[source_job_id]))",
       "expected": {
         "core": 1,
         "denominator": 1,
@@ -1143,462 +1676,7 @@
     },
     {
       "name": "tencent_extension_excluded",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"2123662691158634496\"}, Jobs[source_job_id]))",
-      "expected": {
-        "core": 0,
-        "denominator": 0,
-        "job_skill_pairs": 0,
-        "skilled_jobs": 0,
-        "skill_share": null,
-        "eligible_evidence": 0,
-        "combination_jobs": 0
-      }
-    },
-    {
-      "name": "xiaomi",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]))",
-      "expected": {
-        "core": 497,
-        "denominator": 497,
-        "job_skill_pairs": 1170,
-        "skilled_jobs": 378,
-        "skill_share": 0.7605633802816901,
-        "eligible_evidence": 1438,
-        "combination_jobs": 305
-      }
-    },
-    {
-      "name": "xiaomi_city_上海",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"上海\"}, CityJobs[city]))",
-      "expected": {
-        "core": 105,
-        "denominator": 105,
-        "job_skill_pairs": 227,
-        "skilled_jobs": 79,
-        "skill_share": 0.7523809523809524,
-        "eligible_evidence": 291,
-        "combination_jobs": 60
-      }
-    },
-    {
-      "name": "xiaomi_city_北京",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"北京\"}, CityJobs[city]))",
-      "expected": {
-        "core": 279,
-        "denominator": 279,
-        "job_skill_pairs": 637,
-        "skilled_jobs": 213,
-        "skill_share": 0.7634408602150538,
-        "eligible_evidence": 754,
-        "combination_jobs": 174
-      }
-    },
-    {
-      "name": "xiaomi_city_南京",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"南京\"}, CityJobs[city]))",
-      "expected": {
-        "core": 87,
-        "denominator": 87,
-        "job_skill_pairs": 223,
-        "skilled_jobs": 68,
-        "skill_share": 0.7816091954022989,
-        "eligible_evidence": 305,
-        "combination_jobs": 54
-      }
-    },
-    {
-      "name": "xiaomi_city_成都",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"成都\"}, CityJobs[city]))",
-      "expected": {
-        "core": 4,
-        "denominator": 4,
-        "job_skill_pairs": 20,
-        "skilled_jobs": 4,
-        "skill_share": 1.0,
-        "eligible_evidence": 25,
-        "combination_jobs": 4
-      }
-    },
-    {
-      "name": "xiaomi_city_武汉",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"武汉\"}, CityJobs[city]))",
-      "expected": {
-        "core": 64,
-        "denominator": 64,
-        "job_skill_pairs": 182,
-        "skilled_jobs": 51,
-        "skill_share": 0.796875,
-        "eligible_evidence": 201,
-        "combination_jobs": 46
-      }
-    },
-    {
-      "name": "xiaomi_city_深圳",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"深圳\"}, CityJobs[city]))",
-      "expected": {
-        "core": 16,
-        "denominator": 16,
-        "job_skill_pairs": 19,
-        "skilled_jobs": 9,
-        "skill_share": 0.5625,
-        "eligible_evidence": 22,
-        "combination_jobs": 7
-      }
-    },
-    {
-      "name": "xiaomi_city_西安",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"西安\"}, CityJobs[city]))",
-      "expected": {
-        "core": 33,
-        "denominator": 33,
-        "job_skill_pairs": 92,
-        "skilled_jobs": 29,
-        "skill_share": 0.8787878787878788,
-        "eligible_evidence": 125,
-        "combination_jobs": 26
-      }
-    },
-    {
-      "name": "xiaomi_experience_10年以上",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"10年以上\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 3,
-        "denominator": 3,
-        "job_skill_pairs": 3,
-        "skilled_jobs": 2,
-        "skill_share": 0.6666666666666666,
-        "eligible_evidence": 3,
-        "combination_jobs": 1
-      }
-    },
-    {
-      "name": "xiaomi_experience_1年以上",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"1年以上\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 2,
-        "denominator": 2,
-        "job_skill_pairs": 5,
-        "skilled_jobs": 2,
-        "skill_share": 1.0,
-        "eligible_evidence": 5,
-        "combination_jobs": 1
-      }
-    },
-    {
-      "name": "xiaomi_experience_2年以上",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"2年以上\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 6,
-        "denominator": 6,
-        "job_skill_pairs": 14,
-        "skilled_jobs": 5,
-        "skill_share": 0.8333333333333334,
-        "eligible_evidence": 24,
-        "combination_jobs": 5
-      }
-    },
-    {
-      "name": "xiaomi_experience_3-5年",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"3-5年\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 2,
-        "denominator": 2,
-        "job_skill_pairs": 5,
-        "skilled_jobs": 2,
-        "skill_share": 1.0,
-        "eligible_evidence": 5,
-        "combination_jobs": 2
-      }
-    },
-    {
-      "name": "xiaomi_experience_3-8年",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"3-8年\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 1,
-        "denominator": 1,
-        "job_skill_pairs": 4,
-        "skilled_jobs": 1,
-        "skill_share": 1.0,
-        "eligible_evidence": 4,
-        "combination_jobs": 1
-      }
-    },
-    {
-      "name": "xiaomi_experience_3年",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"3年\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 2,
-        "denominator": 2,
-        "job_skill_pairs": 4,
-        "skilled_jobs": 2,
-        "skill_share": 1.0,
-        "eligible_evidence": 6,
-        "combination_jobs": 2
-      }
-    },
-    {
-      "name": "xiaomi_experience_3年以上",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"3年以上\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 53,
-        "denominator": 53,
-        "job_skill_pairs": 108,
-        "skilled_jobs": 33,
-        "skill_share": 0.6226415094339622,
-        "eligible_evidence": 139,
-        "combination_jobs": 27
-      }
-    },
-    {
-      "name": "xiaomi_experience_4年以上",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"4年以上\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 4,
-        "denominator": 4,
-        "job_skill_pairs": 14,
-        "skilled_jobs": 4,
-        "skill_share": 1.0,
-        "eligible_evidence": 15,
-        "combination_jobs": 4
-      }
-    },
-    {
-      "name": "xiaomi_experience_5年",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"5年\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 1,
-        "denominator": 1,
-        "job_skill_pairs": 7,
-        "skilled_jobs": 1,
-        "skill_share": 1.0,
-        "eligible_evidence": 10,
-        "combination_jobs": 1
-      }
-    },
-    {
-      "name": "xiaomi_experience_5年以上",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"5年以上\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 50,
-        "denominator": 50,
-        "job_skill_pairs": 117,
-        "skilled_jobs": 36,
-        "skill_share": 0.72,
-        "eligible_evidence": 138,
-        "combination_jobs": 27
-      }
-    },
-    {
-      "name": "xiaomi_experience_6年以上",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"6年以上\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 2,
-        "denominator": 2,
-        "job_skill_pairs": 1,
-        "skilled_jobs": 1,
-        "skill_share": 0.5,
-        "eligible_evidence": 2,
-        "combination_jobs": 0
-      }
-    },
-    {
-      "name": "xiaomi_experience_7年以上",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"7年以上\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 8,
-        "denominator": 8,
-        "job_skill_pairs": 26,
-        "skilled_jobs": 8,
-        "skill_share": 1.0,
-        "eligible_evidence": 28,
-        "combination_jobs": 7
-      }
-    },
-    {
-      "name": "xiaomi_experience_8年以上",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"8年以上\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 9,
-        "denominator": 9,
-        "job_skill_pairs": 29,
-        "skilled_jobs": 8,
-        "skill_share": 0.8888888888888888,
-        "eligible_evidence": 39,
-        "combination_jobs": 7
-      }
-    },
-    {
-      "name": "xiaomi_experience_9年以上",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"9年以上\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 2,
-        "denominator": 2,
-        "job_skill_pairs": 8,
-        "skilled_jobs": 2,
-        "skill_share": 1.0,
-        "eligible_evidence": 8,
-        "combination_jobs": 2
-      }
-    },
-    {
-      "name": "xiaomi_experience_待确认",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"待确认\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 21,
-        "denominator": 21,
-        "job_skill_pairs": 59,
-        "skilled_jobs": 16,
-        "skill_share": 0.7619047619047619,
-        "eligible_evidence": 98,
-        "combination_jobs": 14
-      }
-    },
-    {
-      "name": "xiaomi_experience_未注明",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"未注明\"}, Jobs[experience_group]))",
-      "expected": {
-        "core": 331,
-        "denominator": 331,
-        "job_skill_pairs": 766,
-        "skilled_jobs": 255,
-        "skill_share": 0.770392749244713,
-        "eligible_evidence": 914,
-        "combination_jobs": 204
-      }
-    },
-    {
-      "name": "xiaomi_education_博士",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"博士\"}, Jobs[education_group]))",
-      "expected": {
-        "core": 10,
-        "denominator": 10,
-        "job_skill_pairs": 12,
-        "skilled_jobs": 4,
-        "skill_share": 0.4,
-        "eligible_evidence": 12,
-        "combination_jobs": 4
-      }
-    },
-    {
-      "name": "xiaomi_education_未注明",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"未注明\"}, Jobs[education_group]))",
-      "expected": {
-        "core": 161,
-        "denominator": 161,
-        "job_skill_pairs": 346,
-        "skilled_jobs": 115,
-        "skill_share": 0.7142857142857143,
-        "eligible_evidence": 388,
-        "combination_jobs": 95
-      }
-    },
-    {
-      "name": "xiaomi_education_本科",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"本科\"}, Jobs[education_group]))",
-      "expected": {
-        "core": 206,
-        "denominator": 206,
-        "job_skill_pairs": 545,
-        "skilled_jobs": 167,
-        "skill_share": 0.8106796116504854,
-        "eligible_evidence": 733,
-        "combination_jobs": 134
-      }
-    },
-    {
-      "name": "xiaomi_education_硕士",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"硕士\"}, Jobs[education_group]))",
-      "expected": {
-        "core": 120,
-        "denominator": 120,
-        "job_skill_pairs": 267,
-        "skilled_jobs": 92,
-        "skill_share": 0.7666666666666667,
-        "eligible_evidence": 305,
-        "combination_jobs": 72
-      }
-    },
-    {
-      "name": "xiaomi_Python_denominator",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"Python\"}, Skills[skill_name]))",
-      "expected": {
-        "core": 497,
-        "denominator": 497,
-        "job_skill_pairs": 147,
-        "skilled_jobs": 147,
-        "skill_share": 0.29577464788732394,
-        "eligible_evidence": 155,
-        "combination_jobs": 305
-      }
-    },
-    {
-      "name": "xiaomi_city_Python",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"Python\"}, Skills[skill_name]),TREATAS({\"杭州\"}, CityJobs[city]))",
-      "expected": {
-        "core": 0,
-        "denominator": 0,
-        "job_skill_pairs": 0,
-        "skilled_jobs": 0,
-        "skill_share": null,
-        "eligible_evidence": 0,
-        "combination_jobs": 0
-      }
-    },
-    {
-      "name": "xiaomi_Python_SQL_pair",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"Python + SQL\"}, Pairs[pair_label]))",
-      "expected": {
-        "core": 497,
-        "denominator": 497,
-        "job_skill_pairs": 1170,
-        "skilled_jobs": 378,
-        "skill_share": 0.7605633802816901,
-        "eligible_evidence": 1438,
-        "combination_jobs": 8
-      }
-    },
-    {
-      "name": "xiaomi_city_pair",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"杭州\"}, CityJobs[city]),TREATAS({\"Python + SQL\"}, Pairs[pair_label]))",
-      "expected": {
-        "core": 0,
-        "denominator": 0,
-        "job_skill_pairs": 0,
-        "skilled_jobs": 0,
-        "skill_share": null,
-        "eligible_evidence": 0,
-        "combination_jobs": 0
-      }
-    },
-    {
-      "name": "xiaomi_city_experience_category",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"未注明\"}, Jobs[experience_group]),TREATAS({\"未知\"}, Jobs[source_category_group]),TREATAS({\"上海\"}, CityJobs[city]))",
-      "expected": {
-        "core": 61,
-        "denominator": 61,
-        "job_skill_pairs": 143,
-        "skilled_jobs": 46,
-        "skill_share": 0.7540983606557377,
-        "eligible_evidence": 188,
-        "combination_jobs": 35
-      }
-    },
-    {
-      "name": "xiaomi_no_match_body_kept",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"7677821082208487723\"}, Jobs[source_job_id]))",
-      "expected": {
-        "core": 1,
-        "denominator": 1,
-        "job_skill_pairs": 0,
-        "skilled_jobs": 0,
-        "skill_share": 0.0,
-        "eligible_evidence": 0,
-        "combination_jobs": 0
-      }
-    },
-    {
-      "name": "xiaomi_extension_excluded",
-      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"xiaomi\"}, Builds[source]),TREATAS({\"7615223992437246271\"}, Jobs[source_job_id]))",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"2099135598198697984\"}, Jobs[source_job_id]))",
       "expected": {
         "core": 0,
         "denominator": 0,
@@ -1613,13 +1691,13 @@
       "name": "tencent_multi_city_union",
       "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数]),TREATAS({\"tencent\"}, Builds[source]),TREATAS({\"北京\",\"深圳\"}, CityJobs[city]))",
       "expected": {
-        "core": 295,
-        "denominator": 295,
-        "job_skill_pairs": 892,
-        "skilled_jobs": 240,
-        "skill_share": 0.8135593220338984,
-        "eligible_evidence": 1053,
-        "combination_jobs": 194
+        "core": 457,
+        "denominator": 457,
+        "job_skill_pairs": 1405,
+        "skilled_jobs": 364,
+        "skill_share": 0.7964989059080962,
+        "eligible_evidence": 1638,
+        "combination_jobs": 304
       }
     },
     {
@@ -1646,6 +1724,954 @@
         "skill_share": null,
         "eligible_evidence": 0,
         "combination_jobs": 0
+      }
+    },
+    {
+      "name": "release_all",
+      "dax": "EVALUATE ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数])",
+      "expected": {
+        "core": 1620,
+        "denominator": 1620,
+        "skilled": 1190,
+        "share": 0.7345679012345679,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_jd",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"jd\"},'SnapshotSources'[source]))",
+      "expected": {
+        "core": 177,
+        "denominator": 177,
+        "skilled": 61,
+        "share": 0.3446327683615819,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_meituan",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"meituan\"},'SnapshotSources'[source]))",
+      "expected": {
+        "core": 358,
+        "denominator": 358,
+        "skilled": 257,
+        "share": 0.7178770949720671,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_netease",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"netease\"},'SnapshotSources'[source]))",
+      "expected": {
+        "core": 448,
+        "denominator": 448,
+        "skilled": 355,
+        "share": 0.7924107142857143,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_tencent",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"tencent\"},'SnapshotSources'[source]))",
+      "expected": {
+        "core": 637,
+        "denominator": 637,
+        "skilled": 517,
+        "share": 0.8116169544740973,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_day_20261130",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({20261130},'Calendar'[date_key]))",
+      "expected": {
+        "core": 1620,
+        "denominator": 1620,
+        "skilled": 1190,
+        "share": 0.7345679012345679,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_category_开发",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"开发\"},'SnapshotJobs'[category_group]))",
+      "expected": {
+        "core": 751,
+        "denominator": 751,
+        "skilled": 583,
+        "share": 0.7762982689747004,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_category_待分类",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"待分类\"},'SnapshotJobs'[category_group]))",
+      "expected": {
+        "core": 17,
+        "denominator": 17,
+        "skilled": 8,
+        "share": 0.47058823529411764,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_category_数据开发/分析",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"数据开发/分析\"},'SnapshotJobs'[category_group]))",
+      "expected": {
+        "core": 56,
+        "denominator": 56,
+        "skilled": 40,
+        "share": 0.7142857142857143,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_category_测试",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"测试\"},'SnapshotJobs'[category_group]))",
+      "expected": {
+        "core": 99,
+        "denominator": 99,
+        "skilled": 49,
+        "share": 0.494949494949495,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_category_算法/AI",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"算法/AI\"},'SnapshotJobs'[category_group]))",
+      "expected": {
+        "core": 642,
+        "denominator": 642,
+        "skilled": 478,
+        "share": 0.7445482866043613,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_category_运维/安全",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"运维/安全\"},'SnapshotJobs'[category_group]))",
+      "expected": {
+        "core": 55,
+        "denominator": 55,
+        "skilled": 32,
+        "share": 0.5818181818181818,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_上海",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"上海\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 265,
+        "denominator": 265,
+        "skilled": 201,
+        "share": 0.7584905660377359,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_云南",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"云南\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_内蒙古",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"内蒙古\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_北京",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"北京\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 577,
+        "denominator": 577,
+        "skilled": 380,
+        "share": 0.658578856152513,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_吉林",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"吉林\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_四川",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"四川\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 42,
+        "denominator": 42,
+        "skilled": 37,
+        "share": 0.8809523809523809,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_天津",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"天津\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_宁夏",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"宁夏\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_安徽",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"安徽\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 1,
+        "denominator": 1,
+        "skilled": 0,
+        "share": 0.0,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_山东",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"山东\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_山西",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"山西\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_广东",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"广东\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 590,
+        "denominator": 590,
+        "skilled": 457,
+        "share": 0.7745762711864407,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_广西",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"广西\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_新疆",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"新疆\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_未知",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"未知\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 9,
+        "denominator": 9,
+        "skilled": 7,
+        "share": 0.7777777777777778,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_江苏",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"江苏\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 2,
+        "denominator": 2,
+        "skilled": 0,
+        "share": 0.0,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_江西",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"江西\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_河北",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"河北\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 1,
+        "denominator": 1,
+        "skilled": 1,
+        "share": 1.0,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_河南",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"河南\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_浙江",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"浙江\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 276,
+        "denominator": 276,
+        "skilled": 223,
+        "share": 0.8079710144927537,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_海南",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"海南\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 2,
+        "denominator": 2,
+        "skilled": 1,
+        "share": 0.5,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_湖北",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"湖北\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 4,
+        "denominator": 4,
+        "skilled": 3,
+        "share": 0.75,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_湖南",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"湖南\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_甘肃",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"甘肃\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_福建",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"福建\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_西藏",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"西藏\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_贵州",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"贵州\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 4,
+        "denominator": 4,
+        "skilled": 1,
+        "share": 0.25,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_辽宁",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"辽宁\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_重庆",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"重庆\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 3,
+        "denominator": 3,
+        "skilled": 2,
+        "share": 0.6666666666666666,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_陕西",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"陕西\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 5,
+        "denominator": 5,
+        "skilled": 3,
+        "share": 0.6,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_青海",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"青海\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_黑龙江",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"黑龙江\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_education_不限",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"不限\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 44,
+        "denominator": 44,
+        "skilled": 32,
+        "share": 0.7272727272727273,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_education_冲突待确认",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"冲突待确认\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 113,
+        "denominator": 113,
+        "skilled": 83,
+        "share": 0.7345132743362832,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_education_博士",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"博士\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 4,
+        "denominator": 4,
+        "skilled": 3,
+        "share": 0.75,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_education_大专",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"大专\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_education_待确认",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"待确认\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_education_未注明",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"未注明\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 507,
+        "denominator": 507,
+        "skilled": 318,
+        "share": 0.6272189349112426,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_education_本科",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"本科\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 774,
+        "denominator": 774,
+        "skilled": 617,
+        "share": 0.7971576227390181,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_education_硕士",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"硕士\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 178,
+        "denominator": 178,
+        "skilled": 137,
+        "share": 0.7696629213483146,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_education_高中/中专",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"高中/中专\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_Python_denominator_kept",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"Python\"},'SnapshotSkills'[skill_name]))",
+      "expected": {
+        "core": 1620,
+        "denominator": 1620,
+        "skilled": 410,
+        "share": 0.25308641975308643,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_province_Python",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"广东\"},'SnapshotCityJobs'[province_name]),TREATAS({\"Python\"},'SnapshotSkills'[skill_name]))",
+      "expected": {
+        "core": 590,
+        "denominator": 590,
+        "skilled": 131,
+        "share": 0.22203389830508474,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_empty",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"不存在\"},'SnapshotCityJobs'[province_name]))",
+      "expected": {
+        "core": 0,
+        "denominator": 0,
+        "skilled": 0,
+        "share": null,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_Python_or_cpp_union",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"Python\",\"C++\"},'SnapshotSkills'[skill_name]))",
+      "expected": {
+        "core": 1620,
+        "denominator": 1620,
+        "skilled": 608,
+        "share": 0.37530864197530867,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_development_Python",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"开发\"},'SnapshotJobs'[category_group]),TREATAS({\"Python\"},'SnapshotSkills'[skill_name]))",
+      "expected": {
+        "core": 751,
+        "denominator": 751,
+        "skilled": 148,
+        "share": 0.1970705725699068,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_bachelor_Python",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"Python\"},'SnapshotSkills'[skill_name]),TREATAS({\"本科\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 774,
+        "denominator": 774,
+        "skilled": 188,
+        "share": 0.24289405684754523,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_no_matching_skill",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"不存在的技能\"},'SnapshotSkills'[skill_name]))",
+      "expected": {
+        "core": 1620,
+        "denominator": 1620,
+        "skilled": 0,
+        "share": 0.0,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_training_cohort",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"广东\"},'SnapshotCityJobs'[province_name]),TREATAS({\"开发\"},'SnapshotJobs'[category_group]),TREATAS({\"本科\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 153,
+        "denominator": 153,
+        "skilled": 126,
+        "share": 0.8235294117647058,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_training_cohort_cpp",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"广东\"},'SnapshotCityJobs'[province_name]),TREATAS({\"开发\"},'SnapshotJobs'[category_group]),TREATAS({\"C++\"},'SnapshotSkills'[skill_name]),TREATAS({\"本科\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 153,
+        "denominator": 153,
+        "skilled": 65,
+        "share": 0.42483660130718953,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_largest_training_cohort",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"广东\"},'SnapshotCityJobs'[province_name]),TREATAS({\"开发\"},'SnapshotJobs'[category_group]),TREATAS({\"本科\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 153,
+        "denominator": 153,
+        "skilled": 126,
+        "share": 0.8235294117647058,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_largest_training_cohort_cpp",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"广东\"},'SnapshotCityJobs'[province_name]),TREATAS({\"开发\"},'SnapshotJobs'[category_group]),TREATAS({\"C++\"},'SnapshotSkills'[skill_name]),TREATAS({\"本科\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 153,
+        "denominator": 153,
+        "skilled": 65,
+        "share": 0.42483660130718953,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_largest_training_cohort_union",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"广东\"},'SnapshotCityJobs'[province_name]),TREATAS({\"开发\"},'SnapshotJobs'[category_group]),TREATAS({\"C++\",\"Python\"},'SnapshotSkills'[skill_name]),TREATAS({\"本科\"},'SnapshotJobs'[education_group]))",
+      "expected": {
+        "core": 153,
+        "denominator": 153,
+        "skilled": 73,
+        "share": 0.477124183006536,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_netease_fulltime",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"netease\"},'SnapshotSources'[source]),TREATAS({\"全职\"},'SnapshotJobs'[employment_type_group]))",
+      "expected": {
+        "core": 384,
+        "denominator": 384,
+        "skilled": 310,
+        "share": 0.8072916666666666,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_netease_internship",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"netease\"},'SnapshotSources'[source]),TREATAS({\"实习\"},'SnapshotJobs'[employment_type_group]))",
+      "expected": {
+        "core": 61,
+        "denominator": 61,
+        "skilled": 42,
+        "share": 0.6885245901639344,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "release_tencent_unverified_type",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数]),TREATAS({\"tencent\"},'SnapshotSources'[source]),TREATAS({\"来源代码未释义\"},'SnapshotJobs'[employment_type_group]))",
+      "expected": {
+        "core": 602,
+        "denominator": 602,
+        "skilled": 489,
+        "share": 0.8122923588039868,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "quality_None_core_body_coverage",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"core_body_coverage\"},QualityKpi[kpi_code]))",
+      "expected": {
+        "numerator": 1620,
+        "denominator": 1620,
+        "value": 1.0,
+        "goal": 1,
+        "status": "达标"
+      }
+    },
+    {
+      "name": "quality_None_raw_traceability",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"raw_traceability\"},QualityKpi[kpi_code]))",
+      "expected": {
+        "numerator": 4086,
+        "denominator": 4086,
+        "value": 1.0,
+        "goal": 1,
+        "status": "达标"
+      }
+    },
+    {
+      "name": "quality_None_collection_scope_complete",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"collection_scope_complete\"},QualityKpi[kpi_code]))",
+      "expected": {
+        "numerator": 1,
+        "denominator": 4,
+        "value": 0.25,
+        "goal": 1,
+        "status": "未达标"
+      }
+    },
+    {
+      "name": "quality_jd_core_body_coverage",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"core_body_coverage\"},QualityKpi[kpi_code]),TREATAS({\"jd\"},SnapshotSources[source]))",
+      "expected": {
+        "numerator": 177,
+        "denominator": 177,
+        "value": 1.0,
+        "goal": 1,
+        "status": "达标"
+      }
+    },
+    {
+      "name": "quality_jd_raw_traceability",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"raw_traceability\"},QualityKpi[kpi_code]),TREATAS({\"jd\"},SnapshotSources[source]))",
+      "expected": {
+        "numerator": 178,
+        "denominator": 178,
+        "value": 1.0,
+        "goal": 1,
+        "status": "达标"
+      }
+    },
+    {
+      "name": "quality_jd_collection_scope_complete",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"collection_scope_complete\"},QualityKpi[kpi_code]),TREATAS({\"jd\"},SnapshotSources[source]))",
+      "expected": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "goal": 1,
+        "status": "未达标"
+      }
+    },
+    {
+      "name": "quality_meituan_core_body_coverage",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"core_body_coverage\"},QualityKpi[kpi_code]),TREATAS({\"meituan\"},SnapshotSources[source]))",
+      "expected": {
+        "numerator": 358,
+        "denominator": 358,
+        "value": 1.0,
+        "goal": 1,
+        "status": "达标"
+      }
+    },
+    {
+      "name": "quality_meituan_raw_traceability",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"raw_traceability\"},QualityKpi[kpi_code]),TREATAS({\"meituan\"},SnapshotSources[source]))",
+      "expected": {
+        "numerator": 2745,
+        "denominator": 2745,
+        "value": 1.0,
+        "goal": 1,
+        "status": "达标"
+      }
+    },
+    {
+      "name": "quality_meituan_collection_scope_complete",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"collection_scope_complete\"},QualityKpi[kpi_code]),TREATAS({\"meituan\"},SnapshotSources[source]))",
+      "expected": {
+        "numerator": 1,
+        "denominator": 1,
+        "value": 1.0,
+        "goal": 1,
+        "status": "达标"
+      }
+    },
+    {
+      "name": "quality_netease_core_body_coverage",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"core_body_coverage\"},QualityKpi[kpi_code]),TREATAS({\"netease\"},SnapshotSources[source]))",
+      "expected": {
+        "numerator": 448,
+        "denominator": 448,
+        "value": 1.0,
+        "goal": 1,
+        "status": "达标"
+      }
+    },
+    {
+      "name": "quality_netease_raw_traceability",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"raw_traceability\"},QualityKpi[kpi_code]),TREATAS({\"netease\"},SnapshotSources[source]))",
+      "expected": {
+        "numerator": 451,
+        "denominator": 451,
+        "value": 1.0,
+        "goal": 1,
+        "status": "达标"
+      }
+    },
+    {
+      "name": "quality_netease_collection_scope_complete",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"collection_scope_complete\"},QualityKpi[kpi_code]),TREATAS({\"netease\"},SnapshotSources[source]))",
+      "expected": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "goal": 1,
+        "status": "未达标"
+      }
+    },
+    {
+      "name": "quality_tencent_core_body_coverage",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"core_body_coverage\"},QualityKpi[kpi_code]),TREATAS({\"tencent\"},SnapshotSources[source]))",
+      "expected": {
+        "numerator": 637,
+        "denominator": 637,
+        "value": 1.0,
+        "goal": 1,
+        "status": "达标"
+      }
+    },
+    {
+      "name": "quality_tencent_raw_traceability",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"raw_traceability\"},QualityKpi[kpi_code]),TREATAS({\"tencent\"},SnapshotSources[source]))",
+      "expected": {
+        "numerator": 712,
+        "denominator": 712,
+        "value": 1.0,
+        "goal": 1,
+        "status": "达标"
+      }
+    },
+    {
+      "name": "quality_tencent_collection_scope_complete",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"numerator\",[KPI分子],\"denominator\",[KPI分母],\"value\",[KPI实际值],\"goal\",[KPI目标值],\"status\",[KPI状态说明]),TREATAS({\"collection_scope_complete\"},QualityKpi[kpi_code]),TREATAS({\"tencent\"},SnapshotSources[source]))",
+      "expected": {
+        "numerator": 0,
+        "denominator": 1,
+        "value": 0.0,
+        "goal": 1,
+        "status": "未达标"
+      }
+    },
+    {
+      "name": "evidence_population_all",
+      "dax": "EVALUATE ROW(\"visible\",COALESCE(SUMX(VALUES(SnapshotJobs[snapshot_key]),CALCULATE([快照证据行可见])),0))",
+      "expected": {
+        "visible": 1620
+      }
+    },
+    {
+      "name": "evidence_population_meituan",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"visible\",COALESCE(SUMX(VALUES(SnapshotJobs[snapshot_key]),CALCULATE([快照证据行可见])),0)),TREATAS({\"meituan\"},SnapshotSources[source]))",
+      "expected": {
+        "visible": 358
+      }
+    },
+    {
+      "name": "evidence_population_meituan_cpp",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"visible\",COALESCE(SUMX(VALUES(SnapshotJobs[snapshot_key]),CALCULATE([快照证据行可见])),0)),TREATAS({\"meituan\"},SnapshotSources[source]),TREATAS({\"C++\"},SnapshotSkills[skill_name]))",
+      "expected": {
+        "visible": 50
+      }
+    },
+    {
+      "name": "evidence_population_meituan_cpp_unknown",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"visible\",COALESCE(SUMX(VALUES(SnapshotJobs[snapshot_key]),CALCULATE([快照证据行可见])),0)),TREATAS({\"meituan\"},SnapshotSources[source]),TREATAS({\"C++\"},SnapshotSkills[skill_name]),TREATAS({\"待分类\"},SnapshotJobs[category_group]))",
+      "expected": {
+        "visible": 1
+      }
+    },
+    {
+      "name": "evidence_population_meituan_no_match",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"visible\",COALESCE(SUMX(VALUES(SnapshotJobs[snapshot_key]),CALCULATE([快照证据行可见])),0)),TREATAS({\"meituan\"},SnapshotSources[source]),TREATAS({\"不存在技能\"},SnapshotSkills[skill_name]))",
+      "expected": {
+        "visible": 0
       }
     }
   ]

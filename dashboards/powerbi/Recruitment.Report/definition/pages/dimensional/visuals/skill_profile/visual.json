@@ -44,7 +44,7 @@
               },
               "queryRef": "SnapshotCityJobs.province_name",
               "nativeQueryRef": "province_name",
-              "active": true,
+              "active": false,
               "displayName": "省份"
             },
             {
@@ -131,85 +131,6 @@
         }
       }
     },
-    "expansionStates": [
-      {
-        "roles": [
-          "Rows"
-        ],
-        "levels": [
-          {
-            "queryRefs": [
-              "SnapshotJobs.category_group"
-            ],
-            "isCollapsed": true,
-            "identityKeys": [
-              {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "SnapshotJobs"
-                    }
-                  },
-                  "Property": "category_group"
-                }
-              }
-            ],
-            "isPinned": true
-          },
-          {
-            "queryRefs": [
-              "SnapshotCityJobs.province_name"
-            ],
-            "isCollapsed": true,
-            "identityKeys": [
-              {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "SnapshotCityJobs"
-                    }
-                  },
-                  "Property": "province_name"
-                }
-              }
-            ],
-            "isPinned": true
-          },
-          {
-            "queryRefs": [
-              "SnapshotCityJobs.city_name"
-            ],
-            "isCollapsed": true,
-            "identityKeys": [
-              {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "SnapshotCityJobs"
-                    }
-                  },
-                  "Property": "city_name"
-                }
-              }
-            ]
-          }
-        ],
-        "root": {
-          "children": [
-            {
-              "identityValues": [
-                {
-                  "Literal": {
-                    "Value": "'开发'"
-                  }
-                }
-              ],
-              "isToggled": true
-            }
-          ]
-        }
-      }
-    ],
     "objects": {
       "columnHeaders": [
         {

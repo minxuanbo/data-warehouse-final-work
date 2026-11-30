@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "operation": "scripts.check_subjects fixed published release4",
+  "error": "pyodbc HYT00 query timeout at first ads.release_job_detail SELECT (30-second command timeout)",
+  "context": "Power BI main initial import also active at that time; no evidence of lock blockage; retry after import",
+  "evidence": "actual tool execution traceback in current conversation",
+  "retry_required": true
+}

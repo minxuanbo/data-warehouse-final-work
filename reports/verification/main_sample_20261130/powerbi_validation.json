@@ -1,0 +1,2682 @@
+{
+  "case_count": 215,
+  "status": "passed",
+  "checked_at_utc": "2026-11-30T06:03:32.1671084Z",
+  "builds": [
+    {
+      "source": "jd",
+      "build_id": 14,
+      "batch_id": "jd_20261130T031805Z_8d964662",
+      "scope_version": "digital_jobs_cn_core_v3.1",
+      "rule_version": "skills-rules-0.3.1",
+      "dictionary_version": "skills-dict-0.2.0",
+      "body_hash_version": "skills-body-1.1",
+      "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
+      "source_posting_count": 178,
+      "core_posting_count": 177,
+      "skill_denominator": 177,
+      "additional_requirements_count": 0,
+      "location_conflict_count": 0,
+      "experience_conflict_count": 0,
+      "education_conflict_count": 0,
+      "experience_hint_count": 0
+    },
+    {
+      "source": "meituan",
+      "build_id": 15,
+      "batch_id": "meituan_20261130T031805Z_406faaee",
+      "scope_version": "digital_jobs_cn_core_v3.1",
+      "rule_version": "skills-rules-0.3.1",
+      "dictionary_version": "skills-dict-0.2.0",
+      "body_hash_version": "skills-body-1.1",
+      "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
+      "source_posting_count": 2745,
+      "core_posting_count": 358,
+      "skill_denominator": 358,
+      "additional_requirements_count": 0,
+      "location_conflict_count": 0,
+      "experience_conflict_count": 0,
+      "education_conflict_count": 0,
+      "experience_hint_count": 0
+    },
+    {
+      "source": "netease",
+      "build_id": 13,
+      "batch_id": "netease_20261130T031805Z_72ca7203",
+      "scope_version": "digital_jobs_cn_core_v3.1",
+      "rule_version": "skills-rules-0.3.1",
+      "dictionary_version": "skills-dict-0.2.0",
+      "body_hash_version": "skills-body-1.1",
+      "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
+      "source_posting_count": 451,
+      "core_posting_count": 448,
+      "skill_denominator": 448,
+      "additional_requirements_count": 0,
+      "location_conflict_count": 0,
+      "experience_conflict_count": 0,
+      "education_conflict_count": 0,
+      "experience_hint_count": 0
+    },
+    {
+      "source": "tencent",
+      "build_id": 12,
+      "batch_id": "tencent_20261130T031805Z_5c4151a9",
+      "scope_version": "digital_jobs_cn_core_v3.1",
+      "rule_version": "skills-rules-0.3.1",
+      "dictionary_version": "skills-dict-0.2.0",
+      "body_hash_version": "skills-body-1.1",
+      "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
+      "source_posting_count": 712,
+      "core_posting_count": 637,
+      "skill_denominator": 637,
+      "additional_requirements_count": 226,
+      "location_conflict_count": 0,
+      "experience_conflict_count": 0,
+      "education_conflict_count": 0,
+      "experience_hint_count": 0
+    }
+  ],
+  "model_definition_sha256": "0feca530217a2bfda23aaa198491010393950bb81e20bc77be7a061384e06f5b",
+  "results": [
+    {
+      "passed": true,
+      "name": "all_sources",
+      "actual": {
+        "eligible_evidence": 5044,
+        "skilled_jobs": 1190,
+        "combination_jobs": 980,
+        "job_skill_pairs": 4328,
+        "skill_share": 0.7345679012345679,
+        "core": 1620,
+        "denominator": 1620
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd",
+      "actual": {
+        "eligible_evidence": 239,
+        "skilled_jobs": 61,
+        "combination_jobs": 48,
+        "job_skill_pairs": 214,
+        "skill_share": 0.3446327683615819,
+        "core": 177,
+        "denominator": 177
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_city_上海",
+      "actual": {
+        "eligible_evidence": 9,
+        "skilled_jobs": 2,
+        "combination_jobs": 2,
+        "job_skill_pairs": 7,
+        "skill_share": 0.15384615384615385,
+        "core": 13,
+        "denominator": 13
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_city_北京",
+      "actual": {
+        "eligible_evidence": 212,
+        "skilled_jobs": 52,
+        "combination_jobs": 41,
+        "job_skill_pairs": 189,
+        "skill_share": 0.38235294117647056,
+        "core": 136,
+        "denominator": 136
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_city_四川省",
+      "actual": {
+        "eligible_evidence": 4,
+        "skilled_jobs": 1,
+        "combination_jobs": 1,
+        "job_skill_pairs": 4,
+        "skill_share": 0.5,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_city_安徽省",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": 0.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_city_广东省",
+      "actual": {
+        "eligible_evidence": 13,
+        "skilled_jobs": 5,
+        "combination_jobs": 4,
+        "job_skill_pairs": 13,
+        "skill_share": 0.25,
+        "core": 20,
+        "denominator": 20
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_city_江苏省",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": 0.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_city_海南省",
+      "actual": {
+        "eligible_evidence": 1,
+        "skilled_jobs": 1,
+        "combination_jobs": 0,
+        "job_skill_pairs": 1,
+        "skill_share": 0.5,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_city_湖北省",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": 0.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_city_陕西省",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": 0.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_experience_2-5年",
+      "actual": {
+        "eligible_evidence": 4,
+        "skilled_jobs": 1,
+        "combination_jobs": 1,
+        "job_skill_pairs": 4,
+        "skill_share": 1.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_experience_2年以上",
+      "actual": {
+        "eligible_evidence": 21,
+        "skilled_jobs": 5,
+        "combination_jobs": 5,
+        "job_skill_pairs": 21,
+        "skill_share": 1.0,
+        "core": 5,
+        "denominator": 5
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_experience_3-5年",
+      "actual": {
+        "eligible_evidence": 17,
+        "skilled_jobs": 5,
+        "combination_jobs": 4,
+        "job_skill_pairs": 15,
+        "skill_share": 1.0,
+        "core": 5,
+        "denominator": 5
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_experience_3年以上",
+      "actual": {
+        "eligible_evidence": 37,
+        "skilled_jobs": 8,
+        "combination_jobs": 8,
+        "job_skill_pairs": 37,
+        "skill_share": 0.7272727272727273,
+        "core": 11,
+        "denominator": 11
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_experience_5-10年",
+      "actual": {
+        "eligible_evidence": 1,
+        "skilled_jobs": 1,
+        "combination_jobs": 0,
+        "job_skill_pairs": 1,
+        "skill_share": 0.5,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_experience_5年以上",
+      "actual": {
+        "eligible_evidence": 31,
+        "skilled_jobs": 5,
+        "combination_jobs": 5,
+        "job_skill_pairs": 29,
+        "skill_share": 0.5555555555555556,
+        "core": 9,
+        "denominator": 9
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_experience_待确认",
+      "actual": {
+        "eligible_evidence": 18,
+        "skilled_jobs": 2,
+        "combination_jobs": 2,
+        "job_skill_pairs": 12,
+        "skill_share": 1.0,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_experience_未注明",
+      "actual": {
+        "eligible_evidence": 110,
+        "skilled_jobs": 34,
+        "combination_jobs": 23,
+        "job_skill_pairs": 95,
+        "skill_share": 0.23943661971830985,
+        "core": 142,
+        "denominator": 142
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_education_未注明",
+      "actual": {
+        "eligible_evidence": 66,
+        "skilled_jobs": 22,
+        "combination_jobs": 13,
+        "job_skill_pairs": 54,
+        "skill_share": 0.176,
+        "core": 125,
+        "denominator": 125
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_education_本科",
+      "actual": {
+        "eligible_evidence": 129,
+        "skilled_jobs": 27,
+        "combination_jobs": 24,
+        "job_skill_pairs": 117,
+        "skill_share": 0.6923076923076923,
+        "core": 39,
+        "denominator": 39
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_education_硕士",
+      "actual": {
+        "eligible_evidence": 44,
+        "skilled_jobs": 12,
+        "combination_jobs": 11,
+        "job_skill_pairs": 43,
+        "skill_share": 0.9230769230769231,
+        "core": 13,
+        "denominator": 13
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_Python_denominator",
+      "actual": {
+        "eligible_evidence": 16,
+        "skilled_jobs": 16,
+        "combination_jobs": 48,
+        "job_skill_pairs": 16,
+        "skill_share": 0.0903954802259887,
+        "core": 177,
+        "denominator": 177
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_city_Python",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": null,
+        "core": 0,
+        "denominator": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_Python_SQL_pair",
+      "actual": {
+        "eligible_evidence": 239,
+        "skilled_jobs": 61,
+        "combination_jobs": 1,
+        "job_skill_pairs": 214,
+        "skill_share": 0.3446327683615819,
+        "core": 177,
+        "denominator": 177
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_city_pair",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": null,
+        "core": 0,
+        "denominator": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_city_experience_category",
+      "actual": {
+        "eligible_evidence": 99,
+        "skilled_jobs": 29,
+        "combination_jobs": 20,
+        "job_skill_pairs": 84,
+        "skill_share": 0.2815533980582524,
+        "core": 103,
+        "denominator": 103
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_no_match_body_kept",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": 0.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "jd_extension_excluded",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": null,
+        "core": 0,
+        "denominator": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan",
+      "actual": {
+        "eligible_evidence": 869,
+        "skilled_jobs": 257,
+        "combination_jobs": 194,
+        "job_skill_pairs": 774,
+        "skill_share": 0.7178770949720671,
+        "core": 358,
+        "denominator": 358
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_city_上海",
+      "actual": {
+        "eligible_evidence": 281,
+        "skilled_jobs": 91,
+        "combination_jobs": 65,
+        "job_skill_pairs": 256,
+        "skill_share": 0.7583333333333333,
+        "core": 120,
+        "denominator": 120
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_city_北京",
+      "actual": {
+        "eligible_evidence": 783,
+        "skilled_jobs": 228,
+        "combination_jobs": 176,
+        "job_skill_pairs": 692,
+        "skill_share": 0.7080745341614907,
+        "core": 322,
+        "denominator": 322
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_city_广州",
+      "actual": {
+        "eligible_evidence": 2,
+        "skilled_jobs": 1,
+        "combination_jobs": 1,
+        "job_skill_pairs": 2,
+        "skill_share": 1.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_city_成都",
+      "actual": {
+        "eligible_evidence": 65,
+        "skilled_jobs": 21,
+        "combination_jobs": 14,
+        "job_skill_pairs": 54,
+        "skill_share": 0.875,
+        "core": 24,
+        "denominator": 24
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_city_杭州",
+      "actual": {
+        "eligible_evidence": 3,
+        "skilled_jobs": 2,
+        "combination_jobs": 1,
+        "job_skill_pairs": 3,
+        "skill_share": 1.0,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_city_武汉",
+      "actual": {
+        "eligible_evidence": 2,
+        "skilled_jobs": 1,
+        "combination_jobs": 1,
+        "job_skill_pairs": 2,
+        "skill_share": 1.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_city_深圳",
+      "actual": {
+        "eligible_evidence": 109,
+        "skilled_jobs": 38,
+        "combination_jobs": 30,
+        "job_skill_pairs": 100,
+        "skill_share": 0.7916666666666666,
+        "core": 48,
+        "denominator": 48
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_city_石家庄",
+      "actual": {
+        "eligible_evidence": 2,
+        "skilled_jobs": 1,
+        "combination_jobs": 1,
+        "job_skill_pairs": 2,
+        "skill_share": 1.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_city_西安",
+      "actual": {
+        "eligible_evidence": 2,
+        "skilled_jobs": 1,
+        "combination_jobs": 1,
+        "job_skill_pairs": 2,
+        "skill_share": 1.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_1-3年",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": 0.0,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_1-5年",
+      "actual": {
+        "eligible_evidence": 7,
+        "skilled_jobs": 2,
+        "combination_jobs": 1,
+        "job_skill_pairs": 7,
+        "skill_share": 1.0,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_1年以上",
+      "actual": {
+        "eligible_evidence": 28,
+        "skilled_jobs": 6,
+        "combination_jobs": 6,
+        "job_skill_pairs": 26,
+        "skill_share": 0.8571428571428571,
+        "core": 7,
+        "denominator": 7
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_2-3年",
+      "actual": {
+        "eligible_evidence": 9,
+        "skilled_jobs": 1,
+        "combination_jobs": 1,
+        "job_skill_pairs": 7,
+        "skill_share": 1.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_2年以上",
+      "actual": {
+        "eligible_evidence": 56,
+        "skilled_jobs": 17,
+        "combination_jobs": 14,
+        "job_skill_pairs": 51,
+        "skill_share": 0.6538461538461539,
+        "core": 26,
+        "denominator": 26
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_3-5年",
+      "actual": {
+        "eligible_evidence": 1,
+        "skilled_jobs": 1,
+        "combination_jobs": 0,
+        "job_skill_pairs": 1,
+        "skill_share": 1.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_3-6年",
+      "actual": {
+        "eligible_evidence": 4,
+        "skilled_jobs": 1,
+        "combination_jobs": 1,
+        "job_skill_pairs": 3,
+        "skill_share": 1.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_3年以上",
+      "actual": {
+        "eligible_evidence": 261,
+        "skilled_jobs": 86,
+        "combination_jobs": 63,
+        "job_skill_pairs": 238,
+        "skill_share": 0.8113207547169812,
+        "core": 106,
+        "denominator": 106
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_4年",
+      "actual": {
+        "eligible_evidence": 5,
+        "skilled_jobs": 1,
+        "combination_jobs": 1,
+        "job_skill_pairs": 5,
+        "skill_share": 1.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_4年以上",
+      "actual": {
+        "eligible_evidence": 18,
+        "skilled_jobs": 6,
+        "combination_jobs": 4,
+        "job_skill_pairs": 16,
+        "skill_share": 0.5454545454545454,
+        "core": 11,
+        "denominator": 11
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_5年",
+      "actual": {
+        "eligible_evidence": 16,
+        "skilled_jobs": 2,
+        "combination_jobs": 2,
+        "job_skill_pairs": 7,
+        "skill_share": 1.0,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_5年以上",
+      "actual": {
+        "eligible_evidence": 97,
+        "skilled_jobs": 23,
+        "combination_jobs": 21,
+        "job_skill_pairs": 85,
+        "skill_share": 0.7419354838709677,
+        "core": 31,
+        "denominator": 31
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_6年以上",
+      "actual": {
+        "eligible_evidence": 11,
+        "skilled_jobs": 2,
+        "combination_jobs": 2,
+        "job_skill_pairs": 6,
+        "skill_share": 0.6666666666666666,
+        "core": 3,
+        "denominator": 3
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_8年以上",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": 0.0,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_待确认",
+      "actual": {
+        "eligible_evidence": 20,
+        "skilled_jobs": 6,
+        "combination_jobs": 2,
+        "job_skill_pairs": 18,
+        "skill_share": 0.75,
+        "core": 8,
+        "denominator": 8
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_experience_未注明",
+      "actual": {
+        "eligible_evidence": 336,
+        "skilled_jobs": 103,
+        "combination_jobs": 76,
+        "job_skill_pairs": 304,
+        "skill_share": 0.6688311688311688,
+        "core": 154,
+        "denominator": 154
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_education_未注明",
+      "actual": {
+        "eligible_evidence": 298,
+        "skilled_jobs": 88,
+        "combination_jobs": 66,
+        "job_skill_pairs": 260,
+        "skill_share": 0.7154471544715447,
+        "core": 123,
+        "denominator": 123
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_education_本科",
+      "actual": {
+        "eligible_evidence": 410,
+        "skilled_jobs": 120,
+        "combination_jobs": 85,
+        "job_skill_pairs": 354,
+        "skill_share": 0.7228915662650602,
+        "core": 166,
+        "denominator": 166
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_education_硕士",
+      "actual": {
+        "eligible_evidence": 161,
+        "skilled_jobs": 49,
+        "combination_jobs": 43,
+        "job_skill_pairs": 160,
+        "skill_share": 0.7101449275362319,
+        "core": 69,
+        "denominator": 69
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_Python_denominator",
+      "actual": {
+        "eligible_evidence": 73,
+        "skilled_jobs": 73,
+        "combination_jobs": 194,
+        "job_skill_pairs": 73,
+        "skill_share": 0.20391061452513967,
+        "core": 358,
+        "denominator": 358
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_city_Python",
+      "actual": {
+        "eligible_evidence": 1,
+        "skilled_jobs": 1,
+        "combination_jobs": 1,
+        "job_skill_pairs": 1,
+        "skill_share": 0.5,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_Python_SQL_pair",
+      "actual": {
+        "eligible_evidence": 869,
+        "skilled_jobs": 257,
+        "combination_jobs": 11,
+        "job_skill_pairs": 774,
+        "skill_share": 0.7178770949720671,
+        "core": 358,
+        "denominator": 358
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_city_pair",
+      "actual": {
+        "eligible_evidence": 3,
+        "skilled_jobs": 2,
+        "combination_jobs": 0,
+        "job_skill_pairs": 3,
+        "skill_share": 1.0,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_city_experience_category",
+      "actual": {
+        "eligible_evidence": 156,
+        "skilled_jobs": 52,
+        "combination_jobs": 36,
+        "job_skill_pairs": 135,
+        "skill_share": 0.8253968253968254,
+        "core": 63,
+        "denominator": 63
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_no_match_body_kept",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": 0.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "meituan_extension_excluded",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": null,
+        "core": 0,
+        "denominator": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease",
+      "actual": {
+        "eligible_evidence": 1514,
+        "skilled_jobs": 355,
+        "combination_jobs": 301,
+        "job_skill_pairs": 1280,
+        "skill_share": 0.7924107142857143,
+        "core": 448,
+        "denominator": 448
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_city_上海",
+      "actual": {
+        "eligible_evidence": 217,
+        "skilled_jobs": 63,
+        "combination_jobs": 52,
+        "job_skill_pairs": 191,
+        "skill_share": 0.7682926829268293,
+        "core": 82,
+        "denominator": 82
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_city_北京",
+      "actual": {
+        "eligible_evidence": 60,
+        "skilled_jobs": 11,
+        "combination_jobs": 11,
+        "job_skill_pairs": 49,
+        "skill_share": 1.0,
+        "core": 11,
+        "denominator": 11
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_city_安顺",
+      "actual": {
+        "eligible_evidence": 2,
+        "skilled_jobs": 1,
+        "combination_jobs": 1,
+        "job_skill_pairs": 2,
+        "skill_share": 0.25,
+        "core": 4,
+        "denominator": 4
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_city_广州",
+      "actual": {
+        "eligible_evidence": 406,
+        "skilled_jobs": 73,
+        "combination_jobs": 67,
+        "job_skill_pairs": 330,
+        "skill_share": 0.7934782608695652,
+        "core": 92,
+        "denominator": 92
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_city_成都",
+      "actual": {
+        "eligible_evidence": 12,
+        "skilled_jobs": 2,
+        "combination_jobs": 2,
+        "job_skill_pairs": 10,
+        "skill_share": 1.0,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_city_杭州",
+      "actual": {
+        "eligible_evidence": 817,
+        "skilled_jobs": 205,
+        "combination_jobs": 168,
+        "job_skill_pairs": 698,
+        "skill_share": 0.7976653696498055,
+        "core": 257,
+        "denominator": 257
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_experience_0-3年",
+      "actual": {
+        "eligible_evidence": 53,
+        "skilled_jobs": 16,
+        "combination_jobs": 15,
+        "job_skill_pairs": 47,
+        "skill_share": 0.7619047619047619,
+        "core": 21,
+        "denominator": 21
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_experience_10年以上",
+      "actual": {
+        "eligible_evidence": 4,
+        "skilled_jobs": 2,
+        "combination_jobs": 2,
+        "job_skill_pairs": 4,
+        "skill_share": 0.5,
+        "core": 4,
+        "denominator": 4
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_experience_3-5年",
+      "actual": {
+        "eligible_evidence": 656,
+        "skilled_jobs": 138,
+        "combination_jobs": 115,
+        "job_skill_pairs": 544,
+        "skill_share": 0.8571428571428571,
+        "core": 161,
+        "denominator": 161
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_experience_5-10年",
+      "actual": {
+        "eligible_evidence": 210,
+        "skilled_jobs": 50,
+        "combination_jobs": 43,
+        "job_skill_pairs": 172,
+        "skill_share": 0.8771929824561403,
+        "core": 57,
+        "denominator": 57
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_experience_不限",
+      "actual": {
+        "eligible_evidence": 591,
+        "skilled_jobs": 149,
+        "combination_jobs": 126,
+        "job_skill_pairs": 513,
+        "skill_share": 0.7268292682926829,
+        "core": 205,
+        "denominator": 205
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_education_不限",
+      "actual": {
+        "eligible_evidence": 111,
+        "skilled_jobs": 32,
+        "combination_jobs": 21,
+        "job_skill_pairs": 94,
+        "skill_share": 0.7272727272727273,
+        "core": 44,
+        "denominator": 44
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_education_冲突待确认",
+      "actual": {
+        "eligible_evidence": 348,
+        "skilled_jobs": 83,
+        "combination_jobs": 75,
+        "job_skill_pairs": 298,
+        "skill_share": 0.7345132743362832,
+        "core": 113,
+        "denominator": 113
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_education_本科",
+      "actual": {
+        "eligible_evidence": 1019,
+        "skilled_jobs": 231,
+        "combination_jobs": 200,
+        "job_skill_pairs": 856,
+        "skill_share": 0.8279569892473119,
+        "core": 279,
+        "denominator": 279
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_education_硕士",
+      "actual": {
+        "eligible_evidence": 36,
+        "skilled_jobs": 9,
+        "combination_jobs": 5,
+        "job_skill_pairs": 32,
+        "skill_share": 0.75,
+        "core": 12,
+        "denominator": 12
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_Python_denominator",
+      "actual": {
+        "eligible_evidence": 159,
+        "skilled_jobs": 152,
+        "combination_jobs": 301,
+        "job_skill_pairs": 152,
+        "skill_share": 0.3392857142857143,
+        "core": 448,
+        "denominator": 448
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_city_Python",
+      "actual": {
+        "eligible_evidence": 90,
+        "skilled_jobs": 85,
+        "combination_jobs": 168,
+        "job_skill_pairs": 85,
+        "skill_share": 0.33073929961089493,
+        "core": 257,
+        "denominator": 257
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_Python_SQL_pair",
+      "actual": {
+        "eligible_evidence": 1514,
+        "skilled_jobs": 355,
+        "combination_jobs": 8,
+        "job_skill_pairs": 1280,
+        "skill_share": 0.7924107142857143,
+        "core": 448,
+        "denominator": 448
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_city_pair",
+      "actual": {
+        "eligible_evidence": 817,
+        "skilled_jobs": 205,
+        "combination_jobs": 6,
+        "job_skill_pairs": 698,
+        "skill_share": 0.7976653696498055,
+        "core": 257,
+        "denominator": 257
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_city_experience_category",
+      "actual": {
+        "eligible_evidence": 21,
+        "skilled_jobs": 5,
+        "combination_jobs": 5,
+        "job_skill_pairs": 16,
+        "skill_share": 1.0,
+        "core": 5,
+        "denominator": 5
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_no_match_body_kept",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": 0.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_extension_excluded",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": null,
+        "core": 0,
+        "denominator": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent",
+      "actual": {
+        "eligible_evidence": 2422,
+        "skilled_jobs": 517,
+        "combination_jobs": 437,
+        "job_skill_pairs": 2060,
+        "skill_share": 0.8116169544740973,
+        "core": 637,
+        "denominator": 637
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_上海",
+      "actual": {
+        "eligible_evidence": 282,
+        "skilled_jobs": 45,
+        "combination_jobs": 39,
+        "job_skill_pairs": 225,
+        "skill_share": 0.9,
+        "core": 50,
+        "denominator": 50
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_东京",
+      "actual": {
+        "eligible_evidence": 10,
+        "skilled_jobs": 2,
+        "combination_jobs": 2,
+        "job_skill_pairs": 6,
+        "skill_share": 1.0,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_北京",
+      "actual": {
+        "eligible_evidence": 421,
+        "skilled_jobs": 89,
+        "combination_jobs": 71,
+        "job_skill_pairs": 379,
+        "skill_share": 0.8240740740740741,
+        "core": 108,
+        "denominator": 108
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_南京",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": 0.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_帕罗奥多",
+      "actual": {
+        "eligible_evidence": 11,
+        "skilled_jobs": 2,
+        "combination_jobs": 2,
+        "job_skill_pairs": 9,
+        "skill_share": 1.0,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_广州",
+      "actual": {
+        "eligible_evidence": 293,
+        "skilled_jobs": 66,
+        "combination_jobs": 57,
+        "job_skill_pairs": 260,
+        "skill_share": 0.8148148148148148,
+        "core": 81,
+        "denominator": 81
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_成都",
+      "actual": {
+        "eligible_evidence": 51,
+        "skilled_jobs": 13,
+        "combination_jobs": 10,
+        "job_skill_pairs": 45,
+        "skill_share": 0.9285714285714286,
+        "core": 14,
+        "denominator": 14
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_曼谷",
+      "actual": {
+        "eligible_evidence": 1,
+        "skilled_jobs": 1,
+        "combination_jobs": 0,
+        "job_skill_pairs": 1,
+        "skill_share": 0.5,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_杭州",
+      "actual": {
+        "eligible_evidence": 87,
+        "skilled_jobs": 16,
+        "combination_jobs": 15,
+        "job_skill_pairs": 67,
+        "skill_share": 0.9411764705882353,
+        "core": 17,
+        "denominator": 17
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_武汉",
+      "actual": {
+        "eligible_evidence": 15,
+        "skilled_jobs": 2,
+        "combination_jobs": 2,
+        "job_skill_pairs": 13,
+        "skill_share": 1.0,
+        "core": 2,
+        "denominator": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_深圳",
+      "actual": {
+        "eligible_evidence": 1217,
+        "skilled_jobs": 275,
+        "combination_jobs": 233,
+        "job_skill_pairs": 1026,
+        "skill_share": 0.7879656160458453,
+        "core": 349,
+        "denominator": 349
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_西安",
+      "actual": {
+        "eligible_evidence": 7,
+        "skilled_jobs": 2,
+        "combination_jobs": 2,
+        "job_skill_pairs": 6,
+        "skill_share": 0.6666666666666666,
+        "core": 3,
+        "denominator": 3
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_重庆",
+      "actual": {
+        "eligible_evidence": 15,
+        "skilled_jobs": 2,
+        "combination_jobs": 2,
+        "job_skill_pairs": 13,
+        "skill_share": 0.6666666666666666,
+        "core": 3,
+        "denominator": 3
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_阿姆斯特丹",
+      "actual": {
+        "eligible_evidence": 7,
+        "skilled_jobs": 1,
+        "combination_jobs": 1,
+        "job_skill_pairs": 7,
+        "skill_share": 1.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_雅加达",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": 0.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_首尔",
+      "actual": {
+        "eligible_evidence": 5,
+        "skilled_jobs": 1,
+        "combination_jobs": 1,
+        "job_skill_pairs": 3,
+        "skill_share": 1.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_experience_10年以上",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": 0.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_experience_1年以上",
+      "actual": {
+        "eligible_evidence": 423,
+        "skilled_jobs": 100,
+        "combination_jobs": 86,
+        "job_skill_pairs": 369,
+        "skill_share": 0.847457627118644,
+        "core": 118,
+        "denominator": 118
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_experience_2年以上",
+      "actual": {
+        "eligible_evidence": 448,
+        "skilled_jobs": 97,
+        "combination_jobs": 83,
+        "job_skill_pairs": 379,
+        "skill_share": 0.8508771929824561,
+        "core": 114,
+        "denominator": 114
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_experience_3年以上",
+      "actual": {
+        "eligible_evidence": 1054,
+        "skilled_jobs": 201,
+        "combination_jobs": 172,
+        "job_skill_pairs": 885,
+        "skill_share": 0.804,
+        "core": 250,
+        "denominator": 250
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_experience_5年以上",
+      "actual": {
+        "eligible_evidence": 341,
+        "skilled_jobs": 81,
+        "combination_jobs": 65,
+        "job_skill_pairs": 287,
+        "skill_share": 0.7363636363636363,
+        "core": 110,
+        "denominator": 110
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_experience_8年以上",
+      "actual": {
+        "eligible_evidence": 22,
+        "skilled_jobs": 8,
+        "combination_jobs": 6,
+        "job_skill_pairs": 21,
+        "skill_share": 0.8,
+        "core": 10,
+        "denominator": 10
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_experience_不限",
+      "actual": {
+        "eligible_evidence": 95,
+        "skilled_jobs": 22,
+        "combination_jobs": 18,
+        "job_skill_pairs": 88,
+        "skill_share": 0.9166666666666666,
+        "core": 24,
+        "denominator": 24
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_experience_未注明",
+      "actual": {
+        "eligible_evidence": 39,
+        "skilled_jobs": 8,
+        "combination_jobs": 7,
+        "job_skill_pairs": 31,
+        "skill_share": 0.8,
+        "core": 10,
+        "denominator": 10
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_education_博士",
+      "actual": {
+        "eligible_evidence": 5,
+        "skilled_jobs": 3,
+        "combination_jobs": 2,
+        "job_skill_pairs": 5,
+        "skill_share": 0.75,
+        "core": 4,
+        "denominator": 4
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_education_未注明",
+      "actual": {
+        "eligible_evidence": 1039,
+        "skilled_jobs": 208,
+        "combination_jobs": 179,
+        "job_skill_pairs": 854,
+        "skill_share": 0.803088803088803,
+        "core": 259,
+        "denominator": 259
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_education_本科",
+      "actual": {
+        "eligible_evidence": 1089,
+        "skilled_jobs": 239,
+        "combination_jobs": 202,
+        "job_skill_pairs": 935,
+        "skill_share": 0.8241379310344827,
+        "core": 290,
+        "denominator": 290
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_education_硕士",
+      "actual": {
+        "eligible_evidence": 289,
+        "skilled_jobs": 67,
+        "combination_jobs": 54,
+        "job_skill_pairs": 266,
+        "skill_share": 0.7976190476190477,
+        "core": 84,
+        "denominator": 84
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_Python_denominator",
+      "actual": {
+        "eligible_evidence": 177,
+        "skilled_jobs": 169,
+        "combination_jobs": 437,
+        "job_skill_pairs": 169,
+        "skill_share": 0.2653061224489796,
+        "core": 637,
+        "denominator": 637
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_Python",
+      "actual": {
+        "eligible_evidence": 65,
+        "skilled_jobs": 63,
+        "combination_jobs": 233,
+        "job_skill_pairs": 63,
+        "skill_share": 0.18051575931232092,
+        "core": 349,
+        "denominator": 349
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_Python_SQL_pair",
+      "actual": {
+        "eligible_evidence": 2422,
+        "skilled_jobs": 517,
+        "combination_jobs": 20,
+        "job_skill_pairs": 2060,
+        "skill_share": 0.8116169544740973,
+        "core": 637,
+        "denominator": 637
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_pair",
+      "actual": {
+        "eligible_evidence": 1217,
+        "skilled_jobs": 275,
+        "combination_jobs": 8,
+        "job_skill_pairs": 1026,
+        "skill_share": 0.7879656160458453,
+        "core": 349,
+        "denominator": 349
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_city_experience_category",
+      "actual": {
+        "eligible_evidence": 158,
+        "skilled_jobs": 30,
+        "combination_jobs": 24,
+        "job_skill_pairs": 137,
+        "skill_share": 0.7692307692307693,
+        "core": 39,
+        "denominator": 39
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_no_match_body_kept",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": 0.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_extension_excluded",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": null,
+        "core": 0,
+        "denominator": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "tencent_multi_city_union",
+      "actual": {
+        "eligible_evidence": 1638,
+        "skilled_jobs": 364,
+        "combination_jobs": 304,
+        "job_skill_pairs": 1405,
+        "skill_share": 0.7964989059080962,
+        "core": 457,
+        "denominator": 457
+      }
+    },
+    {
+      "passed": true,
+      "name": "netease_hint_not_conflict",
+      "actual": {
+        "eligible_evidence": 5,
+        "skilled_jobs": 1,
+        "combination_jobs": 1,
+        "job_skill_pairs": 5,
+        "skill_share": 1.0,
+        "core": 1,
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "empty_selection",
+      "actual": {
+        "eligible_evidence": 0,
+        "skilled_jobs": 0,
+        "combination_jobs": 0,
+        "job_skill_pairs": 0,
+        "skill_share": null,
+        "core": 0,
+        "denominator": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_all",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 1190,
+        "denominator": 1620,
+        "share": 0.7345679012345679,
+        "core": 1620
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_jd",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 61,
+        "denominator": 177,
+        "share": 0.3446327683615819,
+        "core": 177
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_meituan",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 257,
+        "denominator": 358,
+        "share": 0.7178770949720671,
+        "core": 358
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_netease",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 355,
+        "denominator": 448,
+        "share": 0.7924107142857143,
+        "core": 448
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_tencent",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 517,
+        "denominator": 637,
+        "share": 0.8116169544740973,
+        "core": 637
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_day_20261130",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 1190,
+        "denominator": 1620,
+        "share": 0.7345679012345679,
+        "core": 1620
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_category_开发",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 583,
+        "denominator": 751,
+        "share": 0.7762982689747004,
+        "core": 751
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_category_待分类",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 8,
+        "denominator": 17,
+        "share": 0.47058823529411764,
+        "core": 17
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_category_数据开发/分析",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 40,
+        "denominator": 56,
+        "share": 0.7142857142857143,
+        "core": 56
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_category_测试",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 49,
+        "denominator": 99,
+        "share": 0.494949494949495,
+        "core": 99
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_category_算法/AI",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 478,
+        "denominator": 642,
+        "share": 0.7445482866043613,
+        "core": 642
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_category_运维/安全",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 32,
+        "denominator": 55,
+        "share": 0.5818181818181818,
+        "core": 55
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_上海",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 201,
+        "denominator": 265,
+        "share": 0.7584905660377359,
+        "core": 265
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_云南",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_内蒙古",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_北京",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 380,
+        "denominator": 577,
+        "share": 0.658578856152513,
+        "core": 577
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_吉林",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_四川",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 37,
+        "denominator": 42,
+        "share": 0.8809523809523809,
+        "core": 42
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_天津",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_宁夏",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_安徽",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 1,
+        "share": 0.0,
+        "core": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_山东",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_山西",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_广东",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 457,
+        "denominator": 590,
+        "share": 0.7745762711864407,
+        "core": 590
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_广西",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_新疆",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_未知",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 7,
+        "denominator": 9,
+        "share": 0.7777777777777778,
+        "core": 9
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_江苏",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 2,
+        "share": 0.0,
+        "core": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_江西",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_河北",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 1,
+        "denominator": 1,
+        "share": 1.0,
+        "core": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_河南",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_浙江",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 223,
+        "denominator": 276,
+        "share": 0.8079710144927537,
+        "core": 276
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_海南",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 1,
+        "denominator": 2,
+        "share": 0.5,
+        "core": 2
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_湖北",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 3,
+        "denominator": 4,
+        "share": 0.75,
+        "core": 4
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_湖南",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_甘肃",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_福建",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_西藏",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_贵州",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 1,
+        "denominator": 4,
+        "share": 0.25,
+        "core": 4
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_辽宁",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_重庆",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 2,
+        "denominator": 3,
+        "share": 0.6666666666666666,
+        "core": 3
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_陕西",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 3,
+        "denominator": 5,
+        "share": 0.6,
+        "core": 5
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_青海",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_黑龙江",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_education_不限",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 32,
+        "denominator": 44,
+        "share": 0.7272727272727273,
+        "core": 44
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_education_冲突待确认",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 83,
+        "denominator": 113,
+        "share": 0.7345132743362832,
+        "core": 113
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_education_博士",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 3,
+        "denominator": 4,
+        "share": 0.75,
+        "core": 4
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_education_大专",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_education_待确认",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_education_未注明",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 318,
+        "denominator": 507,
+        "share": 0.6272189349112426,
+        "core": 507
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_education_本科",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 617,
+        "denominator": 774,
+        "share": 0.7971576227390181,
+        "core": 774
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_education_硕士",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 137,
+        "denominator": 178,
+        "share": 0.7696629213483146,
+        "core": 178
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_education_高中/中专",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_Python_denominator_kept",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 410,
+        "denominator": 1620,
+        "share": 0.25308641975308643,
+        "core": 1620
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_province_Python",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 131,
+        "denominator": 590,
+        "share": 0.22203389830508474,
+        "core": 590
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_empty",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 0,
+        "share": null,
+        "core": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_Python_or_cpp_union",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 608,
+        "denominator": 1620,
+        "share": 0.37530864197530867,
+        "core": 1620
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_development_Python",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 148,
+        "denominator": 751,
+        "share": 0.1970705725699068,
+        "core": 751
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_bachelor_Python",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 188,
+        "denominator": 774,
+        "share": 0.24289405684754523,
+        "core": 774
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_no_matching_skill",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 0,
+        "denominator": 1620,
+        "share": 0.0,
+        "core": 1620
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_training_cohort",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 126,
+        "denominator": 153,
+        "share": 0.8235294117647058,
+        "core": 153
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_training_cohort_cpp",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 65,
+        "denominator": 153,
+        "share": 0.42483660130718953,
+        "core": 153
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_largest_training_cohort",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 126,
+        "denominator": 153,
+        "share": 0.8235294117647058,
+        "core": 153
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_largest_training_cohort_cpp",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 65,
+        "denominator": 153,
+        "share": 0.42483660130718953,
+        "core": 153
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_largest_training_cohort_union",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 73,
+        "denominator": 153,
+        "share": 0.477124183006536,
+        "core": 153
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_netease_fulltime",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 310,
+        "denominator": 384,
+        "share": 0.8072916666666666,
+        "core": 384
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_netease_internship",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 42,
+        "denominator": 61,
+        "share": 0.6885245901639344,
+        "core": 61
+      }
+    },
+    {
+      "passed": true,
+      "name": "release_tencent_unverified_type",
+      "actual": {
+        "newly_observed": null,
+        "skilled": 489,
+        "denominator": 602,
+        "share": 0.8122923588039868,
+        "core": 602
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_None_core_body_coverage",
+      "actual": {
+        "value": 1.0,
+        "goal": 1.0,
+        "numerator": 1620,
+        "status": "达标",
+        "denominator": 1620
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_None_raw_traceability",
+      "actual": {
+        "value": 1.0,
+        "goal": 1.0,
+        "numerator": 4086,
+        "status": "达标",
+        "denominator": 4086
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_None_collection_scope_complete",
+      "actual": {
+        "value": 0.25,
+        "goal": 1.0,
+        "numerator": 1,
+        "status": "未达标",
+        "denominator": 4
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_jd_core_body_coverage",
+      "actual": {
+        "value": 1.0,
+        "goal": 1.0,
+        "numerator": 177,
+        "status": "达标",
+        "denominator": 177
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_jd_raw_traceability",
+      "actual": {
+        "value": 1.0,
+        "goal": 1.0,
+        "numerator": 178,
+        "status": "达标",
+        "denominator": 178
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_jd_collection_scope_complete",
+      "actual": {
+        "value": 0.0,
+        "goal": 1.0,
+        "numerator": 0,
+        "status": "未达标",
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_meituan_core_body_coverage",
+      "actual": {
+        "value": 1.0,
+        "goal": 1.0,
+        "numerator": 358,
+        "status": "达标",
+        "denominator": 358
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_meituan_raw_traceability",
+      "actual": {
+        "value": 1.0,
+        "goal": 1.0,
+        "numerator": 2745,
+        "status": "达标",
+        "denominator": 2745
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_meituan_collection_scope_complete",
+      "actual": {
+        "value": 1.0,
+        "goal": 1.0,
+        "numerator": 1,
+        "status": "达标",
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_netease_core_body_coverage",
+      "actual": {
+        "value": 1.0,
+        "goal": 1.0,
+        "numerator": 448,
+        "status": "达标",
+        "denominator": 448
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_netease_raw_traceability",
+      "actual": {
+        "value": 1.0,
+        "goal": 1.0,
+        "numerator": 451,
+        "status": "达标",
+        "denominator": 451
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_netease_collection_scope_complete",
+      "actual": {
+        "value": 0.0,
+        "goal": 1.0,
+        "numerator": 0,
+        "status": "未达标",
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_tencent_core_body_coverage",
+      "actual": {
+        "value": 1.0,
+        "goal": 1.0,
+        "numerator": 637,
+        "status": "达标",
+        "denominator": 637
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_tencent_raw_traceability",
+      "actual": {
+        "value": 1.0,
+        "goal": 1.0,
+        "numerator": 712,
+        "status": "达标",
+        "denominator": 712
+      }
+    },
+    {
+      "passed": true,
+      "name": "quality_tencent_collection_scope_complete",
+      "actual": {
+        "value": 0.0,
+        "goal": 1.0,
+        "numerator": 0,
+        "status": "未达标",
+        "denominator": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "evidence_population_all",
+      "actual": {
+        "visible": 1620
+      }
+    },
+    {
+      "passed": true,
+      "name": "evidence_population_meituan",
+      "actual": {
+        "visible": 358
+      }
+    },
+    {
+      "passed": true,
+      "name": "evidence_population_meituan_cpp",
+      "actual": {
+        "visible": 50
+      }
+    },
+    {
+      "passed": true,
+      "name": "evidence_population_meituan_cpp_unknown",
+      "actual": {
+        "visible": 1
+      }
+    },
+    {
+      "passed": true,
+      "name": "evidence_population_meituan_no_match",
+      "actual": {
+        "visible": 0
+      }
+    }
+  ],
+  "cases_sha256": "8c664425f50ea9d24dce1d2b4f19886dec03b57b9060b7cce9bb576e427a7896"
+}

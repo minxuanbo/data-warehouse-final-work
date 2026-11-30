@@ -10,6 +10,14 @@ from warehouse.release_build import records
 
 
 def write(record,jobs,skills,output_dir=None):
+    names={'tencent':'腾讯','netease':'网易','xiaomi':'小米','jd':'京东','meituan':'美团'}
+    source_label='、'.join(names.get(s,s) for s in record['sources'])
+    semantics=[]
+    if 'netease' in record['sources']:semantics.append('网易workType是全职/实习/派遣')
+    if 'xiaomi' in record['sources']:semantics.append('小米type是社招/校招/实习/顶尖人才项目')
+    for s in ('jd','meituan'):
+        if s in record['sources']:semantics.append(names[s]+'本次来自社会招聘入口')
+    if 'tencent' in record['sources']:semantics.append('腾讯数字代码未释义')
     out=Path(output_dir or ROOT/'reports/verification/expansion_current');out.mkdir(parents=True,exist_ok=True)
     core=[j for j in jobs if j['is_core']]
     body=[j for j in core if j['body_valid']]
@@ -49,10 +57,10 @@ def write(record,jobs,skills,output_dir=None):
                   scenario=scenario,change_rows=changes)
     (out/'subject_analysis.json').write_text(json.dumps(record,ensure_ascii=False,indent=2,default=str)+'\n',encoding='utf-8')
     lines=['# 四企业官网数字技术岗位需求分析','',f"固定sample发布{record['release_id']}；核查库`{record['database']}`。",
-           '', '用途：为人才培训与就业指导提供岗位方向、技能模块及门槛适配线索。来源为腾讯、网易、小米、京东官方公开职位；这是选定官网和采样范围的观察，不能外推全国市场或企业实际招聘人数。',
+           '', f'用途：为人才培训与就业指导提供岗位方向、技能模块及门槛适配线索。来源为{source_label}官方公开职位；这是选定官网和采样范围的观察，不能外推全国市场或企业实际招聘人数。',
            '', '## 范围与可比性','','| 来源 | 观察日期 | 来源岗位 | 核心岗位 | 有效正文 | 岗位技能对 | 覆盖 |','| --- | --- | --- | --- | --- | --- | --- |']
     for source,r in record['sources'].items():lines.append(f"| {source} | {', '.join(r['dates'])} | {r['source_postings']} | {r['core_postings']} | {r['body_denominator']} | {r['posting_skill_pairs']} | {', '.join(record['coverage'][source])} |")
-    lines+=['','来源选择具有目的性：互联网/游戏、电商物流科技、智能终端企业均有涉及，但不是概率抽样。各来源公开列表和筛选方式不同，采集量上限及网络中断影响覆盖；优先比较来源内部结构与原文要求，不按来源岗位条数给企业需求规模排名。续采重放缓存沿用原观察时刻，不形成新的真实日期。',
+    lines+=['','来源选择具有目的性，限定为上述企业官网，不是概率抽样。各来源公开列表和筛选方式不同，采集量上限及网络中断影响覆盖；优先比较来源内部结构与原文要求，不按来源岗位条数给企业需求规模排名。续采重放缓存沿用原观察时刻，不形成新的真实日期。',
             '', '## B01 岗位方向与来源结构','','| 来源 | 自动主方向 | 核心岗位 | 来源内占比 |','| --- | --- | --- | --- |']
     for source,groups in by_source_direction.items():
         den=record['sources'][source]['core_postings']
@@ -68,7 +76,7 @@ def write(record,jobs,skills,output_dir=None):
     for (source,label),n in record['education']:lines.append(f'| {source} | {label} | {n} |')
     lines+=['','| 来源 | 经验组 | 核心岗位 |','| --- | --- | --- |']
     for (source,label),n in record['experience']:lines.append(f'| {source} | {label} | {n} |')
-    lines+=['','有结构化门槛时保留来源并核对正文；缺失时仅从任职/补充字段明确表述派生。多个经验条件不同列待确认，偏好不提升硬性门槛；未知、不限与冲突独立保留。网易workType是全职/实习/派遣，小米type是社招/校招/实习/顶尖人才项目，京东本次是社会招聘入口，腾讯数字代码未释义；就业形式与渠道不作同义横比。',
+    lines+=['','有结构化门槛时保留来源并核对正文；缺失时仅从任职/补充字段明确表述派生。多个经验条件不同列待确认，偏好不提升硬性门槛；未知、不限与冲突独立保留。'+'；'.join(semantics)+'；就业形式与渠道不作同义横比。',
             '',f'当前有{record["province_only_job_count"]}个岗位仅披露省级地点，归入相应省份且城市显示“城市未披露”；不制造城市，也不混成市级岗位规模。',
             '', '## 从分析到训练安排','',f'情境：为已有开发基础的本科背景学员选择训练模块。以“开发×本科”为预设筛选，选正文样本最多的{province}作为演示组；这用于展示方法，不表示该地区市场需求排名。分母{len(cohort)}岗，来源组成{scenario["source_counts"]}，零技能命中{scenario["zero_skill_jobs"]}岗仍在分母。',
             '', '| 技能或组合 | 覆盖 / 正文分母 | 占比 |','| --- | --- | --- |']
@@ -78,5 +86,5 @@ def write(record,jobs,skills,output_dir=None):
     lines+=['',f'可先将{first[0]}列为训练候选（{first[1]}/{len(cohort)}），再结合已有基础和组合共现设计练习。实施前须逐岗核对经验、要求强度和原文，未注明或不限不能简单认定适配；不承诺课程就业效果。',
             '', '## B04 变化与验证','', '当前没有相邻完整四来源日基线，新增观察及内容变化为NULL。没有把旧100岗样本、网络续采或网页更新时间补成趋势。B01—B03的样本分析可以演示，B04只有真实数据条件成立才解释。',
             '', '结构人口、门槛人口、技能分子和分母已与日状态明细及去重技能集合独立对账。查询固定release_id；更改规则形成新发布，旧原始观察和历史发布保留。AI辅助审计和程序回放不冒充人工盲审准确率。']
-    (ROOT/'reports/analysis/岗位需求主题分析.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+    (ROOT/'reports/analysis/岗位需求主题分析.md').write_text('\n'.join(lines)+'\n',encoding='utf-8',newline='\n')
     return record

@@ -1,0 +1,110 @@
+{
+  "builds": [
+    {
+      "source": "jd",
+      "build_id": 14,
+      "batch_id": "jd_20261130T031805Z_8d964662",
+      "scope_version": "digital_jobs_cn_core_v3.1",
+      "rule_version": "skills-rules-0.3.1",
+      "dictionary_version": "skills-dict-0.2.0",
+      "body_hash_version": "skills-body-1.1",
+      "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
+      "source_posting_count": 178,
+      "core_posting_count": 177,
+      "skill_denominator": 177,
+      "additional_requirements_count": 0,
+      "location_conflict_count": 0,
+      "experience_conflict_count": 0,
+      "education_conflict_count": 0,
+      "experience_hint_count": 0
+    },
+    {
+      "source": "meituan",
+      "build_id": 15,
+      "batch_id": "meituan_20261130T031805Z_406faaee",
+      "scope_version": "digital_jobs_cn_core_v3.1",
+      "rule_version": "skills-rules-0.3.1",
+      "dictionary_version": "skills-dict-0.2.0",
+      "body_hash_version": "skills-body-1.1",
+      "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
+      "source_posting_count": 2745,
+      "core_posting_count": 358,
+      "skill_denominator": 358,
+      "additional_requirements_count": 0,
+      "location_conflict_count": 0,
+      "experience_conflict_count": 0,
+      "education_conflict_count": 0,
+      "experience_hint_count": 0
+    },
+    {
+      "source": "netease",
+      "build_id": 13,
+      "batch_id": "netease_20261130T031805Z_72ca7203",
+      "scope_version": "digital_jobs_cn_core_v3.1",
+      "rule_version": "skills-rules-0.3.1",
+      "dictionary_version": "skills-dict-0.2.0",
+      "body_hash_version": "skills-body-1.1",
+      "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
+      "source_posting_count": 451,
+      "core_posting_count": 448,
+      "skill_denominator": 448,
+      "additional_requirements_count": 0,
+      "location_conflict_count": 0,
+      "experience_conflict_count": 0,
+      "education_conflict_count": 0,
+      "experience_hint_count": 0
+    },
+    {
+      "source": "tencent",
+      "build_id": 12,
+      "batch_id": "tencent_20261130T031805Z_5c4151a9",
+      "scope_version": "digital_jobs_cn_core_v3.1",
+      "rule_version": "skills-rules-0.3.1",
+      "dictionary_version": "skills-dict-0.2.0",
+      "body_hash_version": "skills-body-1.1",
+      "skill_text_scope": "description_raw+requirements_raw+additional_requirements_raw",
+      "source_posting_count": 712,
+      "core_posting_count": 637,
+      "skill_denominator": 637,
+      "additional_requirements_count": 226,
+      "location_conflict_count": 0,
+      "experience_conflict_count": 0,
+      "education_conflict_count": 0,
+      "experience_hint_count": 0
+    }
+  ],
+  "input": "fixed source files + independent Python sets; approved sources and body populations are data-derived; skill multi-select is union",
+  "cases": [
+    {
+      "name": "all_sources",
+      "dax": "EVALUATE ROW(\"core\",[核心岗位数],\"denominator\",[正文分母],\"job_skill_pairs\",[岗位技能对数],\"skilled_jobs\",[技能岗位数],\"skill_share\",[技能出现占比],\"eligible_evidence\",[有效证据数],\"combination_jobs\",[组合岗位数])",
+      "expected": {
+        "core": 1620,
+        "denominator": 1620,
+        "job_skill_pairs": 4328,
+        "skilled_jobs": 1190,
+        "skill_share": 0.7345679012345679,
+        "eligible_evidence": 5044,
+        "combination_jobs": 980
+      }
+    },
+    {
+      "name": "release_all",
+      "dax": "EVALUATE ROW(\"core\",[快照核心岗位数],\"denominator\",[快照正文分母],\"skilled\",[快照技能岗位数],\"share\",[快照技能占比],\"newly_observed\",[可比新增观察数])",
+      "expected": {
+        "core": 1620,
+        "denominator": 1620,
+        "skilled": 1190,
+        "share": 0.7345679012345679,
+        "newly_observed": null
+      }
+    },
+    {
+      "name": "evidence_population_meituan_cpp_unknown",
+      "dax": "EVALUATE CALCULATETABLE(ROW(\"visible\",COALESCE(SUMX(VALUES(SnapshotJobs[snapshot_key]),CALCULATE([快照证据行可见])),0)),TREATAS({\"meituan\"},SnapshotSources[source]),TREATAS({\"C++\"},SnapshotSkills[skill_name]),TREATAS({\"待分类\"},SnapshotJobs[category_group]))",
+      "expected": {
+        "visible": 1
+      }
+    }
+  ]
+}

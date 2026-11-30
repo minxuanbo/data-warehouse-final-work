@@ -1,0 +1,72 @@
+{
+  "status": "published_and_main_report_refreshed",
+  "checked_at_utc": "2026-11-30T06:07:11.087839+00:00",
+  "database": "recruitment_dw_dev_expansion_v1",
+  "sample_release_id": 4,
+  "powerbi_release_id": 4,
+  "build_ids": [
+    14,
+    15,
+    13,
+    12
+  ],
+  "source_counts": [
+    {
+      "source": "jd",
+      "observations": 178,
+      "core": 177,
+      "body": 177
+    },
+    {
+      "source": "meituan",
+      "observations": 2745,
+      "core": 358,
+      "body": 358
+    },
+    {
+      "source": "netease",
+      "observations": 451,
+      "core": 448,
+      "body": 448
+    },
+    {
+      "source": "tencent",
+      "observations": 712,
+      "core": 637,
+      "body": 637
+    }
+  ],
+  "skill_pairs": 4328,
+  "pointers": [
+    {
+      "channel": "sample",
+      "release_id": 4
+    }
+  ],
+  "main_215_case_validation": "passed",
+  "native_ui": {
+    "initial_import": "completed without authentication prompt",
+    "all_core": 1620,
+    "all_body_denominator": 1620,
+    "all_skilled": 1190,
+    "footer": "固定发布4",
+    "selected_source": "meituan",
+    "selected_job_id": "4254495491",
+    "selected_job_title": "组合导航算法专家",
+    "qualification": "未注明；无该岗位学历/经验证据时显示空表",
+    "skill_evidence": "2.具有良好的计算机原理基础知识和较强C/C++代码工程化能力和经验",
+    "evidence_field": "requirements_raw",
+    "evidence_start": 46,
+    "evidence_end": 80,
+    "saved_default_page": "06 岗位需求多维分析"
+  },
+  "previous_pointer": 3,
+  "previous_main_bi_release": 1,
+  "publication_channel": "sample; partial coverage remains disclosed",
+  "future_automatic_publication": false,
+  "committed_model_sha256": "789d835114b4008ad25655d859a9c3d37ebe41fd04023f5745e199d9627d6634",
+  "native_saved_model_sha256": "eea51da377227d78ea0faf473777daf84a672fe1cdf916699957c79664a6f301",
+  "native_and_committed_model_json_equal": true,
+  "offline_regression_tests": 118,
+  "post_save_validation_cases": 3
+}

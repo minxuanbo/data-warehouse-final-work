@@ -1,0 +1,10 @@
+{
+  "id": "automation",
+  "name": "数仓每日质量与交付维护",
+  "status": "ACTIVE",
+  "schedule": "FREQ=DAILY;BYHOUR=14;BYMINUTE=30;BYSECOND=0;UNTIL=20261220T155959Z",
+  "main_switch_approved_release": 4,
+  "future_auto_publication": false,
+  "prompt_sha256": "93ec8fbbd3cce07dae90ec9a933264c9212aeefb93bdf81f8f3d55b2cd9d9f79",
+  "utf8_readback_verified": true
+}

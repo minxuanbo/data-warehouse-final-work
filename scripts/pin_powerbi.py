@@ -113,6 +113,9 @@ def pin(database,server='lpc:localhost',release_id=None):
     write_json(PROJECT/'refresh_selection.json',{'database':database,'server':server,'builds':inputs,'qualification_release_id':rid})
     write_json(PROJECT/'release_selection.json',{'database':database,'release_id':rid,'build_ids':ids,'channel':'sample','queries':queries,
       'cd_scope':'latest selected input per source; historical pilot projection','note':'All queries pinned before refresh; no fact-to-fact/content relationship.'})
+    # Keep the validated evidence population contract when repinning this report.
+    from scripts.refine_powerbi_preview_detail_v1 import refine
+    refine(PROJECT,published_main_release=rid)
     return {'database':database,'release_id':rid,'build_ids':ids,**validate_model(json.loads(path.read_text(encoding='utf-8')))}
 
 

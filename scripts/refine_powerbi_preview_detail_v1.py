@@ -37,10 +37,15 @@ def add_cases(pipeline_path,cases_path):
     write_json(Path(cases_path),document)
 
 
-def refine(project):
+def refine(project,*,published_main_release=None):
     project=Path(project).resolve()
     if not project.is_relative_to((ROOT/'.local').resolve()):
-        raise ValueError('Only isolated .local preview projects may be modified')
+        # Main promotion is an explicit call after the user approves a specific release.
+        if project!=(ROOT/'dashboards/powerbi').resolve() or published_main_release is None:
+            raise ValueError('Only isolated preview or explicitly selected main release may be modified')
+        selection=json.loads((project/'release_selection.json').read_text(encoding='utf-8'))
+        if selection['release_id']!=published_main_release:
+            raise ValueError('Main report must already pin the explicitly selected release')
     path=project/'Recruitment.SemanticModel/model.bim'
     document=json.loads(path.read_text(encoding='utf-8'))
     table=next(t for t in document['model']['tables'] if t['name']=='SnapshotJobs')
@@ -52,6 +57,8 @@ def refine(project):
     p=json.loads(page.read_text(encoding='utf-8'))
     filters=p.setdefault('filterConfig',{}).setdefault('filters',[])
     filters[:]=[f for f in filters if f['name']!='EvidenceCorePopulation']
+    for f in filters:
+        if f.get('howCreated')=='Drillthrough':f.pop('filter',None)
     filters.append({'name':'EvidenceCorePopulation','field':field('SnapshotJobs','is_core'),'type':'Categorical',
       'filter':{'Version':2,'From':[{'Name':'s','Entity':'SnapshotJobs','Type':0}],
        'Where':[{'Condition':{'In':{'Expressions':[{'Column':{'Expression':{'SourceRef':{'Source':'s'}},'Property':'is_core'}}],
@@ -64,7 +71,7 @@ def refine(project):
     projections.append({'field':field('SnapshotJobs',MEASURE,True),'queryRef':'SnapshotJobs.'+MEASURE,
                         'nativeQueryRef':MEASURE,'displayName':'分析人群内岗位'})
     write_json(path,visual)
-    return {'status':'refined_isolated_preview_detail','project':str(project),'core_only':True,
+    return {'status':'refined_selected_report_detail','project':str(project),'core_only':True,
             'selected_skill_union_only':True,'zero_skill_retained_when_unfiltered':True}
 
 

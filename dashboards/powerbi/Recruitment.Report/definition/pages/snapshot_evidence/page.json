@@ -21,6 +21,21 @@
           }
         },
         "type": "Categorical",
+        "howCreated": "Drillthrough"
+      },
+      {
+        "name": "EvidenceCorePopulation",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "SnapshotJobs"
+              }
+            },
+            "Property": "is_core"
+          }
+        },
+        "type": "Categorical",
         "filter": {
           "Version": 2,
           "From": [
@@ -42,7 +57,7 @@
                             "Source": "s"
                           }
                         },
-                        "Property": "category_group"
+                        "Property": "is_core"
                       }
                     }
                   ],
@@ -50,7 +65,7 @@
                     [
                       {
                         "Literal": {
-                          "Value": "'开发'"
+                          "Value": "true"
                         }
                       }
                     ]
@@ -59,8 +74,7 @@
               }
             }
           ]
-        },
-        "howCreated": "Drillthrough"
+        }
       }
     ]
   },

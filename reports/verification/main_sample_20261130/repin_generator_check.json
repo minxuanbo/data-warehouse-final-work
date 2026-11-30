@@ -1,0 +1,21 @@
+{
+  "status": "prepared_isolated_preview",
+  "project": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\.local\\powerbi_repin_check_20261130",
+  "database": "recruitment_dw_dev_repro_20261130",
+  "model_pin": {
+    "database": "recruitment_dw_dev_repro_20261130",
+    "release_id": 1,
+    "build_ids": [
+      3,
+      4,
+      2,
+      1
+    ],
+    "status": "passed",
+    "relationship_count": 17,
+    "tables": 17
+  },
+  "case_file": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\.local\\powerbi_repin_cases_20261130\\powerbi_cases.json",
+  "main_publication_changed": false,
+  "main_powerbi_files_changed": false
+}

@@ -1,0 +1,4315 @@
+{
+  "compatibilityLevel": 1606,
+  "model": {
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Builds\", \"Jobs\", \"CityJobs\", \"SkillJobs\", \"Skills\", \"Pairs\", \"Evidence\", \"QualityKpi\", \"SnapshotSources\", \"SnapshotJobs\", \"SnapshotCityJobs\", \"SnapshotSkillJobs\", \"SnapshotSkills\", \"SnapshotEvidence\", \"Calendar\", \"SnapshotDays\", \"QualificationEvidence\"]"
+      },
+      {
+        "name": "RecruitmentPilotScope",
+        "value": "partial; two sources; not daily market trends"
+      },
+      {
+        "name": "PBI_ProTooling",
+        "value": "[\"DevMode\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ],
+    "culture": "zh-CN",
+    "cultures": [
+      {
+        "name": "zh-CN",
+        "linguisticMetadata": {
+          "content": {
+            "Entities": {
+              "builds.batch_id": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Builds",
+                    "ConceptualProperty": "batch_id"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "采集批次": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "builds.body_hash_version": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Builds",
+                    "ConceptualProperty": "body_hash_version"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "正文哈希版本": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "builds.build_id": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Builds",
+                    "ConceptualProperty": "build_id"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "构建编号": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "builds.dictionary_version": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Builds",
+                    "ConceptualProperty": "dictionary_version"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "词典版本": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "builds.rule_version": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Builds",
+                    "ConceptualProperty": "rule_version"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "规则版本": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "builds.scope_version": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Builds",
+                    "ConceptualProperty": "scope_version"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "范围版本": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "builds.skill_denominator": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Builds",
+                    "ConceptualProperty": "skill_denominator"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "正文分母": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "builds.skill_text_scope": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Builds",
+                    "ConceptualProperty": "skill_text_scope"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "技能文本范围": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "builds.source": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Builds",
+                    "ConceptualProperty": "source"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "来源": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "calendar.calendar_date": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Calendar",
+                    "ConceptualProperty": "calendar_date"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "观察日": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "calendar.calendar_month": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Calendar",
+                    "ConceptualProperty": "calendar_month"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "月": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "calendar.calendar_quarter": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Calendar",
+                    "ConceptualProperty": "calendar_quarter"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "季度": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "calendar.calendar_year": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Calendar",
+                    "ConceptualProperty": "calendar_year"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "年": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "cityjobs.city": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "CityJobs",
+                    "ConceptualProperty": "city"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "city": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "evidence.body_hash_version": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Evidence",
+                    "ConceptualProperty": "body_hash_version"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "正文哈希版本": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "evidence.eligible_for_metric": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Evidence",
+                    "ConceptualProperty": "eligible_for_metric"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "证据有效": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "evidence.evidence": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Evidence",
+                    "ConceptualProperty": "evidence"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "原文证据": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "evidence.evidence_end": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Evidence",
+                    "ConceptualProperty": "evidence_end"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "结束位置": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "evidence.evidence_field": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Evidence",
+                    "ConceptualProperty": "evidence_field"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "原文字段": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "evidence.evidence_start": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Evidence",
+                    "ConceptualProperty": "evidence_start"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "起始位置": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "evidence.matched_text": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Evidence",
+                    "ConceptualProperty": "matched_text"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "命中文本": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "evidence.raw_field_name": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Evidence",
+                    "ConceptualProperty": "raw_field_name"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "来源字段": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "evidence.raw_ref": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Evidence",
+                    "ConceptualProperty": "raw_ref"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "原始响应": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "evidence.skill_name": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Evidence",
+                    "ConceptualProperty": "skill_name"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "标准技能": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.category_group": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "category_group"
+                  }
+                },
+                "State": "Generated"
+              },
+              "jobs.column": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "核心岗位数"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "核心岗位数": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.column1": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "正文分母"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "正文分母": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.column2": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "岗位技能对数"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "岗位技能对数": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.column3": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "正文覆盖率"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "正文覆盖率": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.column4": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "组合岗位数"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "组合岗位数": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.column5": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "组合出现占比"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "组合出现占比": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.column6": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "技能岗位数"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "技能岗位数": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.column7": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "技能出现占比"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "技能出现占比": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.education_group": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "education_group"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "学历分组": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.experience_group": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "experience_group"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "经验分组": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.is_core": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "is_core"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "核心岗位": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.source": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "source"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "来源": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.source_category_group": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "source_category_group"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "来源原类别": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.source_job_id": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "source_job_id"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "来源岗位 ID": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.source_url": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "source_url"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "来源链接": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "jobs.title_raw": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Jobs",
+                    "ConceptualProperty": "title_raw"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "岗位名称": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "pairs.pair_label": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Pairs",
+                    "ConceptualProperty": "pair_label"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "技能组合": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "qualificationevidence.evidence": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "QualificationEvidence",
+                    "ConceptualProperty": "evidence"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "原文证据": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "qualificationevidence.evidence_field": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "QualificationEvidence",
+                    "ConceptualProperty": "evidence_field"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "原文字段": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "qualificationevidence.qualification_kind": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "QualificationEvidence",
+                    "ConceptualProperty": "qualification_kind"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "门槛类型": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "qualificationevidence.qualification_value": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "QualificationEvidence",
+                    "ConceptualProperty": "qualification_value"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "规范结果": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "qualificationevidence.strength": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "QualificationEvidence",
+                    "ConceptualProperty": "strength"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "要求强度": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "qualitykpi.kpi": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "QualityKpi",
+                    "ConceptualProperty": "KPI分子"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "KPI分子": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "qualitykpi.kpi1": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "QualityKpi",
+                    "ConceptualProperty": "KPI分母"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "KPI分母": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "qualitykpi.kpi2": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "QualityKpi",
+                    "ConceptualProperty": "KPI实际值"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "KPI实际值": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "qualitykpi.kpi3": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "QualityKpi",
+                    "ConceptualProperty": "KPI目标值"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "KPI目标值": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "qualitykpi.kpi4": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "QualityKpi",
+                    "ConceptualProperty": "KPI状态说明"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "KPI状态说明": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "qualitykpi.kpi5": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "QualityKpi",
+                    "ConceptualProperty": "KPI趋势说明"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "KPI趋势说明": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "qualitykpi.kpi_name": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "QualityKpi",
+                    "ConceptualProperty": "kpi_name"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "kpi_name": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "qualitykpi.owner_role": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "QualityKpi",
+                    "ConceptualProperty": "owner_role"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "owner_role": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "qualitykpi.target_version": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "QualityKpi",
+                    "ConceptualProperty": "target_version"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "target_version": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "skills.skill_name": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "Skills",
+                    "ConceptualProperty": "skill_name"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "标准技能": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotcityjobs.city_name": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotCityJobs",
+                    "ConceptualProperty": "city_name"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "城市": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotcityjobs.province_name": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotCityJobs",
+                    "ConceptualProperty": "province_name"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "省份": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotevidence.eligible_for_metric": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotEvidence",
+                    "ConceptualProperty": "eligible_for_metric"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "证据有效": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotevidence.evidence": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotEvidence",
+                    "ConceptualProperty": "evidence"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "原文证据": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotevidence.evidence_end": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotEvidence",
+                    "ConceptualProperty": "evidence_end"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "结束位置": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotevidence.evidence_field": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotEvidence",
+                    "ConceptualProperty": "evidence_field"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "原文字段": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotevidence.evidence_start": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotEvidence",
+                    "ConceptualProperty": "evidence_start"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "起始位置": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotevidence.skill_name": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotEvidence",
+                    "ConceptualProperty": "skill_name"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "标准技能": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotjobs.category_group": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotJobs",
+                    "ConceptualProperty": "category_group"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "标准岗位类别": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotjobs.column": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotJobs",
+                    "ConceptualProperty": "快照核心岗位数"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "快照核心岗位数": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotjobs.column1": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotJobs",
+                    "ConceptualProperty": "快照正文分母"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "快照正文分母": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotjobs.column2": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotJobs",
+                    "ConceptualProperty": "快照技能岗位数"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "快照技能岗位数": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotjobs.column3": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotJobs",
+                    "ConceptualProperty": "快照技能占比"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "快照技能占比": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotjobs.column4": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotJobs",
+                    "ConceptualProperty": "快照证据行可见"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "分析人群内岗位": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotjobs.education_basis_label": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotJobs",
+                    "ConceptualProperty": "education_basis_label"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "学历依据": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotjobs.education_group": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotJobs",
+                    "ConceptualProperty": "education_group"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "学历分组": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotjobs.employment_type_group": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotJobs",
+                    "ConceptualProperty": "employment_type_group"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "招聘类型": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotjobs.experience_group": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotJobs",
+                    "ConceptualProperty": "experience_group"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "经验分组": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotjobs.source": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotJobs",
+                    "ConceptualProperty": "source"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "来源": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotjobs.source_job_id": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotJobs",
+                    "ConceptualProperty": "source_job_id"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "来源岗位 ID": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotjobs.source_url": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotJobs",
+                    "ConceptualProperty": "source_url"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "来源链接": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotjobs.title_raw": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotJobs",
+                    "ConceptualProperty": "title_raw"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "岗位名称": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotskills.skill_name": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotSkills",
+                    "ConceptualProperty": "skill_name"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "技能": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              },
+              "snapshotsources.source": {
+                "Definition": {
+                  "Binding": {
+                    "ConceptualEntity": "SnapshotSources",
+                    "ConceptualProperty": "source"
+                  }
+                },
+                "State": "Generated",
+                "Terms": [
+                  {
+                    "来源": {
+                      "Source": {
+                        "Agent": "PowerBI.VisualColumnRename",
+                        "Type": "External"
+                      },
+                      "State": "Suggested",
+                      "Weight": 0.9
+                    }
+                  }
+                ]
+              }
+            },
+            "Language": "en-US",
+            "Version": "2.0.0"
+          },
+          "contentType": "json"
+        }
+      }
+    ],
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "relationships": [
+      {
+        "name": "DW_00",
+        "fromColumn": "job_key",
+        "fromTable": "CityJobs",
+        "toColumn": "job_key",
+        "toTable": "Jobs"
+      },
+      {
+        "name": "DW_01",
+        "fromColumn": "job_key",
+        "fromTable": "SkillJobs",
+        "toColumn": "job_key",
+        "toTable": "Jobs"
+      },
+      {
+        "name": "DW_02",
+        "fromColumn": "job_key",
+        "fromTable": "Pairs",
+        "toColumn": "job_key",
+        "toTable": "Jobs"
+      },
+      {
+        "name": "DW_03",
+        "fromColumn": "job_key",
+        "fromTable": "Evidence",
+        "toColumn": "job_key",
+        "toTable": "Jobs"
+      },
+      {
+        "name": "DW_04",
+        "fromColumn": "build_id",
+        "fromTable": "Jobs",
+        "toColumn": "build_id",
+        "toTable": "Builds"
+      },
+      {
+        "name": "DW_05",
+        "fromColumn": "skill_name",
+        "fromTable": "SkillJobs",
+        "toColumn": "skill_name",
+        "toTable": "Skills"
+      },
+      {
+        "name": "DW_06",
+        "fromColumn": "skill_name",
+        "fromTable": "Evidence",
+        "toColumn": "skill_name",
+        "toTable": "Skills"
+      },
+      {
+        "name": "DW_07",
+        "fromColumn": "source",
+        "fromTable": "QualityKpi",
+        "toColumn": "source",
+        "toTable": "SnapshotSources"
+      },
+      {
+        "name": "DW_08",
+        "fromColumn": "source",
+        "fromTable": "SnapshotJobs",
+        "toColumn": "source",
+        "toTable": "SnapshotSources"
+      },
+      {
+        "name": "DW_09",
+        "fromColumn": "date_key",
+        "fromTable": "SnapshotJobs",
+        "toColumn": "date_key",
+        "toTable": "Calendar"
+      },
+      {
+        "name": "DW_10",
+        "fromColumn": "date_key",
+        "fromTable": "SnapshotDays",
+        "toColumn": "date_key",
+        "toTable": "Calendar"
+      },
+      {
+        "name": "DW_11",
+        "fromColumn": "snapshot_key",
+        "fromTable": "SnapshotCityJobs",
+        "toColumn": "snapshot_key",
+        "toTable": "SnapshotJobs"
+      },
+      {
+        "name": "DW_12",
+        "fromColumn": "snapshot_key",
+        "fromTable": "SnapshotSkillJobs",
+        "toColumn": "snapshot_key",
+        "toTable": "SnapshotJobs"
+      },
+      {
+        "name": "DW_13",
+        "fromColumn": "snapshot_key",
+        "fromTable": "SnapshotEvidence",
+        "toColumn": "snapshot_key",
+        "toTable": "SnapshotJobs"
+      },
+      {
+        "name": "DW_14",
+        "fromColumn": "skill_name",
+        "fromTable": "SnapshotSkillJobs",
+        "toColumn": "skill_name",
+        "toTable": "SnapshotSkills"
+      },
+      {
+        "name": "DW_15",
+        "fromColumn": "skill_name",
+        "fromTable": "SnapshotEvidence",
+        "toColumn": "skill_name",
+        "toTable": "SnapshotSkills"
+      },
+      {
+        "name": "DW_16",
+        "fromColumn": "snapshot_key",
+        "fromTable": "QualificationEvidence",
+        "toColumn": "snapshot_key",
+        "toTable": "SnapshotJobs"
+      }
+    ],
+    "sourceQueryCulture": "zh-CN",
+    "tables": [
+      {
+        "name": "Builds",
+        "columns": [
+          {
+            "name": "source",
+            "dataType": "string",
+            "lineageTag": "e694331b-8623-494a-b29b-2c8569979cbf",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "batch_id",
+            "dataType": "string",
+            "lineageTag": "13080d6a-4db9-44e9-9821-302088818a6a",
+            "sourceColumn": "batch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "build_id",
+            "dataType": "int64",
+            "lineageTag": "8fb7a388-351a-4875-957b-f68374cabecf",
+            "sourceColumn": "build_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "skill_denominator",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "lineageTag": "4b8f110e-b42e-4548-b2ca-f833fb7dac4a",
+            "sourceColumn": "skill_denominator",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "body_hash_version",
+            "dataType": "string",
+            "lineageTag": "46c429a6-e2e1-44f9-89cd-ac57eb884264",
+            "sourceColumn": "body_hash_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "skill_text_scope",
+            "dataType": "string",
+            "lineageTag": "3bcd548d-476f-49fe-99a4-eaa08664b969",
+            "sourceColumn": "skill_text_scope",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dictionary_version",
+            "dataType": "string",
+            "lineageTag": "e8bc4c0e-c59b-48ac-af47-be7181803c89",
+            "sourceColumn": "dictionary_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rule_version",
+            "dataType": "string",
+            "lineageTag": "c1a8c0b8-898b-488f-9109-d6d646d374dc",
+            "sourceColumn": "rule_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "scope_version",
+            "dataType": "string",
+            "lineageTag": "f5c5129d-165b-497a-8597-f275cb5f844a",
+            "sourceColumn": "scope_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source_posting_count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "be67dfca-340a-4426-a25f-7fcfcdcabdd4",
+            "sourceColumn": "source_posting_count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "core_posting_count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "d14e17c4-41e5-4eb8-aa1e-f7abf471ea01",
+            "sourceColumn": "core_posting_count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "additional_requirements_count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "ff96db01-db6a-4d98-9a95-cced64d14f88",
+            "sourceColumn": "additional_requirements_count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "location_conflict_count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "001d9227-ff7b-4330-9bfe-03625a65a579",
+            "sourceColumn": "location_conflict_count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "experience_conflict_count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "16c15479-4047-470f-88d6-3444e65f496e",
+            "sourceColumn": "experience_conflict_count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "education_conflict_count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "3f65afdb-4946-41d6-8027-52f976888238",
+            "sourceColumn": "education_conflict_count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "experience_hint_count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "36fd2fc6-c7ab-442a-a997-ac7971c43d5b",
+            "sourceColumn": "experience_hint_count",
+            "summarizeBy": "sum"
+          }
+        ],
+        "lineageTag": "7bfab00e-47ae-4c1f-a1f0-737e22a918d5",
+        "partitions": [
+          {
+            "name": "Builds",
+            "mode": "import",
+            "source": {
+              "expression": "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT * FROM ads.cd_overview WHERE build_id IN (14,15,13,12)\")",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Jobs",
+        "columns": [
+          {
+            "name": "job_key",
+            "dataType": "string",
+            "lineageTag": "910e501b-5538-4f26-b7f8-ae12f0d5499e",
+            "sourceColumn": "job_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source",
+            "dataType": "string",
+            "lineageTag": "aa168ec1-2820-478c-b774-cea78216b071",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "batch_id",
+            "dataType": "string",
+            "lineageTag": "5e203683-88a9-4d2a-b1ab-0e08516c9659",
+            "sourceColumn": "batch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source_job_id",
+            "dataType": "string",
+            "lineageTag": "e7ca54f6-6234-4602-9816-2d74f03c9520",
+            "sourceColumn": "source_job_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "title_raw",
+            "dataType": "string",
+            "lineageTag": "3851a5ed-6a7d-44b7-b448-9e382ddf05d1",
+            "sourceColumn": "title_raw",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source_category_group",
+            "dataType": "string",
+            "lineageTag": "b35cbfd2-610b-4f0a-ad81-1f09f880ab35",
+            "sourceColumn": "source_category_group",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "experience_group",
+            "dataType": "string",
+            "lineageTag": "20e40b88-08f8-4e59-b65c-4ec37e921b31",
+            "sourceColumn": "experience_group",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "education_group",
+            "dataType": "string",
+            "lineageTag": "aa4ad413-6496-4dc2-a349-f9364e6a8794",
+            "sourceColumn": "education_group",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source_url",
+            "dataCategory": "WebUrl",
+            "dataType": "string",
+            "lineageTag": "ef4ef4f3-1974-4d94-994c-db0207ed750d",
+            "sourceColumn": "source_url",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "scope_reason",
+            "dataType": "string",
+            "lineageTag": "8efbd6ec-1a1e-4c11-ac9c-d59c0dd17a5b",
+            "sourceColumn": "scope_reason",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "content_json",
+            "dataType": "string",
+            "lineageTag": "4eb04067-8069-4fa9-ad7f-991ea8263d38",
+            "sourceColumn": "content_json",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "additional_requirements_raw",
+            "dataType": "string",
+            "lineageTag": "d004bec8-0152-42fb-9ef1-f6dfd8d34a65",
+            "sourceColumn": "additional_requirements_raw",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "issues_json",
+            "dataType": "string",
+            "lineageTag": "49ac459d-8c15-4abc-a27d-201ca7b8cf42",
+            "sourceColumn": "issues_json",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "raw_ref",
+            "dataType": "string",
+            "lineageTag": "66755681-9f4b-47fc-8121-1154bd74ce0c",
+            "sourceColumn": "raw_ref",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "raw_sha256",
+            "dataType": "string",
+            "lineageTag": "4b9b16d2-05cd-4a63-b08b-2484fdcec218",
+            "sourceColumn": "raw_sha256",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "body_hash_version",
+            "dataType": "string",
+            "lineageTag": "0285c6da-fe4e-44d4-87a2-509f6c5c8a27",
+            "sourceColumn": "body_hash_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "skill_text_scope",
+            "dataType": "string",
+            "lineageTag": "02fdb1a0-80d1-458a-9e1d-e04aaab03ef5",
+            "sourceColumn": "skill_text_scope",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "build_id",
+            "dataType": "int64",
+            "lineageTag": "1f1d903f-34bb-4ca2-83a8-b14e0e241ea1",
+            "sourceColumn": "build_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "analysis_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "7d0599da-83c5-4daf-8705-cfdb56b5bf0f",
+            "sourceColumn": "analysis_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_core",
+            "dataType": "boolean",
+            "lineageTag": "2e762ad3-be5c-4ae0-8f53-0dd4cbf98403",
+            "sourceColumn": "is_core",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "body_valid",
+            "dataType": "boolean",
+            "lineageTag": "404a8be1-b0ee-4d09-9951-b8512dcc3bc1",
+            "sourceColumn": "body_valid",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "location_conflict",
+            "dataType": "boolean",
+            "lineageTag": "30235336-3c86-4346-ad75-ba46e3213405",
+            "sourceColumn": "location_conflict",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "experience_conflict",
+            "dataType": "boolean",
+            "lineageTag": "99ccff6e-8d9b-46f3-9b0f-de9ea18360ef",
+            "sourceColumn": "experience_conflict",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "education_conflict",
+            "dataType": "boolean",
+            "lineageTag": "86e5b40f-3def-4e58-bd9a-6a6db92ef1d9",
+            "sourceColumn": "education_conflict",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "experience_hint",
+            "dataType": "boolean",
+            "lineageTag": "b69e6949-5f94-44ac-9f01-7ef3c29f2de8",
+            "sourceColumn": "experience_hint",
+            "summarizeBy": "none"
+          }
+        ],
+        "description": "固定历史CD构建的来源岗位投影；source_category_group是官网原类别，不是标准岗位类别。",
+        "lineageTag": "c32a405a-d96a-46b2-9e26-8c0f41fe58b4",
+        "measures": [
+          {
+            "name": "核心岗位数",
+            "expression": "VAR K = VALUES(CityJobs[job_key]) RETURN COALESCE(CALCULATE(DISTINCTCOUNT(Jobs[job_key]), KEEPFILTERS(Jobs[is_core] = TRUE()), TREATAS(K, Jobs[job_key])),0)",
+            "formatString": "#,0",
+            "lineageTag": "21da07bd-3a9d-4da6-8f7a-d64c21dfcc39"
+          },
+          {
+            "name": "正文分母",
+            "expression": "VAR K = VALUES(CityJobs[job_key]) RETURN COALESCE(CALCULATE(DISTINCTCOUNT(Jobs[job_key]), KEEPFILTERS(Jobs[is_core] = TRUE()), TREATAS(K, Jobs[job_key]), KEEPFILTERS(Jobs[body_valid] = TRUE())),0)",
+            "formatString": "#,0",
+            "lineageTag": "e67b34a5-f7b2-43fd-8536-3d71d00208ea"
+          },
+          {
+            "name": "正文覆盖率",
+            "expression": "DIVIDE([正文分母],[核心岗位数])",
+            "formatString": "0.0%",
+            "lineageTag": "8b105f52-360b-46d6-8f8c-093c779eeb27"
+          },
+          {
+            "name": "技能岗位数",
+            "expression": "VAR K = VALUES(CityJobs[job_key]) RETURN COALESCE(CALCULATE(DISTINCTCOUNT(SkillJobs[job_key]), KEEPFILTERS(Jobs[is_core] = TRUE()), TREATAS(K, Jobs[job_key]), KEEPFILTERS(Jobs[body_valid] = TRUE())),0)",
+            "formatString": "#,0",
+            "lineageTag": "4935f188-ead9-4496-af71-3a1ebee5e612"
+          },
+          {
+            "name": "岗位技能对数",
+            "expression": "VAR K = VALUES(CityJobs[job_key]) RETURN COALESCE(CALCULATE(COUNTROWS(SkillJobs), KEEPFILTERS(Jobs[is_core] = TRUE()), TREATAS(K, Jobs[job_key]), KEEPFILTERS(Jobs[body_valid] = TRUE())),0)",
+            "formatString": "#,0",
+            "lineageTag": "0e59cd52-6bf3-4919-8513-e76a53af5866"
+          },
+          {
+            "name": "技能出现占比",
+            "expression": "DIVIDE([技能岗位数],[正文分母])",
+            "formatString": "0.0%",
+            "lineageTag": "43565b8f-f83e-467b-b785-aa86de6449b1"
+          },
+          {
+            "name": "组合岗位数",
+            "expression": "VAR K = VALUES(CityJobs[job_key]) RETURN COALESCE(CALCULATE(DISTINCTCOUNT(Pairs[job_key]), KEEPFILTERS(Jobs[is_core] = TRUE()), TREATAS(K, Jobs[job_key]), KEEPFILTERS(Jobs[body_valid] = TRUE())),0)",
+            "formatString": "#,0",
+            "lineageTag": "d587f061-1212-4144-a51b-c251eedf1204"
+          },
+          {
+            "name": "组合出现占比",
+            "expression": "DIVIDE([组合岗位数],[正文分母])",
+            "formatString": "0.0%",
+            "lineageTag": "201480db-b2ca-4bec-98a5-75d4569b18f3"
+          },
+          {
+            "name": "有效证据数",
+            "expression": "VAR K = VALUES(CityJobs[job_key]) RETURN COALESCE(CALCULATE(COUNTROWS(Evidence), KEEPFILTERS(Jobs[is_core] = TRUE()), TREATAS(K, Jobs[job_key]), KEEPFILTERS(Jobs[body_valid] = TRUE()), KEEPFILTERS(Evidence[eligible_for_metric]=TRUE())),0)",
+            "formatString": "#,0",
+            "lineageTag": "788bbd42-c623-4761-b8ef-5fc8982c6d7f"
+          },
+          {
+            "name": "审计证据数",
+            "expression": "VAR K = VALUES(CityJobs[job_key]) RETURN COALESCE(CALCULATE(COUNTROWS(Evidence), TREATAS(K, Jobs[job_key])),0)",
+            "formatString": "#,0",
+            "lineageTag": "d91ff7c4-a82e-4f85-a82c-ec7e6a25b0eb"
+          },
+          {
+            "name": "本岗核心指标资格",
+            "expression": "IF(SELECTEDVALUE(Jobs[is_core],FALSE()),\"核心\",\"扩展\")",
+            "lineageTag": "81a074b3-bd46-43d1-8c3a-ffc0fc311954"
+          },
+          {
+            "name": "样本说明",
+            "expression": "\"两来源 partial 小批；观察日期不同；来源岗位计数；不用于全市场或趋势推断\"",
+            "lineageTag": "48efb3b8-8b7e-4653-977f-f1798f69227d"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Jobs",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT CONCAT(j.build_id,'|',j.source_job_id) AS job_key,j.build_id,j.source,j.batch_id,j.source_job_id,j.title_raw,",
+                "          CAST(j.analysis_date AS date) AS analysis_date,",
+                "          COALESCE(NULLIF(j.category_raw,N''),N'未知') AS source_category_group,",
+                "          q.experience_group AS experience_group,",
+                "          q.education_group AS education_group,",
+                "          j.is_core,j.body_valid,j.location_conflict,j.experience_conflict,j.education_conflict,",
+                "          j.experience_hint,j.source_url,j.scope_reason,j.content_json,j.additional_requirements_raw,",
+                "          j.issues_json,j.raw_ref,j.raw_sha256,j.body_hash_version,j.skill_text_scope",
+                "          FROM (SELECT * FROM ads.cd_job_detail WHERE build_id IN (14,15,13,12)) j JOIN ads.release_job_detail q ON q.build_id=j.build_id AND q.observation_key=j.observation_key AND q.release_id=4\")"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "CityJobs",
+        "columns": [
+          {
+            "name": "job_key",
+            "dataType": "string",
+            "lineageTag": "760a7f92-dac8-4d1a-bd6a-c0fc3fd90a31",
+            "sourceColumn": "job_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "city",
+            "dataType": "string",
+            "lineageTag": "7bec3c23-a2b1-44fb-808e-054765bc3549",
+            "sourceColumn": "city",
+            "summarizeBy": "none"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "f1d46226-d49f-4f8a-aca7-295336e00fc6",
+        "partitions": [
+          {
+            "name": "CityJobs",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT DISTINCT CONCAT(j.build_id,'|',j.source_job_id) AS job_key,",
+                "          CASE WHEN j.location_conflict=1 THEN N'冲突待确认'",
+                "            WHEN RIGHT(loc.value,1)=N'市' THEN LEFT(loc.value,LEN(loc.value)-1)",
+                "            ELSE COALESCE(NULLIF(loc.value,N''),N'未知') END AS city",
+                "          FROM (SELECT * FROM ads.cd_job_detail WHERE build_id IN (14,15,13,12)) j OUTER APPLY OPENJSON(j.confirmed_locations_json) loc\")"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SkillJobs",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "job_key",
+            "dataType": "string",
+            "lineageTag": "73a4f11e-e7ab-4c58-aed6-068abce924f1",
+            "sourceColumn": "job_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "skill_name",
+            "dataType": "string",
+            "lineageTag": "9fca3d8c-a93d-406b-8a33-5497d4741304",
+            "sourceColumn": "skill_name",
+            "summarizeBy": "none"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "7b389b12-7156-4f82-ab0d-91da8266fe7f",
+        "partitions": [
+          {
+            "name": "SkillJobs",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT DISTINCT CONCAT(build_id,'|',source_job_id) AS job_key, skill_name",
+                "      FROM ads.cd_skill_evidence",
+                "      WHERE build_id IN (14,15,13,12) AND is_core=1 AND eligible_for_metric=1\")"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Skills",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "columns": [
+          {
+            "name": "skill_name",
+            "dataType": "string",
+            "lineageTag": "8bea65b5-2707-445b-af62-00e566ad02cf",
+            "sourceColumn": "skill_name",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "acbdada2-39d1-41b6-8440-005d55ed8af1",
+        "partitions": [
+          {
+            "name": "Skills",
+            "mode": "import",
+            "source": {
+              "expression": "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT DISTINCT skill_name FROM ads.cd_skill_evidence WHERE build_id IN (14,15,13,12)\")",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pairs",
+        "columns": [
+          {
+            "name": "job_key",
+            "dataType": "string",
+            "lineageTag": "db78ae13-caf8-4b58-9e4f-ceb2ce82206b",
+            "sourceColumn": "job_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "skill_a",
+            "dataType": "string",
+            "lineageTag": "4315aa19-e0dd-4714-a988-88428bd3bf55",
+            "sourceColumn": "skill_a",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "skill_b",
+            "dataType": "string",
+            "lineageTag": "0ed07b6e-2642-4000-9a01-2e8abadbc6cb",
+            "sourceColumn": "skill_b",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "pair_label",
+            "dataType": "string",
+            "lineageTag": "d9485122-b9ed-4232-bf1f-dbe4d07858c1",
+            "sourceColumn": "pair_label",
+            "summarizeBy": "none"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "bd18925b-2013-4d22-b98f-f3b738d2c52b",
+        "partitions": [
+          {
+            "name": "Pairs",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "let S = Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT DISTINCT CONCAT(build_id,'|',source_job_id) AS job_key, skill_name",
+                "      FROM ads.cd_skill_evidence",
+                "      WHERE build_id IN (14,15,13,12) AND is_core=1 AND eligible_for_metric=1\"), A = Table.RenameColumns(S, {{\"skill_name\", \"skill_a\"}}), J = Table.NestedJoin(A, {\"job_key\"}, S, {\"job_key\"}, \"B\", JoinKind.Inner), E = Table.ExpandTableColumn(J, \"B\", {\"skill_name\"}, {\"skill_b\"}), F = Table.SelectRows(E, each Comparer.Ordinal([skill_a], [skill_b]) < 0), R = Table.AddColumn(F, \"pair_label\", each [skill_a] & \" + \" & [skill_b], type text) in R"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Evidence",
+        "columns": [
+          {
+            "name": "job_key",
+            "dataType": "string",
+            "lineageTag": "9906a6d6-078f-4eac-923e-5b94395cd97f",
+            "sourceColumn": "job_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "skill_name",
+            "dataType": "string",
+            "lineageTag": "457b35b2-edc9-4a3e-815f-a2d8761680d1",
+            "sourceColumn": "skill_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "requirement_level",
+            "dataType": "string",
+            "lineageTag": "6034bd6f-1357-49d0-bfcd-22deda3f490a",
+            "sourceColumn": "requirement_level",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "evidence_field",
+            "dataType": "string",
+            "lineageTag": "081537dc-d410-4873-8d58-c5cf5a820113",
+            "sourceColumn": "evidence_field",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "evidence",
+            "dataType": "string",
+            "lineageTag": "1a3dd662-760f-4d7e-bc6d-55bdb9bc0ad8",
+            "sourceColumn": "evidence",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "matched_text",
+            "dataType": "string",
+            "lineageTag": "895a2662-986a-4b09-bef1-48fd06d973d3",
+            "sourceColumn": "matched_text",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "raw_ref",
+            "dataType": "string",
+            "lineageTag": "e7cbcc5f-94e1-4d4b-b8c3-b8e056a8e130",
+            "sourceColumn": "raw_ref",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "raw_sha256",
+            "dataType": "string",
+            "lineageTag": "a9ac0bc9-9d14-4463-a50f-ae1d53fdcbac",
+            "sourceColumn": "raw_sha256",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "raw_field_name",
+            "dataType": "string",
+            "lineageTag": "f0c7de81-612c-442b-a5e3-f4dea1977d60",
+            "sourceColumn": "raw_field_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "body_sha256",
+            "dataType": "string",
+            "lineageTag": "d9f07697-2f69-4030-9dd0-05fc15f65b3c",
+            "sourceColumn": "body_sha256",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "body_hash_version",
+            "dataType": "string",
+            "lineageTag": "4b149826-ccbb-4d6e-acbc-666fc3eeae98",
+            "sourceColumn": "body_hash_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dictionary_version",
+            "dataType": "string",
+            "lineageTag": "c4668615-f24e-443d-8261-48455d0d2c56",
+            "sourceColumn": "dictionary_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rule_version",
+            "dataType": "string",
+            "lineageTag": "b8242dd7-1c94-447f-8a66-892374548bfe",
+            "sourceColumn": "rule_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "evidence_start",
+            "dataType": "int64",
+            "lineageTag": "31303327-419a-4679-8ea2-697290286585",
+            "sourceColumn": "evidence_start",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "evidence_end",
+            "dataType": "int64",
+            "lineageTag": "1fda820c-3ac4-457e-ba8e-149c5162aa15",
+            "sourceColumn": "evidence_end",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "match_start",
+            "dataType": "int64",
+            "lineageTag": "98cc1fb0-5e3c-4132-a7e8-177a9ff64ea9",
+            "sourceColumn": "match_start",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "match_end",
+            "dataType": "int64",
+            "lineageTag": "b0f25d7d-4caa-47ed-940c-09a044f62fb6",
+            "sourceColumn": "match_end",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "eligible_for_metric",
+            "dataType": "boolean",
+            "lineageTag": "7b8097a5-5cc6-44c1-8c7f-54613c484ea7",
+            "sourceColumn": "eligible_for_metric",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_core",
+            "dataType": "boolean",
+            "lineageTag": "c10364dd-7005-4971-aa01-6a6ec47c0da6",
+            "sourceColumn": "is_core",
+            "summarizeBy": "none"
+          }
+        ],
+        "lineageTag": "9f9cd20e-b3f1-4d69-b975-5a438f496e87",
+        "partitions": [
+          {
+            "name": "Evidence",
+            "mode": "import",
+            "source": {
+              "expression": [
+                "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT CONCAT(e.build_id,'|',e.source_job_id) AS job_key,e.skill_name,",
+                "          e.requirement_level,e.eligible_for_metric,e.is_core,x.*",
+                "          FROM ads.cd_skill_evidence e CROSS APPLY OPENJSON(e.evidence_json)",
+                "          WITH(evidence_field nvarchar(100), evidence nvarchar(max), evidence_start int,evidence_end int,",
+                "            match_start int,match_end int,matched_text nvarchar(300),raw_ref nvarchar(1000),",
+                "            raw_sha256 nvarchar(64),raw_field_name nvarchar(100),body_sha256 nvarchar(64),",
+                "            body_hash_version nvarchar(100),dictionary_version nvarchar(100),rule_version nvarchar(100)) x",
+                "          WHERE e.build_id IN (14,15,13,12)\")"
+              ],
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "QualityKpi",
+        "columns": [
+          {
+            "name": "source",
+            "dataType": "string",
+            "lineageTag": "eadd447b-c16d-4d33-ab3d-81be9d0bdc8d",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "kpi_code",
+            "dataType": "string",
+            "lineageTag": "d10b020c-c16d-4bd4-8b16-2ae50793129c",
+            "sourceColumn": "kpi_code",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "kpi_name",
+            "dataType": "string",
+            "lineageTag": "fd32bd5c-ca25-4f5e-8395-0e0668971d42",
+            "sourceColumn": "kpi_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "owner_role",
+            "dataType": "string",
+            "lineageTag": "acfd04cd-cbc3-449a-9f25-98830639885a",
+            "sourceColumn": "owner_role",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "trend_reason",
+            "dataType": "string",
+            "lineageTag": "24835c62-108b-4531-844d-7a03d46e43c6",
+            "sourceColumn": "trend_reason",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "target_version",
+            "dataType": "string",
+            "lineageTag": "d416f70b-a094-4a30-80aa-279839381dec",
+            "sourceColumn": "target_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "build_id",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "b886661d-f15c-44d0-9fb9-83e59391a27a",
+            "sourceColumn": "build_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "numerator",
+            "dataType": "int64",
+            "lineageTag": "eb0bbfb2-4a9b-408f-a1d8-2cae8b28c4b1",
+            "sourceColumn": "numerator",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "denominator",
+            "dataType": "int64",
+            "lineageTag": "0e247bab-8abf-4b0d-8ebc-f745d2d10a48",
+            "sourceColumn": "denominator",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "status_value",
+            "dataType": "int64",
+            "lineageTag": "39e3bc07-43a1-4054-8282-799c358b8a1d",
+            "sourceColumn": "status_value",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "kpi_value",
+            "dataType": "double",
+            "lineageTag": "816551c4-c316-49bc-b049-7f80bfa58a80",
+            "sourceColumn": "kpi_value",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "goal_value",
+            "dataType": "double",
+            "lineageTag": "85789fc2-e3d2-4e67-8697-c70cf84d5ed7",
+            "sourceColumn": "goal_value",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "batch_id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "907abdb3-90f3-44d1-96d3-e1a65587d2ef",
+            "sourceColumn": "batch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "scope_version",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "434187ee-9e5f-4821-837e-d2c692eb6117",
+            "sourceColumn": "scope_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "body_hash_version",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "d70677d3-2d65-4e66-8cbb-a728cd51b1ab",
+            "sourceColumn": "body_hash_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rule_version",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "647a0e40-0e52-4da1-bc3e-0701b380c667",
+            "sourceColumn": "rule_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dictionary_version",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "0b4caa5f-a0f3-45c0-8a17-aa9d44461598",
+            "sourceColumn": "dictionary_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "coverage_status",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "3fa0a19d-2c8a-4c29-837f-e11758141a77",
+            "sourceColumn": "coverage_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "acceptance_status",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "b48dc9a5-d568-46fc-ba3f-0638163a322f",
+            "sourceColumn": "acceptance_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "trend_value",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "e7f14849-260c-4b32-bb68-040ba6df5118",
+            "sourceColumn": "trend_value",
+            "summarizeBy": "sum"
+          }
+        ],
+        "description": "每选定构建×质量KPI；构建级，不受岗位/城市切片影响。",
+        "lineageTag": "bcbcbd13-b4e1-4e17-bb24-34364deb92a0",
+        "measures": [
+          {
+            "name": "KPI分子",
+            "description": "项目运营验收条件；跨KPI不计算无意义总计。",
+            "expression": "IF(HASONEVALUE(QualityKpi[kpi_code]),SUM(QualityKpi[numerator]))",
+            "formatString": "#,0",
+            "lineageTag": "ae5b9bdb-1243-47ed-b50a-508b3d82a7e2"
+          },
+          {
+            "name": "KPI分母",
+            "description": "项目运营验收条件；跨KPI不计算无意义总计。",
+            "expression": "IF(HASONEVALUE(QualityKpi[kpi_code]),SUM(QualityKpi[denominator]))",
+            "formatString": "#,0",
+            "lineageTag": "308916bf-fcc3-42df-b1c4-9439c036c879"
+          },
+          {
+            "name": "KPI实际值",
+            "description": "项目运营验收条件；跨KPI不计算无意义总计。",
+            "expression": "DIVIDE([KPI分子],[KPI分母])",
+            "formatString": "0.0%",
+            "lineageTag": "069a9173-b2af-4a6b-941b-4c482cbc071c"
+          },
+          {
+            "name": "KPI目标值",
+            "description": "项目运营验收条件；跨KPI不计算无意义总计。",
+            "expression": "IF(HASONEVALUE(QualityKpi[kpi_code]),MAX(QualityKpi[goal_value]))",
+            "formatString": "0.0%",
+            "lineageTag": "13bd805d-a9ca-45cd-9755-a37a2970c82e"
+          },
+          {
+            "name": "KPI状态说明",
+            "description": "项目运营验收条件；跨KPI不计算无意义总计。",
+            "expression": "IF(NOT HASONEVALUE(QualityKpi[kpi_code]),BLANK(),IF(ISBLANK([KPI实际值]),\"无分母\",IF([KPI实际值]>=[KPI目标值],\"达标\",\"未达标\")))",
+            "lineageTag": "87a45e4f-db5c-48cc-8208-c83456829cf1"
+          },
+          {
+            "name": "KPI趋势说明",
+            "description": "项目运营验收条件；跨KPI不计算无意义总计。",
+            "expression": "IF(HASONEVALUE(QualityKpi[kpi_code]),\"无可比日序列\")",
+            "lineageTag": "d2f6d1a6-f6dc-45a5-b711-53f82690924b"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "QualityKpi",
+            "mode": "import",
+            "source": {
+              "expression": "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT * FROM ads.cd_quality_kpi WHERE build_id IN (14,15,13,12)\")",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SnapshotSources",
+        "columns": [
+          {
+            "name": "source",
+            "dataType": "string",
+            "lineageTag": "23331ef6-7cb2-46d1-9428-1d46304f64ed",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          }
+        ],
+        "description": "固定不可变发布版本的分析关联或属性表。",
+        "lineageTag": "6c0766a4-788e-4ece-b979-f5268d39b61f",
+        "partitions": [
+          {
+            "name": "SnapshotSources",
+            "mode": "import",
+            "source": {
+              "expression": "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT DISTINCT source FROM ads.release_job_detail WHERE release_id=4\")",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SnapshotJobs",
+        "columns": [
+          {
+            "name": "snapshot_key",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "ececf5f5-05e5-4f5f-80e3-cf9d27b2a025",
+            "sourceColumn": "snapshot_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source",
+            "dataType": "string",
+            "lineageTag": "68a4b9e0-2d5f-4bbd-b298-077f021086b3",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source_job_id",
+            "dataType": "string",
+            "lineageTag": "fc685e9b-f53d-42d2-9775-d018311ade1d",
+            "sourceColumn": "source_job_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "batch_id",
+            "dataType": "string",
+            "lineageTag": "fc8b65ec-f53b-4c4b-88d3-9b66ecfdf3a2",
+            "sourceColumn": "batch_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "title_raw",
+            "dataType": "string",
+            "lineageTag": "fed801f6-7139-4d73-8d45-5075cbcf44bd",
+            "sourceColumn": "title_raw",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source_url",
+            "dataCategory": "WebUrl",
+            "dataType": "string",
+            "lineageTag": "7feb48ae-ced4-47bf-ae35-90c2a6bca084",
+            "sourceColumn": "source_url",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "company_name",
+            "dataType": "string",
+            "lineageTag": "23607c28-d834-46be-8fd8-01e3850471a5",
+            "sourceColumn": "company_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "category_group",
+            "dataType": "string",
+            "lineageTag": "b2920533-64b5-42c3-9f58-aa9a021c32b3",
+            "sourceColumn": "category_group",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "education_group",
+            "dataType": "string",
+            "lineageTag": "2caaa6a0-3d4a-44ed-bc9e-9b3fd4f412cf",
+            "sourceColumn": "education_group",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "experience_group",
+            "dataType": "string",
+            "lineageTag": "4d5bfe9d-c298-479a-9ea6-3f9a3c0bc690",
+            "sourceColumn": "experience_group",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "employment_type_group",
+            "dataType": "string",
+            "lineageTag": "826912d8-e7ee-4c6e-b5ca-38c4529de683",
+            "sourceColumn": "employment_type_group",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dataset_note",
+            "dataType": "string",
+            "lineageTag": "96deb12d-a2b6-428a-8c4d-c053211f0b8b",
+            "sourceColumn": "dataset_note",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "release_id",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "616a22c0-762a-4875-bbe3-60e36fc5595b",
+            "sourceColumn": "release_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "date_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "2f3794ca-ac88-412b-b7cb-a8aef64dca07",
+            "sourceColumn": "date_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "job_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "1354fe59-9630-4ba5-82ae-2a9d99339a16",
+            "sourceColumn": "job_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "build_id",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "99b15c4e-0123-4bd9-b9af-07925603e0a2",
+            "sourceColumn": "build_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "analysis_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "lineageTag": "edad9810-8c1a-4884-a2fa-0d7eb3e128b0",
+            "sourceColumn": "analysis_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_core",
+            "dataType": "boolean",
+            "lineageTag": "9ef06c37-2311-4ab4-b0a7-abaab9d79470",
+            "sourceColumn": "is_core",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "body_valid",
+            "dataType": "boolean",
+            "lineageTag": "9e70448c-9f0e-4d27-8603-e89c7ffbbf87",
+            "sourceColumn": "body_valid",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "education_basis_label",
+            "dataType": "string",
+            "lineageTag": "b2424202-a652-42e6-bb29-3da8cb50b404",
+            "sourceColumn": "education_basis_label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "calendar_year",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "4479fc48-28b7-4e84-a822-81e816121fdc",
+            "sourceColumn": "calendar_year",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "calendar_quarter",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "c5578987-c062-442c-b0cd-926ce93aaab4",
+            "sourceColumn": "calendar_quarter",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "calendar_month",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "6d25164f-81b5-4e80-b41c-5c55acdb617e",
+            "sourceColumn": "calendar_month",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "observation_key",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "6526bc2f-963f-4837-8847-d475319645da",
+            "sourceColumn": "observation_key",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "version_key",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "74675329-3a61-4546-8104-f860ccdea3c9",
+            "sourceColumn": "version_key",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "qualification_rule_version",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "27a28b7b-52a3-42b2-9d91-e565053bdabd",
+            "sourceColumn": "qualification_rule_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "education_resolution_status",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "fd8f7d18-1d74-4c3e-b406-f6f38e1232f8",
+            "sourceColumn": "education_resolution_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "education_basis",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "42c65f66-2699-44ef-a044-765a47ac16b5",
+            "sourceColumn": "education_basis",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "education_resolution_json",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "def22e76-d2d2-4b58-82e9-f05841a897f3",
+            "sourceColumn": "education_resolution_json",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "experience_resolution_json",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "b9a239f6-8e4e-4ddb-89e6-0bb6a1b90de3",
+            "sourceColumn": "experience_resolution_json",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "category_raw",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "3fe2d739-5baf-4af6-8f91-57da29079ebb",
+            "sourceColumn": "category_raw",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "education_raw",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "d0721ffc-5f4d-43b9-81e5-0d79f55d832d",
+            "sourceColumn": "education_raw",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "experience_raw",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "d7f48162-31b2-4983-b02d-9875c0834540",
+            "sourceColumn": "experience_raw",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "location_conflict",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "boolean",
+            "formatString": "\"TRUE\";\"TRUE\";\"FALSE\"",
+            "lineageTag": "600c5d2a-a97d-4de1-b297-141748d050b4",
+            "sourceColumn": "location_conflict",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "education_conflict",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "boolean",
+            "formatString": "\"TRUE\";\"TRUE\";\"FALSE\"",
+            "lineageTag": "598b5eaf-d20a-40d3-9eec-387c026d4141",
+            "sourceColumn": "education_conflict",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "experience_conflict",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "boolean",
+            "formatString": "\"TRUE\";\"TRUE\";\"FALSE\"",
+            "lineageTag": "ebcd370d-b757-42db-8c2b-b486bd20a354",
+            "sourceColumn": "experience_conflict",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "experience_hint",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "boolean",
+            "formatString": "\"TRUE\";\"TRUE\";\"FALSE\"",
+            "lineageTag": "5eaa62b6-9bbf-458b-81fd-d8d1fa00026a",
+            "sourceColumn": "experience_hint",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "raw_ref",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "42312eed-4cc4-4141-8a82-0fb00a23ef90",
+            "sourceColumn": "raw_ref",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "raw_sha256",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "3cfc778b-6582-41aa-bf18-0760f9a6d994",
+            "sourceColumn": "raw_sha256",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "content_json",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "c219cb75-a485-40b5-b5e1-d480f509ae22",
+            "sourceColumn": "content_json",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "additional_requirements_raw",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "451133f1-cb71-40a7-bffb-6fc77ea1ec66",
+            "sourceColumn": "additional_requirements_raw",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "issues_json",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "73224ecc-9a0c-4052-87ef-01439824faa2",
+            "sourceColumn": "issues_json",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "scope_reason",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "24d27205-6a6a-49bc-85fa-fdd36d77495e",
+            "sourceColumn": "scope_reason",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "body_hash_version",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "88d0037c-a1c2-4178-bf4b-ccf1f68dcb7e",
+            "sourceColumn": "body_hash_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "dictionary_version",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "5dc2fb3e-7a7c-4607-addf-23ad2985f443",
+            "sourceColumn": "dictionary_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rule_version",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "b30bcbe5-4291-46b2-a39d-e0f657bc1b1f",
+            "sourceColumn": "rule_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "scope_version",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "dfba4829-6d00-4472-b209-d4cc0aca1eb4",
+            "sourceColumn": "scope_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "skill_text_scope",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "9600e83b-9183-4e46-84c6-f23243c8c05b",
+            "sourceColumn": "skill_text_scope",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "channel",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "7367f129-e195-4663-876d-67c3f60c8141",
+            "sourceColumn": "channel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "normalization_version",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "9b6094e7-52cf-4109-a24c-b7f60e1b12ff",
+            "sourceColumn": "normalization_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "mapping_version",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "00bc176a-a95a-443f-b1be-4da866aed7d9",
+            "sourceColumn": "mapping_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "coverage_status",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "035c3be0-52df-4093-94c0-697285a35b9e",
+            "sourceColumn": "coverage_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "acceptance_status",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "703f20ec-d18f-41fb-810f-e13694ec075d",
+            "sourceColumn": "acceptance_status",
+            "summarizeBy": "none"
+          }
+        ],
+        "description": "每固定发布版本×批次结束日×来源身份；一致性维度分析切片，跨日总计按岗位去重。",
+        "lineageTag": "84fbd2dd-6195-4013-b64b-2df40b924be3",
+        "measures": [
+          {
+            "name": "快照核心岗位数",
+            "description": "按当前筛选重算去重岗位集合；城市多值不可累加，技能选择保持正文分母。",
+            "expression": "VAR K = VALUES(SnapshotCityJobs[snapshot_key]) RETURN COALESCE(CALCULATE(DISTINCTCOUNT(SnapshotJobs[job_key]),KEEPFILTERS(SnapshotJobs[is_core]=TRUE()), TREATAS(K,SnapshotJobs[snapshot_key])),0)",
+            "formatString": "#,0",
+            "lineageTag": "8c009a3b-e2e0-4238-bfd8-d2e66260ef53"
+          },
+          {
+            "name": "快照正文分母",
+            "description": "按当前筛选重算去重岗位集合；城市多值不可累加，技能选择保持正文分母。",
+            "expression": "VAR K = VALUES(SnapshotCityJobs[snapshot_key]) RETURN COALESCE(CALCULATE(DISTINCTCOUNT(SnapshotJobs[job_key]),KEEPFILTERS(SnapshotJobs[is_core]=TRUE()), TREATAS(K,SnapshotJobs[snapshot_key]), KEEPFILTERS(SnapshotJobs[body_valid]=TRUE())),0)",
+            "formatString": "#,0",
+            "lineageTag": "baa5c6ee-856c-4abd-9719-ed9b9d8a0948"
+          },
+          {
+            "name": "快照技能岗位数",
+            "description": "按当前筛选重算去重岗位集合；城市多值不可累加，技能选择保持正文分母。",
+            "expression": "VAR K = VALUES(SnapshotCityJobs[snapshot_key]) RETURN COALESCE(CALCULATE(DISTINCTCOUNT(SnapshotSkillJobs[job_key]),KEEPFILTERS(SnapshotJobs[is_core]=TRUE()), TREATAS(K,SnapshotJobs[snapshot_key]), KEEPFILTERS(SnapshotJobs[body_valid]=TRUE())),0)",
+            "formatString": "#,0",
+            "lineageTag": "d43d88e1-42ff-4d23-8bcc-b0415a59b803"
+          },
+          {
+            "name": "快照技能占比",
+            "description": "按当前筛选重算去重岗位集合；城市多值不可累加，技能选择保持正文分母。",
+            "expression": "DIVIDE([快照技能岗位数],[快照正文分母])",
+            "formatString": "0.0%",
+            "lineageTag": "10a0cf3f-b607-4d66-af14-10ca30d587ef"
+          },
+          {
+            "name": "可比新增观察数",
+            "description": "按当前筛选重算去重岗位集合；城市多值不可累加，技能选择保持正文分母。",
+            "expression": "IF(HASONEVALUE(Calendar[date_key]),MAX(SnapshotDays[newly_observed_count]))",
+            "formatString": "#,0",
+            "lineageTag": "cd3f47a5-e0f7-4556-b4e7-aa79e1b712f6"
+          },
+          {
+            "name": "快照证据行可见",
+            "description": "证据页行资格：无技能选择时保留所有核心岗位（包括零命中）；有技能选择时仅保留任一有效命中岗位。",
+            "expression": "IF(ISFILTERED(SnapshotSkills[skill_name]),IF([快照技能岗位数]>0,1,BLANK()),IF([快照核心岗位数]>0,1,BLANK()))",
+            "formatString": "0",
+            "lineageTag": "2e650a81-d292-421f-be6a-b3053696e791"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "SnapshotJobs",
+            "mode": "import",
+            "source": {
+              "expression": "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT CONCAT(release_id,'|',date_key,'|',job_key) AS snapshot_key,* FROM ads.release_job_detail WHERE release_id=4\")",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SnapshotCityJobs",
+        "columns": [
+          {
+            "name": "snapshot_key",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "dba1f1ad-d01f-420a-944b-cc22ee4915e4",
+            "sourceColumn": "snapshot_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "city_name",
+            "dataType": "string",
+            "lineageTag": "c56cefe6-f54a-42a1-9171-34cb223daa46",
+            "sourceColumn": "city_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "province_name",
+            "dataType": "string",
+            "lineageTag": "00b96ee7-aabf-49fd-b90a-b406013c94cf",
+            "sourceColumn": "province_name",
+            "summarizeBy": "none"
+          }
+        ],
+        "description": "固定不可变发布版本的分析关联或属性表。",
+        "hierarchies": [
+          {
+            "name": "省市",
+            "levels": [
+              {
+                "name": "省",
+                "column": "province_name",
+                "lineageTag": "b1245491-7ae9-4f6a-839e-2299ba99b987",
+                "ordinal": 0
+              },
+              {
+                "name": "市",
+                "column": "city_name",
+                "lineageTag": "914c9158-a4b9-4cba-8e41-2b7fae9f76d5",
+                "ordinal": 1
+              }
+            ],
+            "lineageTag": "3a198022-31d4-4fc5-9202-9703c71320f5"
+          }
+        ],
+        "isHidden": true,
+        "lineageTag": "1f7db871-609f-4aaa-b475-c165aea0592f",
+        "partitions": [
+          {
+            "name": "SnapshotCityJobs",
+            "mode": "import",
+            "source": {
+              "expression": "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT snapshot_key,city_name,province_name FROM ads.release_city_detail WHERE release_id=4\")",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SnapshotSkillJobs",
+        "columns": [
+          {
+            "name": "snapshot_key",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "a060baf5-bc17-42c1-bb0e-6eb7e99428c3",
+            "sourceColumn": "snapshot_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "job_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "a913b974-0d29-4fe2-a8a8-1515e98f4ad5",
+            "sourceColumn": "job_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "skill_name",
+            "dataType": "string",
+            "lineageTag": "536d8f96-2152-4976-b4e3-4b2ea7e065ff",
+            "sourceColumn": "skill_name",
+            "summarizeBy": "none"
+          }
+        ],
+        "description": "固定不可变发布版本的分析关联或属性表。",
+        "isHidden": true,
+        "lineageTag": "9d3d4abe-7d2d-40eb-be14-3995649d8fe3",
+        "partitions": [
+          {
+            "name": "SnapshotSkillJobs",
+            "mode": "import",
+            "source": {
+              "expression": "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT snapshot_key,job_key,skill_name FROM ads.release_skill_detail WHERE release_id=4\")",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SnapshotSkills",
+        "columns": [
+          {
+            "name": "skill_name",
+            "dataType": "string",
+            "lineageTag": "b2a42adc-e3a7-42f0-b43e-a8bc3d1fab4f",
+            "sourceColumn": "skill_name",
+            "summarizeBy": "none"
+          }
+        ],
+        "description": "固定不可变发布版本的分析关联或属性表。",
+        "lineageTag": "efa4097e-7681-4980-b987-7556d3dbf5a9",
+        "partitions": [
+          {
+            "name": "SnapshotSkills",
+            "mode": "import",
+            "source": {
+              "expression": "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT DISTINCT skill_name FROM ads.release_skill_detail WHERE release_id=4\")",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SnapshotEvidence",
+        "columns": [
+          {
+            "name": "snapshot_key",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "1c929415-9d85-4973-9515-0b129e24b328",
+            "sourceColumn": "snapshot_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "skill_name",
+            "dataType": "string",
+            "lineageTag": "c36e1aae-ecaa-4ce6-80d1-e648fec2d5c2",
+            "sourceColumn": "skill_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "evidence_field",
+            "dataType": "string",
+            "lineageTag": "d2f12fd0-b380-4b4b-83a6-02d25c20341d",
+            "sourceColumn": "evidence_field",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "evidence",
+            "dataType": "string",
+            "lineageTag": "1f93a865-aa7b-4f45-acc4-4a8b279e4aa1",
+            "sourceColumn": "evidence",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "raw_ref",
+            "dataType": "string",
+            "lineageTag": "6f077669-ed35-4817-87e0-220af8cc41c9",
+            "sourceColumn": "raw_ref",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "body_hash_version",
+            "dataType": "string",
+            "lineageTag": "93f4919c-6a50-4c9f-8a40-769f6e6938f4",
+            "sourceColumn": "body_hash_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "eligible_for_metric",
+            "dataType": "boolean",
+            "lineageTag": "124df8a5-06bd-4001-b907-c08be431c557",
+            "sourceColumn": "eligible_for_metric",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "evidence_start",
+            "dataType": "int64",
+            "lineageTag": "a19c65d8-bbfd-4c12-a65b-c6d5c7d8922e",
+            "sourceColumn": "evidence_start",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "evidence_end",
+            "dataType": "int64",
+            "lineageTag": "4a289a96-f54e-49e6-8347-14a56d480574",
+            "sourceColumn": "evidence_end",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "release_id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "297e62c3-92f1-433e-8e34-10bd8992a9db",
+            "sourceColumn": "release_id",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "date_key",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "864d7d37-21dd-4b7d-b57d-b11c2a0d53ef",
+            "sourceColumn": "date_key",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "job_key",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "ddc86e56-66cc-4eca-bca4-b62ab7e4e1c5",
+            "sourceColumn": "job_key",
+            "summarizeBy": "sum"
+          }
+        ],
+        "description": "固定不可变发布版本的分析关联或属性表。",
+        "lineageTag": "6d7e1826-2080-4b13-985b-7e17278d3759",
+        "partitions": [
+          {
+            "name": "SnapshotEvidence",
+            "mode": "import",
+            "source": {
+              "expression": "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT * FROM ads.release_skill_evidence WHERE release_id=4\")",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Calendar",
+        "columns": [
+          {
+            "name": "date_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "366007e1-dd8b-4059-9fda-08354fcae2c7",
+            "sourceColumn": "date_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "calendar_year",
+            "dataType": "int64",
+            "lineageTag": "0f9437d3-c1e9-4743-aeef-e40a7c760da6",
+            "sourceColumn": "calendar_year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "calendar_quarter",
+            "dataType": "int64",
+            "lineageTag": "227e0555-af44-4e2b-86bc-a412a578f765",
+            "sourceColumn": "calendar_quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "calendar_month",
+            "dataType": "int64",
+            "lineageTag": "28890d5c-0256-471c-a02f-fa243e40ee97",
+            "sourceColumn": "calendar_month",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "calendar_day",
+            "dataType": "int64",
+            "lineageTag": "3fbee65f-a55f-4336-acf1-113ca76b9d08",
+            "sourceColumn": "calendar_day",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "calendar_date",
+            "annotations": [
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "yyyy-MM-dd",
+            "isKey": true,
+            "lineageTag": "c0ec92cd-1773-40d5-afb5-3ad0a7878f81",
+            "sourceColumn": "calendar_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "release_id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "874f1ae3-7fa3-40e9-8d6d-ffb3d7dd48ce",
+            "sourceColumn": "release_id",
+            "summarizeBy": "sum"
+          }
+        ],
+        "dataCategory": "Time",
+        "description": "连续北京时间分析日历；日期为批次结束日，不是岗位发布日期。",
+        "hierarchies": [
+          {
+            "name": "年季度月日",
+            "levels": [
+              {
+                "name": "年",
+                "column": "calendar_year",
+                "lineageTag": "f2cadf7f-eff9-4f7e-bec1-df98984a7a15",
+                "ordinal": 0
+              },
+              {
+                "name": "季度",
+                "column": "calendar_quarter",
+                "lineageTag": "14789ca1-6738-403a-95b4-f6f1a0cf431d",
+                "ordinal": 1
+              },
+              {
+                "name": "月",
+                "column": "calendar_month",
+                "lineageTag": "57f23c58-893e-4af7-82fe-4dde5e226495",
+                "ordinal": 2
+              },
+              {
+                "name": "日",
+                "column": "calendar_date",
+                "lineageTag": "3a995366-df64-47a6-8317-13267145279c",
+                "ordinal": 3
+              }
+            ],
+            "lineageTag": "6506d959-f9a2-4a90-9ac5-389d107d73b1"
+          }
+        ],
+        "lineageTag": "90e8730f-f260-4b05-8b4c-ce1f70805edc",
+        "partitions": [
+          {
+            "name": "Calendar",
+            "mode": "import",
+            "source": {
+              "expression": "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT * FROM ads.release_calendar WHERE release_id=4\")",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "SnapshotDays",
+        "columns": [
+          {
+            "name": "release_id",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "e039f368-7bd1-4d28-bec0-2c1b26068211",
+            "sourceColumn": "release_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "date_key",
+            "dataType": "int64",
+            "isHidden": true,
+            "lineageTag": "92486906-29fc-4263-8da8-99c54f0e7286",
+            "sourceColumn": "date_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source_posting_count",
+            "dataType": "int64",
+            "lineageTag": "93894161-5cc4-4e76-a168-f17c0c1ce474",
+            "sourceColumn": "source_posting_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "core_posting_count",
+            "dataType": "int64",
+            "lineageTag": "9deb79e7-9773-41f2-89f7-d356156ae9f1",
+            "sourceColumn": "core_posting_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "skill_denominator",
+            "dataType": "int64",
+            "lineageTag": "b79323bd-9398-401d-97a6-bc0ec9c750a8",
+            "sourceColumn": "skill_denominator",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "expected_source_count",
+            "dataType": "int64",
+            "lineageTag": "be092059-5bee-47a0-89c0-83cb1baa4d24",
+            "sourceColumn": "expected_source_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "observed_source_count",
+            "dataType": "int64",
+            "lineageTag": "fa37ad71-0a16-4ff3-acca-0cb5280c7a4a",
+            "sourceColumn": "observed_source_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "complete_source_count",
+            "dataType": "int64",
+            "lineageTag": "8d8fa796-2861-4045-9cde-181675253834",
+            "sourceColumn": "complete_source_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "newly_observed_count",
+            "dataType": "int64",
+            "lineageTag": "47474887-250f-4536-8e88-2545abbeabf3",
+            "sourceColumn": "newly_observed_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "content_changed_count",
+            "dataType": "int64",
+            "lineageTag": "7ff5a482-1da1-453c-ac07-22a1abffe374",
+            "sourceColumn": "content_changed_count",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_complete",
+            "dataType": "boolean",
+            "lineageTag": "d0efc444-55ad-4061-9fa6-aa3f7256e5e9",
+            "sourceColumn": "is_complete",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_comparable",
+            "dataType": "boolean",
+            "lineageTag": "2a56457f-0467-46f0-a6f7-c146bd1e7d91",
+            "sourceColumn": "is_comparable",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "comparison_note",
+            "dataType": "string",
+            "lineageTag": "a670539e-e2ad-4ca5-95c5-7faed3929929",
+            "sourceColumn": "comparison_note",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "calendar_date",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              },
+              {
+                "name": "UnderlyingDateTimeDataType",
+                "value": "Date"
+              }
+            ],
+            "dataType": "dateTime",
+            "formatString": "Long Date",
+            "lineageTag": "c703cd7e-74c3-4d2d-84b5-72bebc88c5d8",
+            "sourceColumn": "calendar_date",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "previous_date_key",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "cfaa9c65-dcaa-4eab-96df-b7f51547d41b",
+            "sourceColumn": "previous_date_key",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "first_discovered_count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "e40511a9-0cd2-4fdd-9d09-51f74f9348af",
+            "sourceColumn": "first_discovered_count",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "still_unobserved_count",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "8b67b3da-e4d8-4013-84a8-b704f5e11536",
+            "sourceColumn": "still_unobserved_count",
+            "summarizeBy": "sum"
+          }
+        ],
+        "description": "固定不可变发布版本的分析关联或属性表。",
+        "isHidden": true,
+        "lineageTag": "832a5503-710e-42b1-b023-c5725f68eef2",
+        "partitions": [
+          {
+            "name": "SnapshotDays",
+            "mode": "import",
+            "source": {
+              "expression": "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT * FROM ads.release_observed_change WHERE release_id=4\")",
+              "type": "m"
+            }
+          }
+        ]
+      },
+      {
+        "name": "QualificationEvidence",
+        "columns": [
+          {
+            "name": "snapshot_key",
+            "dataType": "string",
+            "isHidden": true,
+            "lineageTag": "f4310c26-76d7-45a5-b6d2-8385930c946e",
+            "sourceColumn": "snapshot_key",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "qualification_kind",
+            "dataType": "string",
+            "lineageTag": "4c563391-5e6b-4193-9bb8-3560a0ccc532",
+            "sourceColumn": "qualification_kind",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "qualification_value",
+            "dataType": "string",
+            "lineageTag": "f24bc79c-cb27-4cbc-bbda-c68cbd706f18",
+            "sourceColumn": "qualification_value",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "resolution_status",
+            "dataType": "string",
+            "lineageTag": "0f8def37-8d24-4a99-bfd9-f07f441bf43e",
+            "sourceColumn": "resolution_status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "evidence_field",
+            "dataType": "string",
+            "lineageTag": "7f319db5-e15d-4366-9d0f-73f6418fde35",
+            "sourceColumn": "evidence_field",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "evidence",
+            "dataType": "string",
+            "lineageTag": "c83a1501-2278-4e57-aa37-1b6b30f16e56",
+            "sourceColumn": "evidence",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "strength",
+            "dataType": "string",
+            "lineageTag": "4e87dd49-107e-4c9f-b95a-6b6e46cc25b7",
+            "sourceColumn": "strength",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "record_ref",
+            "dataType": "string",
+            "lineageTag": "4f41ecf8-e68d-4c7d-aa1a-da60c08f984a",
+            "sourceColumn": "record_ref",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "evidence_start",
+            "dataType": "int64",
+            "lineageTag": "27334fa7-2ec9-4639-805e-744a359b7b38",
+            "sourceColumn": "evidence_start",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "evidence_end",
+            "dataType": "int64",
+            "lineageTag": "61501514-29fa-4707-aee8-9030e437446f",
+            "sourceColumn": "evidence_end",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "release_id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "8196ecbe-f470-4bf9-965c-6522a6258e16",
+            "sourceColumn": "release_id",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "date_key",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "813d2777-7e0b-453c-86cd-dadd13e7f4fe",
+            "sourceColumn": "date_key",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "job_key",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "int64",
+            "formatString": "0",
+            "lineageTag": "8c7079c1-3951-4300-b754-33e9f03cba37",
+            "sourceColumn": "job_key",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "qualification_rule_version",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "7bf5e824-0c64-4894-86a8-1b8812bb1714",
+            "sourceColumn": "qualification_rule_version",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "degree",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "f36dd075-2d18-4592-a70a-317d40355fc4",
+            "sourceColumn": "degree",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "729564ca-8fd5-4c8c-a9f9-d4c312b9f318",
+            "sourceColumn": "source",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "source_job_id",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "f1b38656-f621-4d7c-8523-06088107f75d",
+            "sourceColumn": "source_job_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "raw_ref",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "cd78a763-b6cd-4c86-a8e1-c6ba6e366a60",
+            "sourceColumn": "raw_ref",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "raw_sha256",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "2dffdc1b-6642-4bf0-bdb3-cfddfe3f0e42",
+            "sourceColumn": "raw_sha256",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "raw_refs_json",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "Automatic"
+              }
+            ],
+            "dataType": "string",
+            "lineageTag": "b2a4164f-84d1-4b00-8d2b-99ba629a0b43",
+            "sourceColumn": "raw_refs_json",
+            "summarizeBy": "none"
+          }
+        ],
+        "description": "固定不可变发布版本的分析关联或属性表。",
+        "lineageTag": "b06cb8f4-5836-45c3-ad8a-d1931c10f488",
+        "partitions": [
+          {
+            "name": "QualificationEvidence",
+            "mode": "import",
+            "source": {
+              "expression": "Odbc.Query(\"driver={ODBC Driver 18 for SQL Server};server=lpc:localhost;database=recruitment_dw_dev_expansion_v1;encrypt=yes;trustservercertificate=yes;\", \"SELECT * FROM ads.release_qualification_evidence WHERE release_id=4\")",
+              "type": "m"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

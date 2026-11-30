@@ -1,0 +1,1820 @@
+{
+  "checked_at_utc": "2026-11-30T06:11:27.710951+00:00",
+  "status": "passed",
+  "database": "recruitment_dw_dev_expansion_v1",
+  "release_id": 4,
+  "checks": [
+    "snapshot_grain",
+    "structure_population",
+    "entry_population",
+    "skill_numerator",
+    "skill_denominator",
+    "partial_change_gate"
+  ],
+  "sources": {
+    "tencent": {
+      "source_postings": 712,
+      "core_postings": 637,
+      "body_denominator": 637,
+      "posting_skill_pairs": 2060,
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    "netease": {
+      "source_postings": 451,
+      "core_postings": 448,
+      "body_denominator": 448,
+      "posting_skill_pairs": 1280,
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    "jd": {
+      "source_postings": 178,
+      "core_postings": 177,
+      "body_denominator": 177,
+      "posting_skill_pairs": 214,
+      "dates": [
+        "2026-11-30"
+      ]
+    },
+    "meituan": {
+      "source_postings": 2745,
+      "core_postings": 358,
+      "body_denominator": 358,
+      "posting_skill_pairs": 774,
+      "dates": [
+        "2026-11-30"
+      ]
+    }
+  },
+  "standard_category_counts": {
+    "开发": 751,
+    "算法/AI": 642,
+    "测试": 99,
+    "运维/安全": 55,
+    "数据开发/分析": 56,
+    "待分类": 17
+  },
+  "top_skills": [
+    [
+      "Python",
+      410
+    ],
+    [
+      "C++",
+      397
+    ],
+    [
+      "Linux",
+      193
+    ],
+    [
+      "PyTorch",
+      187
+    ],
+    [
+      "RAG",
+      164
+    ],
+    [
+      "Unreal Engine",
+      149
+    ],
+    [
+      "Java",
+      146
+    ],
+    [
+      "C",
+      128
+    ],
+    [
+      "MySQL",
+      102
+    ],
+    [
+      "TensorFlow",
+      94
+    ]
+  ],
+  "top_pairs": [
+    [
+      [
+        "C++",
+        "Python"
+      ],
+      199
+    ],
+    [
+      [
+        "C",
+        "C++"
+      ],
+      117
+    ],
+    [
+      [
+        "PyTorch",
+        "Python"
+      ],
+      109
+    ],
+    [
+      [
+        "C++",
+        "Unreal Engine"
+      ],
+      102
+    ],
+    [
+      [
+        "PyTorch",
+        "TensorFlow"
+      ],
+      89
+    ],
+    [
+      [
+        "C++",
+        "Linux"
+      ],
+      86
+    ],
+    [
+      [
+        "C++",
+        "Lua"
+      ],
+      68
+    ],
+    [
+      [
+        "MySQL",
+        "Redis"
+      ],
+      61
+    ],
+    [
+      [
+        "Linux",
+        "Python"
+      ],
+      61
+    ],
+    [
+      [
+        "C",
+        "Python"
+      ],
+      60
+    ]
+  ],
+  "education": [
+    [
+      [
+        "jd",
+        "未注明"
+      ],
+      125
+    ],
+    [
+      [
+        "jd",
+        "本科"
+      ],
+      39
+    ],
+    [
+      [
+        "jd",
+        "硕士"
+      ],
+      13
+    ],
+    [
+      [
+        "meituan",
+        "未注明"
+      ],
+      123
+    ],
+    [
+      [
+        "meituan",
+        "本科"
+      ],
+      166
+    ],
+    [
+      [
+        "meituan",
+        "硕士"
+      ],
+      69
+    ],
+    [
+      [
+        "netease",
+        "不限"
+      ],
+      44
+    ],
+    [
+      [
+        "netease",
+        "冲突待确认"
+      ],
+      113
+    ],
+    [
+      [
+        "netease",
+        "本科"
+      ],
+      279
+    ],
+    [
+      [
+        "netease",
+        "硕士"
+      ],
+      12
+    ],
+    [
+      [
+        "tencent",
+        "博士"
+      ],
+      4
+    ],
+    [
+      [
+        "tencent",
+        "未注明"
+      ],
+      259
+    ],
+    [
+      [
+        "tencent",
+        "本科"
+      ],
+      290
+    ],
+    [
+      [
+        "tencent",
+        "硕士"
+      ],
+      84
+    ]
+  ],
+  "candidate": false,
+  "note": "Category mapping is automatic initial classification; no human-review accuracy claim.",
+  "source_direction_counts": {
+    "tencent": {
+      "开发": 301,
+      "算法/AI": 279,
+      "测试": 23,
+      "运维/安全": 15,
+      "数据开发/分析": 19
+    },
+    "netease": {
+      "算法/AI": 79,
+      "开发": 271,
+      "测试": 63,
+      "数据开发/分析": 14,
+      "运维/安全": 21
+    },
+    "jd": {
+      "算法/AI": 74,
+      "开发": 69,
+      "测试": 8,
+      "数据开发/分析": 14,
+      "运维/安全": 11,
+      "待分类": 1
+    },
+    "meituan": {
+      "算法/AI": 210,
+      "开发": 110,
+      "数据开发/分析": 9,
+      "运维/安全": 8,
+      "待分类": 16,
+      "测试": 5
+    }
+  },
+  "experience": [
+    [
+      [
+        "jd",
+        "2-5年"
+      ],
+      1
+    ],
+    [
+      [
+        "jd",
+        "2年以上"
+      ],
+      5
+    ],
+    [
+      [
+        "jd",
+        "3-5年"
+      ],
+      5
+    ],
+    [
+      [
+        "jd",
+        "3年以上"
+      ],
+      11
+    ],
+    [
+      [
+        "jd",
+        "5-10年"
+      ],
+      2
+    ],
+    [
+      [
+        "jd",
+        "5年以上"
+      ],
+      9
+    ],
+    [
+      [
+        "jd",
+        "待确认"
+      ],
+      2
+    ],
+    [
+      [
+        "jd",
+        "未注明"
+      ],
+      142
+    ],
+    [
+      [
+        "meituan",
+        "1-3年"
+      ],
+      2
+    ],
+    [
+      [
+        "meituan",
+        "1-5年"
+      ],
+      2
+    ],
+    [
+      [
+        "meituan",
+        "1年以上"
+      ],
+      7
+    ],
+    [
+      [
+        "meituan",
+        "2-3年"
+      ],
+      1
+    ],
+    [
+      [
+        "meituan",
+        "2年以上"
+      ],
+      26
+    ],
+    [
+      [
+        "meituan",
+        "3-5年"
+      ],
+      1
+    ],
+    [
+      [
+        "meituan",
+        "3-6年"
+      ],
+      1
+    ],
+    [
+      [
+        "meituan",
+        "3年以上"
+      ],
+      106
+    ],
+    [
+      [
+        "meituan",
+        "4年"
+      ],
+      1
+    ],
+    [
+      [
+        "meituan",
+        "4年以上"
+      ],
+      11
+    ],
+    [
+      [
+        "meituan",
+        "5年"
+      ],
+      2
+    ],
+    [
+      [
+        "meituan",
+        "5年以上"
+      ],
+      31
+    ],
+    [
+      [
+        "meituan",
+        "6年以上"
+      ],
+      3
+    ],
+    [
+      [
+        "meituan",
+        "8年以上"
+      ],
+      2
+    ],
+    [
+      [
+        "meituan",
+        "待确认"
+      ],
+      8
+    ],
+    [
+      [
+        "meituan",
+        "未注明"
+      ],
+      154
+    ],
+    [
+      [
+        "netease",
+        "0-3年"
+      ],
+      21
+    ],
+    [
+      [
+        "netease",
+        "10年以上"
+      ],
+      4
+    ],
+    [
+      [
+        "netease",
+        "3-5年"
+      ],
+      161
+    ],
+    [
+      [
+        "netease",
+        "5-10年"
+      ],
+      57
+    ],
+    [
+      [
+        "netease",
+        "不限"
+      ],
+      205
+    ],
+    [
+      [
+        "tencent",
+        "10年以上"
+      ],
+      1
+    ],
+    [
+      [
+        "tencent",
+        "1年以上"
+      ],
+      118
+    ],
+    [
+      [
+        "tencent",
+        "2年以上"
+      ],
+      114
+    ],
+    [
+      [
+        "tencent",
+        "3年以上"
+      ],
+      250
+    ],
+    [
+      [
+        "tencent",
+        "5年以上"
+      ],
+      110
+    ],
+    [
+      [
+        "tencent",
+        "8年以上"
+      ],
+      10
+    ],
+    [
+      [
+        "tencent",
+        "不限"
+      ],
+      24
+    ],
+    [
+      [
+        "tencent",
+        "未注明"
+      ],
+      10
+    ]
+  ],
+  "skilled_jobs": 1190,
+  "combination_jobs": 980,
+  "zero_skill_jobs": 430,
+  "coverage": {
+    "tencent": [
+      "partial"
+    ],
+    "netease": [
+      "partial"
+    ],
+    "jd": [
+      "partial"
+    ],
+    "meituan": [
+      "complete"
+    ]
+  },
+  "province_only_job_count": 28,
+  "scenario": {
+    "population_definition": {
+      "province": "广东",
+      "category": "开发",
+      "education": "本科"
+    },
+    "selection_method": "Among bachelor/development provincial groups, select largest observed body population for a clear demonstration, not a market ranking",
+    "denominator": 153,
+    "source_counts": {
+      "tencent": 117,
+      "netease": 25,
+      "jd": 4,
+      "meituan": 7
+    },
+    "zero_skill_jobs": 27,
+    "skills": [
+      [
+        "C++",
+        65
+      ],
+      [
+        "Python",
+        30
+      ],
+      [
+        "C",
+        28
+      ],
+      [
+        "Linux",
+        26
+      ],
+      [
+        "Unreal Engine",
+        22
+      ],
+      [
+        "Kubernetes",
+        14
+      ],
+      [
+        "RAG",
+        13
+      ],
+      [
+        "Go",
+        13
+      ],
+      [
+        "Lua",
+        12
+      ],
+      [
+        "Docker",
+        11
+      ],
+      [
+        "MySQL",
+        11
+      ],
+      [
+        "Unity",
+        11
+      ]
+    ],
+    "pairs": [
+      [
+        [
+          "C",
+          "C++"
+        ],
+        28
+      ],
+      [
+        [
+          "C++",
+          "Python"
+        ],
+        22
+      ],
+      [
+        [
+          "C++",
+          "Unreal Engine"
+        ],
+        19
+      ],
+      [
+        [
+          "C++",
+          "Linux"
+        ],
+        15
+      ],
+      [
+        [
+          "Docker",
+          "Kubernetes"
+        ],
+        11
+      ],
+      [
+        [
+          "C++",
+          "Lua"
+        ],
+        10
+      ],
+      [
+        [
+          "C",
+          "Linux"
+        ],
+        10
+      ],
+      [
+        [
+          "C#",
+          "C++"
+        ],
+        10
+      ],
+      [
+        [
+          "C++",
+          "Unity"
+        ],
+        10
+      ],
+      [
+        [
+          "C",
+          "Python"
+        ],
+        9
+      ]
+    ],
+    "experience_groups": {
+      "1年以上": 22,
+      "3年以上": 59,
+      "2年以上": 16,
+      "5年以上": 22,
+      "10年以上": 1,
+      "不限": 15,
+      "8年以上": 1,
+      "3-5年": 11,
+      "5-10年": 2,
+      "0-3年": 1,
+      "未注明": 3
+    },
+    "jobs": [
+      {
+        "source": "tencent",
+        "source_job_id": "2108399576695353344",
+        "title": "Kinfra 后台开发工程师(文档解析和RAG方向)",
+        "date_key": 20261130,
+        "job_key": 1473
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2074756587444158464",
+        "title": "智能体套件-全栈开发工程师-CodeBuddy/WorkBuddy",
+        "date_key": 20261130,
+        "job_key": 1393
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2077641750666719232",
+        "title": "WorkBuddy-开放生态高级开发工程师",
+        "date_key": 20261130,
+        "job_key": 1184
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2126214672582623232",
+        "title": "腾讯云-存储多模态数据高级研发工程师",
+        "date_key": 20261130,
+        "job_key": 4381
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2096862855369506816",
+        "title": "海外IDC资源管理经理",
+        "date_key": 20261130,
+        "job_key": 4393
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2092538521884737536",
+        "title": "海外网络规划架构师",
+        "date_key": 20261130,
+        "job_key": 4398
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2080590451815133184",
+        "title": "OG项目组-高级游戏客户端开发",
+        "date_key": 20261130,
+        "job_key": 1569
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2081596607568195584",
+        "title": "微信视频号-后台开发工程师-加热系统",
+        "date_key": 20261130,
+        "job_key": 1574
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2126213163232964608",
+        "title": "腾讯云-MaaS高级后台研发工程师(北/上/深/成)",
+        "date_key": 20261130,
+        "job_key": 4382
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2080545122713518080",
+        "title": "芯片架构师(北京/深圳)",
+        "date_key": 20261130,
+        "job_key": 1577
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2092447906002022400",
+        "title": "金融科技-Agent架构设计与推理性能优化工程师",
+        "date_key": 20261130,
+        "job_key": 4412
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2119629462948720640",
+        "title": "多模态推理加速工程师",
+        "date_key": 20261130,
+        "job_key": 4419
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2112076044369571840",
+        "title": "多模态模型推理优化工程师",
+        "date_key": 20261130,
+        "job_key": 4420
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2119629464882294784",
+        "title": "多模态模型推理优化工程师",
+        "date_key": 20261130,
+        "job_key": 4421
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2124799769984548864",
+        "title": "WorkBuddy-开放生态全栈开发工程师",
+        "date_key": 20261130,
+        "job_key": 4425
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2124747259097821184",
+        "title": "PUBG Mobile-游戏后台开发工程师(匹配方向)-新星引力计划",
+        "date_key": 20261130,
+        "job_key": 4439
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2124747257139081216",
+        "title": "PUBG Mobile-游戏后台开发工程师(工程方向)-新星引力计划",
+        "date_key": 20261130,
+        "job_key": 4444
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2109846092265996288",
+        "title": "WorkBuddy-全栈开发工程师-工程质量",
+        "date_key": 20261130,
+        "job_key": 1152
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2102397330870419456",
+        "title": "WorkBuddy-移动端高级开发工程师-深圳/北京",
+        "date_key": 20261130,
+        "job_key": 1151
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2079454077317722112",
+        "title": "J3-UE5微恐射击-UE5客户端开发（系统）-新星引力计划",
+        "date_key": 20261130,
+        "job_key": 1168
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2011617156839657472",
+        "title": "芯片验证工程师",
+        "date_key": 20261130,
+        "job_key": 1174
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "1980268719548551168",
+        "title": "微信公众号-客户端开发工程师",
+        "date_key": 20261130,
+        "job_key": 1176
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2056671347148505088",
+        "title": "微信开放平台-后台开发工程师-运营治理方向",
+        "date_key": 20261130,
+        "job_key": 1182
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2090623498723700736",
+        "title": "数据中心暖通产品研发工程师",
+        "date_key": 20261130,
+        "job_key": 1183
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2098253188510695424",
+        "title": "WorkBuddy-移动端高级开发工程师-深圳/北京",
+        "date_key": 20261130,
+        "job_key": 1187
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2078639812935593984",
+        "title": "微信-后台开发工程师-电商方向",
+        "date_key": 20261130,
+        "job_key": 1190
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2119986711848206336",
+        "title": "Web全栈主程（创新游戏平台）",
+        "date_key": 20261130,
+        "job_key": 1161
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2079038134749933568",
+        "title": "数据科学工程师-AB实验/因果推断",
+        "date_key": 20261130,
+        "job_key": 1199
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2108399574078107648",
+        "title": "ima copilot-后台开发工程师",
+        "date_key": 20261130,
+        "job_key": 1203
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2089991944880173056",
+        "title": "QQ游戏大厅-后台开发工程师",
+        "date_key": 20261130,
+        "job_key": 1204
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2122504689126912000",
+        "title": "腾讯云-AgentRuntime高级技术专家(弹性加速方向)",
+        "date_key": 20261130,
+        "job_key": 1221
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2122503698335842304",
+        "title": "腾讯云-AgentRuntime研发高级工程师(国际化方向)",
+        "date_key": 20261130,
+        "job_key": 1222
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2122347965157912576",
+        "title": "腾讯云 -AgentRuntime研发负责人(深圳/北京)",
+        "date_key": 20261130,
+        "job_key": 1224
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2122348015627972608",
+        "title": "腾讯云-AgentRuntime高级技术专家(沙箱方向)(深圳/北京)",
+        "date_key": 20261130,
+        "job_key": 1225
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2098252336337170432",
+        "title": "智能体- Agent Harness 全栈工程师- WorkBuddy/CodeBuddy",
+        "date_key": 20261130,
+        "job_key": 1240
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "1976128441346576384",
+        "title": "企业微信-特征存储平台工程师-（成都/北京）",
+        "date_key": 20261130,
+        "job_key": 1245
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2077312480664797184",
+        "title": "数据加速高级开发工程师(深圳/北京/上海/杭州）",
+        "date_key": 20261130,
+        "job_key": 1257
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2119283217256333312",
+        "title": "腾讯营销-资深全栈开发工程师（广告创意自动化方向）",
+        "date_key": 20261130,
+        "job_key": 1258
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2076940751543119872",
+        "title": "微信小店-数据研发工程师",
+        "date_key": 20261130,
+        "job_key": 1267
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2118617283625664512",
+        "title": "WorkBuddy-企业智能体高级全栈研发工程师",
+        "date_key": 20261130,
+        "job_key": 1270
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2077641357278752768",
+        "title": "腾讯云-服务器硬件高级工程师",
+        "date_key": 20261130,
+        "job_key": 1271
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2121086557418078208",
+        "title": "腾讯云-MaaS产品后台高级研发工程师",
+        "date_key": 20261130,
+        "job_key": 1287
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2076669779162349568",
+        "title": "魔方在研轻动作游戏引擎开发工程师",
+        "date_key": 20261130,
+        "job_key": 1303
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "1968873462378418176",
+        "title": "在研UE项目-游戏客户端开发工程师-新星引力计划",
+        "date_key": 20261130,
+        "job_key": 1317
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2085188457096986624",
+        "title": "异构计算引擎研发（北京/深圳/上海/杭州）",
+        "date_key": 20261130,
+        "job_key": 1320
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "1976128427379548160",
+        "title": "企业微信-向量存储研发工程师-（成都/北京）",
+        "date_key": 20261130,
+        "job_key": 1326
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2010916224795561984",
+        "title": "微信小店-后台开发工程师-推荐系统方向",
+        "date_key": 20261130,
+        "job_key": 1327
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2115355362180902912",
+        "title": "轻量云 Agent 高级工程师",
+        "date_key": 20261130,
+        "job_key": 1330
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2086656013209092096",
+        "title": "微恐搜打撤SOC-UE客户端开发工程师（3C方向）",
+        "date_key": 20261130,
+        "job_key": 1345
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2053714330876297216",
+        "title": "UE微恐轻动作项目-资深引擎渲染工程师",
+        "date_key": 20261130,
+        "job_key": 1364
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2014276708835942400",
+        "title": "企业微信-数据库研发工程师-（北京/成都）",
+        "date_key": 20261130,
+        "job_key": 1367
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2097970514055315456",
+        "title": "微信小店-后台开发工程师-交易基础(带货方向)",
+        "date_key": 20261130,
+        "job_key": 1394
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "1997832256168812544",
+        "title": "RAG技术负责人/架构师",
+        "date_key": 20261130,
+        "job_key": 1396
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2041324863637061632",
+        "title": "高级DCI网络架构师",
+        "date_key": 20261130,
+        "job_key": 1397
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "1940343174115491840",
+        "title": "微信视频号-短视频客户端开发工程师",
+        "date_key": 20261130,
+        "job_key": 1401
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2118623878107545600",
+        "title": "《异人之下》游戏引擎开发工程师",
+        "date_key": 20261130,
+        "job_key": 1403
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "1922120447667838976",
+        "title": "《穿越火线手游》服务器开发工程师（gameplay方向）-新星引力计划",
+        "date_key": 20261130,
+        "job_key": 1404
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2086660563961823232",
+        "title": "数据中台-#全栈开发工程师#",
+        "date_key": 20261130,
+        "job_key": 1409
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2074478776548507648",
+        "title": "TAB实验中台-#后台开发工程师#",
+        "date_key": 20261130,
+        "job_key": 1418
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2117430093717618688",
+        "title": "云原生算力平台SRE工程师（北京/深圳/上海）",
+        "date_key": 20261130,
+        "job_key": 1461
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2094785303813472256",
+        "title": "知名IP海外项目服务器开发工程师",
+        "date_key": 20261130,
+        "job_key": 1471
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2013876954679369728",
+        "title": "PUBG Mobile-游戏引擎开发工程师-图形渲染",
+        "date_key": 20261130,
+        "job_key": 1474
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "1991009056084615168",
+        "title": "PUBG Mobile-游戏后台开发工程师(UGC方向)-新星引力计划",
+        "date_key": 20261130,
+        "job_key": 1475
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2004181420859346944",
+        "title": "多平台动作搜打撤-游戏客户端开发工程师(Gameplay)-新星引力计划",
+        "date_key": 20261130,
+        "job_key": 1476
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "1993913287074537472",
+        "title": "PUBG Mobile-游戏后台开发工程师-UGC方向",
+        "date_key": 20261130,
+        "job_key": 1477
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2013876952615768064",
+        "title": "PUBG Mobile-游戏引擎开发工程师(图形渲染)-新星引力计划",
+        "date_key": 20261130,
+        "job_key": 1478
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2004181418607005696",
+        "title": "多平台动作搜打撤-高级游戏客户端开发工程师-Gameplay",
+        "date_key": 20261130,
+        "job_key": 1479
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2072607372890783744",
+        "title": "《英雄联盟手游》Unity3D 资深引擎工程师",
+        "date_key": 20261130,
+        "job_key": 1487
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2072607375201845248",
+        "title": "英雄联盟手游-游戏客户端开发工程师（U3D方向）-系统开发方向",
+        "date_key": 20261130,
+        "job_key": 1489
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2072607377244467200",
+        "title": "英雄联盟手游-游戏客户端开发工程师（U3D方向）-GamePlay开发方向",
+        "date_key": 20261130,
+        "job_key": 1490
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2013144251273207808",
+        "title": "《三角洲行动》-客户端开发工程师（系统）-新星引力计划",
+        "date_key": 20261130,
+        "job_key": 1495
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "1983435797747093504",
+        "title": "企业微信-数据库后台开发高级工程师",
+        "date_key": 20261130,
+        "job_key": 1502
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2116065338520158208",
+        "title": "UE5在研英雄射击游戏-游戏客户端开发（gameplay）",
+        "date_key": 20261130,
+        "job_key": 1505
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2099328213837856768",
+        "title": "微信支付-全栈开发工程师",
+        "date_key": 20261130,
+        "job_key": 1530
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "1998671162179215360",
+        "title": "掌上无畏契约-Android客户端开发工程师",
+        "date_key": 20261130,
+        "job_key": 1534
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2071854045013913600",
+        "title": "混元后台开发工程师（深圳/北京）",
+        "date_key": 20261130,
+        "job_key": 1543
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2115304628043300864",
+        "title": "《怪物猎人：旅人》-服务器开发工程师-（新星引力计划）",
+        "date_key": 20261130,
+        "job_key": 1553
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2114645451792887808",
+        "title": "UE微恐轻动作项目-游戏客户端开发工程师（研效方向）",
+        "date_key": 20261130,
+        "job_key": 4457
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2114572205189935104",
+        "title": "智能体-客户端开发工程师（全栈方向）-WorkBuddy",
+        "date_key": 20261130,
+        "job_key": 1571
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2101490751358808064",
+        "title": "Miora-全栈研发工程师-创意工具方向",
+        "date_key": 20261130,
+        "job_key": 1572
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2113112644033626112",
+        "title": "腾讯云服务器DIAG工程师",
+        "date_key": 20261130,
+        "job_key": 1575
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2113548009236246528",
+        "title": "《异人之下》游戏引擎开发工程师（图形渲染方向）",
+        "date_key": 20261130,
+        "job_key": 4459
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2112458159451979776",
+        "title": "PUBG Mobile-游戏后台开发工程师-新星引力计划",
+        "date_key": 20261130,
+        "job_key": 4477
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2112508935415181312",
+        "title": "腾讯云-MaaS平台推理研发高级工程师(北/杭/深)",
+        "date_key": 20261130,
+        "job_key": 4483
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2112508932995067904",
+        "title": "腾讯云-MaaS平台推理流量调度高级工程师(北/杭/深)",
+        "date_key": 20261130,
+        "job_key": 4484
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2112473204512702464",
+        "title": "供应链效率优化经理",
+        "date_key": 20261130,
+        "job_key": 4486
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2109837871568564224",
+        "title": "微信小店-后台开发工程师-商业基建",
+        "date_key": 20261130,
+        "job_key": 4489
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2109837811703263232",
+        "title": "微信小店-数据科学",
+        "date_key": 20261130,
+        "job_key": 4494
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2112367450493468672",
+        "title": "PUBG Mobile-游戏客户端开发工程师(Gameplay)-新星引力计划",
+        "date_key": 20261130,
+        "job_key": 4496
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2112367487340429312",
+        "title": "PUBG Mobile-高级游戏客户端开发工程师-Gameplay",
+        "date_key": 20261130,
+        "job_key": 4497
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2098253255363702784",
+        "title": "WorkBuddy-高级全栈开发工程师-小程序方向",
+        "date_key": 20261130,
+        "job_key": 4498
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2112136844383793152",
+        "title": "PUBG Mobile-游戏后台开发工程师-新星引力计划",
+        "date_key": 20261130,
+        "job_key": 4500
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2108442452884107264",
+        "title": "ima-PC客户端开发工程师",
+        "date_key": 20261130,
+        "job_key": 4511
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2108144321000816640",
+        "title": "高级Agent工程师",
+        "date_key": 20261130,
+        "job_key": 4523
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2110628351998869504",
+        "title": "腾讯云-CodeBuddy/WorkBuddy SRE工程师",
+        "date_key": 20261130,
+        "job_key": 4524
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2108014529156923392",
+        "title": "实时互动后台研发工程师",
+        "date_key": 20261130,
+        "job_key": 4525
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2095435240561623040",
+        "title": "网络设备物料计划工程师",
+        "date_key": 20261130,
+        "job_key": 4528
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2102665620272361472",
+        "title": "微信支付-全栈开发工程师",
+        "date_key": 20261130,
+        "job_key": 4531
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2102933913356910592",
+        "title": "浏览器指纹画像研发工程师（北京）",
+        "date_key": 20261130,
+        "job_key": 4532
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2099383903608553472",
+        "title": "光子艺术部-Agent 研发工程师",
+        "date_key": 20261130,
+        "job_key": 4543
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2095435115055464448",
+        "title": "实时互动后台研发工程师",
+        "date_key": 20261130,
+        "job_key": 4557
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2104460196175851520",
+        "title": "云计算后台研发工程师-上海/深圳",
+        "date_key": 20261130,
+        "job_key": 4559
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2102975349318135808",
+        "title": "腾讯云-CubeSandbox弹性计算平台研发工程师",
+        "date_key": 20261130,
+        "job_key": 4581
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2101890746188738560",
+        "title": "WorkBuddy-后台开发工程师（生态资产数据方向）",
+        "date_key": 20261130,
+        "job_key": 4586
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2098252452842352640",
+        "title": "WorkBuddy-Agent Harness 研发工程师",
+        "date_key": 20261130,
+        "job_key": 4591
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2100902021447200768",
+        "title": "腾讯云-MAAS SRE工程师",
+        "date_key": 20261130,
+        "job_key": 4596
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2100835551291813888",
+        "title": "浏览器内核研发工程师",
+        "date_key": 20261130,
+        "job_key": 4600
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2100835562503192576",
+        "title": "多模态素材媒体处理工程师",
+        "date_key": 20261130,
+        "job_key": 4603
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2097961426047123456",
+        "title": "《暗区突围》手游-游戏UE4客户端开发工程师-gameplay",
+        "date_key": 20261130,
+        "job_key": 4604
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2095054363822305280",
+        "title": "边缘智能计算平台开发工程师",
+        "date_key": 20261130,
+        "job_key": 4608
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2095697889002176512",
+        "title": "微信-接入服务后台开发工程师",
+        "date_key": 20261130,
+        "job_key": 4610
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2099353689729974272",
+        "title": "腾讯云-云原生产品高级技术专家(容器/Agent方向)",
+        "date_key": 20261130,
+        "job_key": 4619
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2099332927883231232",
+        "title": "腾讯云-MaaS平台近线/离线推理研发专家",
+        "date_key": 20261130,
+        "job_key": 4620
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2099381579045584896",
+        "title": "腾讯云-MAAS运营系统后台研发专家",
+        "date_key": 20261130,
+        "job_key": 4621
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2097618245824724992",
+        "title": "腾讯云-MaaS产品强化学习专家工程师",
+        "date_key": 20261130,
+        "job_key": 4633
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2094265700456771584",
+        "title": "MaaS模型评测高级工程师",
+        "date_key": 20261130,
+        "job_key": 4634
+      },
+      {
+        "source": "tencent",
+        "source_job_id": "2095083893131751424",
+        "title": "服务器高级工程师（上海/深圳）",
+        "date_key": 20261130,
+        "job_key": 4641
+      },
+      {
+        "source": "netease",
+        "source_job_id": "73695",
+        "title": "客户端开发工程师(大话2经典版)",
+        "date_key": 20261130,
+        "job_key": 241
+      },
+      {
+        "source": "netease",
+        "source_job_id": "75851",
+        "title": "资深客户端开发工程师(大话2经典版)",
+        "date_key": 20261130,
+        "job_key": 242
+      },
+      {
+        "source": "netease",
+        "source_job_id": "69222",
+        "title": "C/C++服务端开发工程师（大话经典版）",
+        "date_key": 20261130,
+        "job_key": 240
+      },
+      {
+        "source": "netease",
+        "source_job_id": "78811",
+        "title": "资深引擎开发工程师（在研项目）",
+        "date_key": 20261130,
+        "job_key": 257
+      },
+      {
+        "source": "netease",
+        "source_job_id": "79396",
+        "title": "高级服务端开发工程师",
+        "date_key": 20261130,
+        "job_key": 201
+      },
+      {
+        "source": "netease",
+        "source_job_id": "79532",
+        "title": "游戏服务端开发（梦幻西游手游）",
+        "date_key": 20261130,
+        "job_key": 215
+      },
+      {
+        "source": "netease",
+        "source_job_id": "79294",
+        "title": "程序类实习生（天下）",
+        "date_key": 20261130,
+        "job_key": 280
+      },
+      {
+        "source": "netease",
+        "source_job_id": "78729",
+        "title": "资深Unity引擎开发（在研搜打撤）",
+        "date_key": 20261130,
+        "job_key": 279
+      },
+      {
+        "source": "netease",
+        "source_job_id": "78821",
+        "title": "资深服务器开发（天下）",
+        "date_key": 20261130,
+        "job_key": 281
+      },
+      {
+        "source": "netease",
+        "source_job_id": "76345",
+        "title": "引擎开发工程师（音视频）",
+        "date_key": 20261130,
+        "job_key": 4376
+      },
+      {
+        "source": "netease",
+        "source_job_id": "78366",
+        "title": "客户端开发工程师",
+        "date_key": 20261130,
+        "job_key": 543
+      },
+      {
+        "source": "netease",
+        "source_job_id": "67460",
+        "title": "数据库内核研发工程师",
+        "date_key": 20261130,
+        "job_key": 213
+      },
+      {
+        "source": "netease",
+        "source_job_id": "79531",
+        "title": "资深游戏客户端开发（梦幻西游 手游）",
+        "date_key": 20261130,
+        "job_key": 216
+      },
+      {
+        "source": "netease",
+        "source_job_id": "77374",
+        "title": "引擎中台开发工程师",
+        "date_key": 20261130,
+        "job_key": 323
+      },
+      {
+        "source": "netease",
+        "source_job_id": "79733",
+        "title": "客户端开发工程师（C++）",
+        "date_key": 20261130,
+        "job_key": 325
+      },
+      {
+        "source": "netease",
+        "source_job_id": "75954",
+        "title": "高级客户端开发工程师（漫威争锋-主机向）",
+        "date_key": 20261130,
+        "job_key": 387
+      },
+      {
+        "source": "netease",
+        "source_job_id": "76723",
+        "title": "高级服务器开发工程师（梦幻西游网页版）",
+        "date_key": 20261130,
+        "job_key": 389
+      },
+      {
+        "source": "netease",
+        "source_job_id": "77865",
+        "title": "前端开发工程师（派遣）-广州/杭州",
+        "date_key": 20261130,
+        "job_key": 407
+      },
+      {
+        "source": "netease",
+        "source_job_id": "78041",
+        "title": "服务端开发（派遣）-广州/杭州",
+        "date_key": 20261130,
+        "job_key": 408
+      },
+      {
+        "source": "netease",
+        "source_job_id": "70483",
+        "title": "引擎研发工程师（编辑器方向）",
+        "date_key": 20261130,
+        "job_key": 490
+      },
+      {
+        "source": "netease",
+        "source_job_id": "78829",
+        "title": "React Native 移动端开发工程师",
+        "date_key": 20261130,
+        "job_key": 508
+      },
+      {
+        "source": "netease",
+        "source_job_id": "68161",
+        "title": "服务器开发-射击项目",
+        "date_key": 20261130,
+        "job_key": 520
+      },
+      {
+        "source": "netease",
+        "source_job_id": "77763",
+        "title": "资深游戏引擎开发工程师",
+        "date_key": 20261130,
+        "job_key": 553
+      },
+      {
+        "source": "netease",
+        "source_job_id": "76197",
+        "title": "Unity开发工程师（易次元）",
+        "date_key": 20261130,
+        "job_key": 555
+      },
+      {
+        "source": "netease",
+        "source_job_id": "70886",
+        "title": "游戏客户端开发工程师（易次元）",
+        "date_key": 20261130,
+        "job_key": 613
+      },
+      {
+        "source": "jd",
+        "source_job_id": "225280",
+        "title": "嵌入式工程师",
+        "date_key": 20261130,
+        "job_key": 133
+      },
+      {
+        "source": "jd",
+        "source_job_id": "223831",
+        "title": "嵌入式工程师（RTOS）",
+        "date_key": 20261130,
+        "job_key": 151
+      },
+      {
+        "source": "jd",
+        "source_job_id": "220089",
+        "title": "无人机云端指控系统架构师",
+        "date_key": 20261130,
+        "job_key": 196
+      },
+      {
+        "source": "jd",
+        "source_job_id": "217721",
+        "title": "无人车地图引擎开发软件工程师",
+        "date_key": 20261130,
+        "job_key": 200
+      },
+      {
+        "source": "meituan",
+        "source_job_id": "4753038134",
+        "title": "无人车业务部-嵌入式软件开发工程师/专家",
+        "date_key": 20261130,
+        "job_key": 1925
+      },
+      {
+        "source": "meituan",
+        "source_job_id": "4940166151",
+        "title": "Keeta技术-高级Java开发工程师（开放平台方向）",
+        "date_key": 20261130,
+        "job_key": 2326
+      },
+      {
+        "source": "meituan",
+        "source_job_id": "4932272204",
+        "title": "Keeta｜全栈研发工程师（Grocery 拣货履约方向）",
+        "date_key": 20261130,
+        "job_key": 2548
+      },
+      {
+        "source": "meituan",
+        "source_job_id": "4830868107",
+        "title": "SaaS 高级研发工程",
+        "date_key": 20261130,
+        "job_key": 3361
+      },
+      {
+        "source": "meituan",
+        "source_job_id": "4521135996",
+        "title": "Keeta技术-数据研发负责人",
+        "date_key": 20261130,
+        "job_key": 4097
+      },
+      {
+        "source": "meituan",
+        "source_job_id": "3271743378",
+        "title": "Keeta技术-核心全栈Agent工程师（供给方向）",
+        "date_key": 20261130,
+        "job_key": 4129
+      },
+      {
+        "source": "meituan",
+        "source_job_id": "3524445451",
+        "title": "Keeta技术 - 高级Java开发工程师(智能客服方向)",
+        "date_key": 20261130,
+        "job_key": 4338
+      }
+    ]
+  },
+  "change_rows": [
+    {
+      "date_key": 20261130,
+      "is_complete": false,
+      "is_comparable": false,
+      "newly_observed_count": null,
+      "content_changed_count": null
+    }
+  ]
+}
