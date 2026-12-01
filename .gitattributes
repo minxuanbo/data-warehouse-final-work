@@ -44,3 +44,4 @@ warehouse/cd_policy.json -text
 /reports/review/manual_20261130/*.csv -whitespace
 /reports/verification/main_sample_20261130/** -text whitespace=cr-at-eol
 /reports/verification/main_sample_20261130/*.txt -whitespace
+/reports/verification/maintenance_*/** -text whitespace=cr-at-eol

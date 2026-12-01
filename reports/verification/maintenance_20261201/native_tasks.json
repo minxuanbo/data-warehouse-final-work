@@ -1,0 +1,32 @@
+[
+  {
+    "Task": "RecruitmentDW-AcceptedBatch-2230",
+    "State": "Disabled",
+    "Last": "2026-11-30T09:49:20.0000000+08:00",
+    "Result": 0,
+    "Next": "2026-12-01T22:30:00.0000000+08:00",
+    "EndBoundary": [
+      null
+    ]
+  },
+  {
+    "Task": "RecruitmentDW-Collect-FourSources-1118",
+    "State": "Ready",
+    "Last": "2026-12-01T11:18:01.0000000+08:00",
+    "Result": 0,
+    "Next": "2026-12-02T11:18:00.0000000+08:00",
+    "EndBoundary": [
+      "2026-12-10T23:59:59"
+    ]
+  },
+  {
+    "Task": "RecruitmentDW-ReviewWarehouse-1315",
+    "State": "Ready",
+    "Last": "2026-12-01T13:15:01.0000000+08:00",
+    "Result": 0,
+    "Next": "2026-12-02T13:15:00.0000000+08:00",
+    "EndBoundary": [
+      "2026-12-10T23:59:59"
+    ]
+  }
+]
