@@ -1,0 +1,13 @@
+{
+  "changed_at": "2026-12-01T16:30:26.280965+08:00",
+  "user_request": "Cancel daily 14:30 Codex maintenance; allow user-initiated processing every few days",
+  "automation_id": "automation",
+  "automation_delete_result": "deleted (confirmed by automation_update tool)",
+  "retained_native_tasks": [
+    "RecruitmentDW-Collect-FourSources-1118",
+    "RecruitmentDW-ReviewWarehouse-1315"
+  ],
+  "new_recurring_automation_created": false,
+  "recommended_manual_interval": "2-3 days; next Dec3 or Dec4; retain Dec10 freeze checkpoint",
+  "native_collection_and_processing_end": "2026-12-10"
+}
