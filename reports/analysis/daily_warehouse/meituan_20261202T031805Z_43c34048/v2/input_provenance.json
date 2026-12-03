@@ -1,0 +1,21 @@
+{
+  "source": "meituan",
+  "batch_id": "meituan_20261202T031805Z_43c34048",
+  "jobs_sha256": "38b69d40d9ec92e2717de42fb95a185605126c7f84cafa325fdd89e0a78bb376",
+  "manifest_sha256": "5ae41f9d0c18b1ced9e62d93807534e9bbeaaa9c5b48f3247e335633d85937cc",
+  "dictionary_sha256": "1b66fbdf4d3eb86b772ac19b080757c49c94b7c81570d3c347d011226e6627be",
+  "dictionary_version": "skills-dict-0.2.0",
+  "rule_version": "skills-rules-0.3.1",
+  "body_hash_version": "skills-body-1.1",
+  "body_hash_fields": [
+    "description_raw",
+    "requirements_raw",
+    "additional_requirements_raw"
+  ],
+  "scope_version": "digital_jobs_cn_core_v3.1",
+  "scope_policy_sha256": "17e6a1e7216269dc49947cce99f43e33325bd40fd4653626fbd508dafc15ec5b",
+  "source_postings": 2762,
+  "core_postings": 364,
+  "extraction_code_sha256": "f62c82e24b0168817d84598971ce5a138145ec62e9c7ac20544e1204034fec2a",
+  "review_status": "automated_evidence_not_human_labels"
+}
