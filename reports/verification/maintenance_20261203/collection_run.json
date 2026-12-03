@@ -1,0 +1,99 @@
+{
+  "status": "collected_pending_review",
+  "started_at": "2026-12-03T11:18:02.647827+08:00",
+  "run_directory": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\.local\\scheduled_collection\\runs\\20261203T111802647827",
+  "config": {
+    "version": "scheduled-public-3.0",
+    "timezone": "Asia/Shanghai",
+    "daily_time": "11:18",
+    "sources": [
+      "tencent",
+      "netease",
+      "jd",
+      "meituan"
+    ],
+    "until_exhausted": true,
+    "target_if_bounded": 150,
+    "max_pages": 500,
+    "max_runtime_minutes": 100,
+    "automatic_acceptance": false,
+    "automatic_publication": false,
+    "source_controls": {},
+    "source_set_version": "expansion-meituan-v1",
+    "supersedes": {
+      "source_set": "expansion-xiaomi-v1",
+      "replaced_source": "xiaomi",
+      "replacement_source": "meituan",
+      "effective_date_beijing": "2026-11-29",
+      "history_policy": "Keep all Xiaomi history and prior releases; never stitch companies into one trend"
+    }
+  },
+  "sources": [
+    {
+      "source": "tencent",
+      "batch_path": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\data\\tencent\\tencent_20261203T031803Z_00c1613f",
+      "started_at": "2026-12-03T11:18:03.497701+08:00",
+      "status": "collected_pending_review",
+      "source_postings": 703,
+      "coverage_status": "partial",
+      "requests": 907,
+      "stop_reason": "source_exhausted",
+      "source_errors": [],
+      "collector_exit_code": 0,
+      "finished_at": "2026-12-03T12:04:19.631852+08:00",
+      "exit_code": 0
+    },
+    {
+      "source": "netease",
+      "batch_path": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\data\\netease\\netease_20261203T031803Z_921af1ed",
+      "started_at": "2026-12-03T11:18:03.495700+08:00",
+      "status": "collected_pending_review",
+      "source_postings": 447,
+      "coverage_status": "partial",
+      "requests": 262,
+      "stop_reason": "source_exhausted",
+      "source_errors": [],
+      "collector_exit_code": 0,
+      "finished_at": "2026-12-03T11:31:53.294943+08:00",
+      "exit_code": 0
+    },
+    {
+      "source": "jd",
+      "batch_path": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\data\\jd\\jd_20261203T031803Z_67c859c3",
+      "started_at": "2026-12-03T11:18:03.496700+08:00",
+      "status": "collected_pending_review",
+      "source_postings": 164,
+      "coverage_status": "partial",
+      "requests": 150,
+      "stop_reason": "source_exhausted",
+      "source_errors": [],
+      "collector_exit_code": 0,
+      "finished_at": "2026-12-03T11:25:47.486755+08:00",
+      "exit_code": 0
+    },
+    {
+      "source": "meituan",
+      "batch_path": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\data\\meituan\\meituan_20261203T031803Z_462b9785",
+      "started_at": "2026-12-03T11:18:03.494699+08:00",
+      "status": "collected_pending_review",
+      "source_postings": 2766,
+      "coverage_status": "partial",
+      "requests": 61,
+      "stop_reason": "source_exhausted",
+      "source_errors": [],
+      "collector_exit_code": 0,
+      "finished_at": "2026-12-03T11:21:30.326344+08:00",
+      "exit_code": 0
+    }
+  ],
+  "expected_sources": [
+    "tencent",
+    "netease",
+    "jd",
+    "meituan"
+  ],
+  "held_sources": [],
+  "all_expected_sources_available": true,
+  "finished_at": "2026-12-03T12:04:20.391720+08:00",
+  "timed_out_sources": []
+}

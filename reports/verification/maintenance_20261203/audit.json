@@ -1,0 +1,310 @@
+{
+  "status": "passed",
+  "day": "2026-12-03",
+  "checked_at": "2026-12-03T14:50:37.040841+08:00",
+  "database": "recruitment_dw_dev_expansion_v1",
+  "candidate_release": 7,
+  "main_sample_and_bi_release": 4,
+  "source_observations": 4080,
+  "core_jobs": 1598,
+  "skill_pairs": 4266,
+  "field_values_replayed_by_daily_runner": 85680,
+  "history_counts": {
+    "ods.posting_record": 33182,
+    "dwd.fact_posting_observation": 33182
+  },
+  "source_metrics": {
+    "tencent": {
+      "observations": 703,
+      "core": 624,
+      "body_denominator": 624,
+      "source": "tencent",
+      "skill_pairs": 2026,
+      "skilled_jobs": 510,
+      "zero_skill_body_jobs": 114
+    },
+    "netease": {
+      "observations": 447,
+      "core": 445,
+      "body_denominator": 445,
+      "source": "netease",
+      "skill_pairs": 1273,
+      "skilled_jobs": 351,
+      "zero_skill_body_jobs": 94
+    },
+    "jd": {
+      "observations": 164,
+      "core": 163,
+      "body_denominator": 163,
+      "source": "jd",
+      "skill_pairs": 168,
+      "skilled_jobs": 49,
+      "zero_skill_body_jobs": 114
+    },
+    "meituan": {
+      "observations": 2766,
+      "core": 366,
+      "body_denominator": 366,
+      "source": "meituan",
+      "skill_pairs": 799,
+      "skilled_jobs": 265,
+      "zero_skill_body_jobs": 101
+    }
+  },
+  "coverage": [
+    {
+      "source": "tencent",
+      "batch_id": "tencent_20261203T031803Z_00c1613f",
+      "acceptance": "accepted",
+      "coverage": "partial",
+      "source_observations": 703,
+      "unique_listed_ids": 2037,
+      "listed_rows": 2039,
+      "reported_totals": [
+        2039,
+        2041
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "business_total_changed_or_missing",
+        "duplicate_id_across_pages"
+      ],
+      "raw_manifest_sha256": "6ea25df49b4e037d43153afc0eff38c72dd9ee9be67f273ff1e5d9909fd5420e"
+    },
+    {
+      "source": "netease",
+      "batch_id": "netease_20261203T031803Z_921af1ed",
+      "acceptance": "accepted",
+      "coverage": "partial",
+      "source_observations": 447,
+      "unique_listed_ids": 2525,
+      "listed_rows": 2562,
+      "reported_totals": [
+        2562,
+        2563
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "business_total_changed_or_missing",
+        "duplicate_id_across_pages"
+      ],
+      "raw_manifest_sha256": "26f68ff4d9c60a200b1f573dde292f83ac2a2ecd242d2b5be6dbccf7dda4972e"
+    },
+    {
+      "source": "jd",
+      "batch_id": "jd_20261203T031803Z_67c859c3",
+      "acceptance": "accepted",
+      "coverage": "partial",
+      "source_observations": 164,
+      "unique_listed_ids": 1468,
+      "listed_rows": 1475,
+      "reported_totals": [
+        1475,
+        1477
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "business_total_changed_or_missing",
+        "duplicate_id_across_pages",
+        "page_length_disagrees_with_total"
+      ],
+      "raw_manifest_sha256": "0718f7e79fe5f7d1c5e6bf7e29739878223664341e73563b27562661dd06ac54"
+    },
+    {
+      "source": "meituan",
+      "batch_id": "meituan_20261203T031803Z_462b9785",
+      "acceptance": "accepted",
+      "coverage": "partial",
+      "source_observations": 2766,
+      "unique_listed_ids": 2766,
+      "listed_rows": 2767,
+      "reported_totals": [
+        2767
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "duplicate_id_across_pages",
+        "unique_ids_do_not_match_business_total"
+      ],
+      "raw_manifest_sha256": "52e08c5cdb138c0455b36cffe87c8319ba3e120655f795644cccdc46c1f401e1"
+    }
+  ],
+  "scan_set_diagnostics": [
+    {
+      "source": "tencent",
+      "previous_release": 6,
+      "current_release": 7,
+      "only_current_scan": 2,
+      "only_previous_scan": 9,
+      "shared_source_ids": 701,
+      "shared_core_flag_changes": 0,
+      "shared_category_changes": 0
+    },
+    {
+      "source": "netease",
+      "previous_release": 6,
+      "current_release": 7,
+      "only_current_scan": 8,
+      "only_previous_scan": 14,
+      "shared_source_ids": 439,
+      "shared_core_flag_changes": 0,
+      "shared_category_changes": 0
+    },
+    {
+      "source": "jd",
+      "previous_release": 6,
+      "current_release": 7,
+      "only_current_scan": 4,
+      "only_previous_scan": 15,
+      "shared_source_ids": 160,
+      "shared_core_flag_changes": 0,
+      "shared_category_changes": 0
+    },
+    {
+      "source": "meituan",
+      "previous_release": 6,
+      "current_release": 7,
+      "only_current_scan": 31,
+      "only_previous_scan": 27,
+      "shared_source_ids": 2735,
+      "shared_core_flag_changes": 0,
+      "shared_category_changes": 0
+    }
+  ],
+  "same_batch_request_recovery": {
+    "tencent": {
+      "version": "same-batch-transport-recovery-1.0",
+      "failed_attempts_preserved": 0,
+      "recovered_attempts": 0,
+      "recoveries": [],
+      "network_requests": 0,
+      "coverage_upgraded": false,
+      "source": "tencent",
+      "batch_id": "tencent_20261203T031803Z_00c1613f",
+      "coverage": {
+        "version": "public-pagination-2.0",
+        "coverage_status": "partial",
+        "unique_listed_ids": 2037,
+        "listed_rows": 2039,
+        "reported_totals": [
+          2039,
+          2041
+        ],
+        "validated_last_page": true,
+        "reasons": [
+          "business_total_changed_or_missing",
+          "duplicate_id_across_pages"
+        ]
+      },
+      "raw_manifest_sha256": "6ea25df49b4e037d43153afc0eff38c72dd9ee9be67f273ff1e5d9909fd5420e"
+    },
+    "netease": {
+      "version": "same-batch-transport-recovery-1.0",
+      "failed_attempts_preserved": 0,
+      "recovered_attempts": 0,
+      "recoveries": [],
+      "network_requests": 0,
+      "coverage_upgraded": false,
+      "source": "netease",
+      "batch_id": "netease_20261203T031803Z_921af1ed",
+      "coverage": {
+        "version": "public-pagination-2.0",
+        "coverage_status": "partial",
+        "unique_listed_ids": 2525,
+        "listed_rows": 2562,
+        "reported_totals": [
+          2562,
+          2563
+        ],
+        "validated_last_page": true,
+        "reasons": [
+          "business_total_changed_or_missing",
+          "duplicate_id_across_pages"
+        ]
+      },
+      "raw_manifest_sha256": "26f68ff4d9c60a200b1f573dde292f83ac2a2ecd242d2b5be6dbccf7dda4972e"
+    },
+    "jd": {
+      "version": "same-batch-transport-recovery-1.0",
+      "failed_attempts_preserved": 0,
+      "recovered_attempts": 0,
+      "recoveries": [],
+      "network_requests": 0,
+      "coverage_upgraded": false,
+      "source": "jd",
+      "batch_id": "jd_20261203T031803Z_67c859c3",
+      "coverage": {
+        "version": "public-pagination-2.0",
+        "coverage_status": "partial",
+        "unique_listed_ids": 1468,
+        "listed_rows": 1475,
+        "reported_totals": [
+          1475,
+          1477
+        ],
+        "validated_last_page": true,
+        "reasons": [
+          "business_total_changed_or_missing",
+          "duplicate_id_across_pages",
+          "page_length_disagrees_with_total"
+        ]
+      },
+      "raw_manifest_sha256": "0718f7e79fe5f7d1c5e6bf7e29739878223664341e73563b27562661dd06ac54"
+    },
+    "meituan": {
+      "version": "same-batch-transport-recovery-1.0",
+      "failed_attempts_preserved": 0,
+      "recovered_attempts": 0,
+      "recoveries": [],
+      "network_requests": 0,
+      "coverage_upgraded": false,
+      "source": "meituan",
+      "batch_id": "meituan_20261203T031803Z_462b9785",
+      "coverage": {
+        "version": "meituan-pagination-1.0",
+        "coverage_status": "partial",
+        "unique_listed_ids": 2766,
+        "listed_rows": 2767,
+        "reported_totals": [
+          2767
+        ],
+        "validated_last_page": true,
+        "reasons": [
+          "duplicate_id_across_pages",
+          "unique_ids_do_not_match_business_total"
+        ]
+      },
+      "raw_manifest_sha256": "52e08c5cdb138c0455b36cffe87c8319ba3e120655f795644cccdc46c1f401e1"
+    }
+  },
+  "core_direction_counts": {
+    "算法/AI": 635,
+    "开发": 736,
+    "测试": 96,
+    "运维/安全": 53,
+    "数据开发/分析": 61,
+    "待分类": 17
+  },
+  "static_main_model_contract": {
+    "status": "passed",
+    "relationship_count": 17,
+    "tables": 17
+  },
+  "subjects": [
+    "snapshot_grain",
+    "structure_population",
+    "entry_population",
+    "skill_numerator",
+    "skill_denominator",
+    "partial_change_gate"
+  ],
+  "dbt_exit_code": 0,
+  "dbt_log_sha256": "c427be3ae5fd9b42f0295041bd7f1582ba18dd398ffdeb4c10b75db02db8c8db",
+  "frozen_rules": "matched daily-warehouse-2.0",
+  "publication_changed": false,
+  "network_requests": 0,
+  "database_writes": 0,
+  "limitation": "Scan-set differences are technical diagnostics under partial coverage, not market trends or confirmed new/closed jobs. Static BI verification does not claim a new GUI refresh.",
+  "input_revision": "7eeac3b38a3e6165226b102210ea1be5f65d4e0a",
+  "daily_result_revision": "4a33cc1ab192f13f3764d185dc8b310d981bbf86"
+}
