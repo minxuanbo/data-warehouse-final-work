@@ -1,0 +1,10 @@
+{
+  "TaskName": "RecruitmentDW-ReviewWarehouse-1315",
+  "State": "Ready",
+  "Arguments": "-X utf8 -m scripts.daily_warehouse_v2",
+  "NextRunTime": "2026-12-03T13:15:00.0000000+08:00",
+  "EndBoundary": "2026-12-10T23:59:59",
+  "LogonType": "Interactive",
+  "AutomaticPublication": false,
+  "AutomaticGitPush": false
+}
