@@ -1,0 +1,34 @@
+{
+  "database": "recruitment_dw_dev_expansion_v1",
+  "source_set_version": "expansion-meituan-v1",
+  "expected_sources": [
+    "tencent",
+    "netease",
+    "jd",
+    "meituan"
+  ],
+  "policy_path": "reports/verification/daily_warehouse/20261203/recovery_v2/policy.json",
+  "inputs": [
+    {
+      "batch_path": "data/tencent/tencent_20261203T031803Z_00c1613f",
+      "revision": "7eeac3b38a3e6165226b102210ea1be5f65d4e0a",
+      "analysis_path": "reports/analysis/daily_warehouse/tencent_20261203T031803Z_00c1613f/v2"
+    },
+    {
+      "batch_path": "data/netease/netease_20261203T031803Z_921af1ed",
+      "revision": "7eeac3b38a3e6165226b102210ea1be5f65d4e0a",
+      "analysis_path": "reports/analysis/daily_warehouse/netease_20261203T031803Z_921af1ed/v2"
+    },
+    {
+      "batch_path": "data/jd/jd_20261203T031803Z_67c859c3",
+      "revision": "7eeac3b38a3e6165226b102210ea1be5f65d4e0a",
+      "analysis_path": "reports/analysis/daily_warehouse/jd_20261203T031803Z_67c859c3/v2"
+    },
+    {
+      "batch_path": "data/meituan/meituan_20261203T031803Z_462b9785",
+      "revision": "7eeac3b38a3e6165226b102210ea1be5f65d4e0a",
+      "analysis_path": "reports/analysis/daily_warehouse/meituan_20261203T031803Z_462b9785/v2"
+    }
+  ],
+  "publication": "candidate_only"
+}
