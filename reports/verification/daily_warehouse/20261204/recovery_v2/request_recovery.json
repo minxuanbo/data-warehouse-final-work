@@ -1,0 +1,84 @@
+{
+  "tencent": {
+    "version": "same-batch-transport-recovery-1.0",
+    "failed_attempts_preserved": 0,
+    "recovered_attempts": 0,
+    "recoveries": [],
+    "network_requests": 0,
+    "coverage_upgraded": false,
+    "source": "tencent",
+    "batch_id": "tencent_20261204T031804Z_055cd136",
+    "coverage": {
+      "version": "public-pagination-2.0",
+      "coverage_status": "partial",
+      "unique_listed_ids": 2016,
+      "listed_rows": 2026,
+      "reported_totals": [
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2032
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "business_total_changed_or_missing",
+        "duplicate_id_across_pages"
+      ]
+    },
+    "raw_manifest_sha256": "467fea19964e6609df39ceaed89a676cba2b7184e25a1b15b54775cc5b3f19b4"
+  },
+  "netease": {
+    "version": "same-batch-transport-recovery-1.0",
+    "failed_attempts_preserved": 0,
+    "recovered_attempts": 0,
+    "recoveries": [],
+    "network_requests": 0,
+    "coverage_upgraded": false,
+    "source": "netease",
+    "batch_id": "netease_20261204T031804Z_0eea9676",
+    "coverage": {
+      "version": "public-pagination-2.0",
+      "coverage_status": "partial",
+      "unique_listed_ids": 2543,
+      "listed_rows": 2559,
+      "reported_totals": [
+        2558,
+        2559
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "business_total_changed_or_missing",
+        "duplicate_id_across_pages"
+      ]
+    },
+    "raw_manifest_sha256": "467ff5f89192475b30fe0efff57d3f23166c3a8ac37cd9cc275666ded5db618d"
+  },
+  "meituan": {
+    "version": "same-batch-transport-recovery-1.0",
+    "failed_attempts_preserved": 0,
+    "recovered_attempts": 0,
+    "recoveries": [],
+    "network_requests": 0,
+    "coverage_upgraded": false,
+    "source": "meituan",
+    "batch_id": "meituan_20261204T031804Z_7dde6bfa",
+    "coverage": {
+      "version": "meituan-pagination-1.0",
+      "coverage_status": "partial",
+      "unique_listed_ids": 2805,
+      "listed_rows": 2806,
+      "reported_totals": [
+        2805,
+        2806
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "business_total_changed_or_missing",
+        "duplicate_id_across_pages"
+      ]
+    },
+    "raw_manifest_sha256": "7df06be63951b66b6ba7420b7ff865cf9458c8fde978fc1d5cec8d29e38c6bdd"
+  }
+}
