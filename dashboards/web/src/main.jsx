@@ -29,6 +29,7 @@ async function api(path, parameters = {}, signal) {
 function App() {
   const [page, setPage] = useState(pageFromHash);
   const [view, setView] = useState(() => localStorage.getItem('warehouse-web-view') === 'preview' ? 'preview' : 'published');
+  const [candidateId, setCandidateId] = useState('');
   const [status, setStatus] = useState(null);
   const [connection, setConnection] = useState({ loading: true, time: null, error: '' });
   const [refresh, setRefresh] = useState(0);
@@ -37,7 +38,9 @@ function App() {
   const [filters, setFilters] = useState(blank);
   const [selection, setSelection] = useState(noSkills);
   const [evidence, setEvidence] = useState(null);
-  const release = status?.[view]?.id;
+  const candidates = status?.candidates ?? [];
+  const selectedCandidate = candidates.find((item) => String(item.id) === candidateId);
+  const release = (view === 'preview' ? selectedCandidate ?? status?.preview : status?.published)?.id;
   const dataKey = `${view}:${release}`;
   const data = index?.key === dataKey ? index.data : null;
 
@@ -166,7 +169,7 @@ function App() {
     experience: distinct(dayJobs.map((job) => job.experience_group)),
   };
   const last = status?.lastRun;
-  const held = view === 'preview' && last?.day && status.preview &&
+  const held = view === 'preview' && !selectedCandidate && last?.day && status.preview &&
     last.day > status.preview.day && last.status !== 'passed';
 
   return <>
@@ -193,9 +196,16 @@ function App() {
       </aside>
       <main id="content" tabIndex="-1">
         <div className="toolbar">
-          <div className="version-control" role="group" aria-label="数据版本">
-            <button type="button" aria-pressed={view === 'published'} onClick={() => switchView('published')}>已发布</button>
-            <button type="button" aria-pressed={view === 'preview'} onClick={() => switchView('preview')}>最新候选</button>
+          <div className="version-tools">
+            <div className="version-control" role="group" aria-label="数据版本">
+              <button type="button" aria-pressed={view === 'published'} onClick={() => switchView('published')}>已发布</button>
+              <button type="button" aria-pressed={view === 'preview'} onClick={() => switchView('preview')}>候选数据</button>
+            </div>
+            {view === 'preview' && candidates.length > 0 && <div className="candidate-picker">
+              <Field label="候选观察日" value={selectedCandidate?.id ?? ''} options={candidates.map((item) => item.id)}
+                onChange={setCandidateId} empty={`跟随最新（${status.preview.day}）`}
+                format={(id) => candidates.find((item) => item.id === id).day} />
+            </div>}
           </div>
           <div className="toolbar-right">
             <span className={`connection ${connection.error ? 'disconnected' : ''}`} aria-live="polite">
@@ -239,8 +249,9 @@ function App() {
                 }}>清除筛选</button>}
               </div>
               <div className="filter-fields">
-                <Field label="观察日" value={filters.day} options={data.days.map((item) => item.date_key)}
-                  onChange={(value) => setFilter('day', Number(value))} empty={null} format={dayLabel} />
+                {(view === 'published' || data.days.length > 1) &&
+                  <Field label="观察日" value={filters.day} options={data.days.map((item) => item.date_key)}
+                    onChange={(value) => setFilter('day', Number(value))} empty={null} format={dayLabel} />}
                 {page !== 'quality' && <>
                   <Field label="来源" value={filters.source} options={sources} onChange={(value) => setFilter('source', value)} format={sourceLabel} />
                   {[['province', '省份'], ['city', '城市'], ['category', '岗位方向'], ['education', '学历'], ['experience', '经验']]

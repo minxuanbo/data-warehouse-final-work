@@ -65,12 +65,12 @@ def release_status(database):
         published_before = records(conn, 'SELECT DISTINCT release_id FROM audit.publication_history')
     available = {row['release_id'] for row in ready} - {row['release_id'] for row in published_before}
     available.discard(published)
-    candidate = next((ref for ref in checked
-                      if ref['id'] in available and (published is None or ref['id'] > published)), None)
+    candidates = [ref for ref in checked if ref['id'] in available]
     last = read_json(LATEST) if LATEST.is_file() else {}
     return {
         'published': {'id': published} if published is not None else None,
-        'preview': candidate,
+        'preview': candidates[0] if candidates else None,
+        'candidates': candidates,
         'lastRun': {
             'day': last.get('day'), 'status': last.get('status'),
             'missing': [item['source'] for item in last.get('unavailable_sources', [])],
@@ -82,7 +82,7 @@ class DashboardServer(ThreadingHTTPServer):
     def __init__(self, address, database):
         super().__init__(address, DashboardHandler)
         self.database = database
-        self.snapshots = {}
+        self.snapshots = {view: {} for view in ('published', 'preview')}
         self.snapshot_locks = {view: Lock() for view in ('published', 'preview')}
         self.confirmed_status = None
         self.status_lock = Lock()
@@ -119,12 +119,17 @@ class DashboardServer(ThreadingHTTPServer):
             self.status_lock.release()
 
     def snapshot(self, view, release_id):
+        cache = self.snapshots[view]
+        cached = cache.get(release_id)
+        if cached is not None:
+            return cached
         with self.snapshot_locks[view]:
-            previous = self.snapshots.get(view)
-            if previous and previous[0] == release_id:
-                return previous[1]
+            if release_id in cache:
+                return cache[release_id]
             result = read_dashboard(self.database, release_id, candidate=view == 'preview')
-            self.snapshots[view] = (release_id, result)
+            cache[release_id] = result
+            if len(cache) > 4:
+                del cache[next(iter(cache))]
             return result
 
 
@@ -188,11 +193,14 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         if view not in ('published', 'preview'):
             self.json_response(400, {'error': '未知的数据视图。'})
             return
-        ref = self.server.status()[view]
-        if ref is None:
+        status = self.server.status()
+        allowed = status['candidates'] if view == 'preview' else [status['published']]
+        allowed = [ref for ref in allowed if ref is not None]
+        if not allowed:
             self.json_response(404, {'error': '这个视图暂时没有可用版本。'})
             return
-        if query.get('release') != [str(ref['id'])]:
+        ref = next((item for item in allowed if query.get('release') == [str(item['id'])]), None)
+        if ref is None:
             self.json_response(409, {'error': '数仓版本已更新，请刷新当前视图。'})
             return
         index, details = self.server.snapshot(view, ref['id'])

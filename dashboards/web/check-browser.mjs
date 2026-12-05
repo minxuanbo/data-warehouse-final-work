@@ -82,12 +82,27 @@ try {
   await waitFor(page.getByRole('heading', { name: '来源覆盖' }));
   assert.equal(await page.locator('tbody tr').count(), latestDay.observed_source_count);
   if (candidate) {
-    await page.getByRole('button', { name: '最新候选' }).click();
+    await page.getByRole('button', { name: '候选数据' }).click();
     await waitFor(page.getByText('未发布候选 ' + candidate.id, { exact: true }));
     await waitFor(page.getByText(candidate.day + ' 观察', { exact: true }));
     if (status.lastRun.day > candidate.day && status.lastRun.status !== 'passed') {
       await waitFor(page.getByText('尚未形成通过验收的四来源候选', { exact: false }));
     }
+    for (const [day, observations, coreJobs] of [['2026-12-01', 4080, 1629], ['2026-12-02', 4100, 1619]]) {
+      const historical = status.candidates.find((item) => item.day === day);
+      if (!historical) continue;
+      await page.getByLabel('候选观察日', { exact: true }).selectOption(String(historical.id));
+      await waitFor(page.getByText('未发布候选 ' + historical.id, { exact: true }));
+      await waitFor(page.getByText(day + ' 观察', { exact: true }));
+      assert.match(await page.getByRole('table').innerText(), /腾讯/);
+      const rows = await page.locator('table tbody tr td:first-of-type').allTextContents();
+      assert.equal(rows.reduce((total, value) => total + Number(value.replaceAll(',', '')), 0), observations);
+      await page.getByRole('link', { name: '岗位方向', exact: true }).click();
+      await page.getByRole('button', { name: '清除筛选' }).click();
+      assert.equal(await stat('核心岗位').textContent(), coreJobs.toLocaleString('zh-CN'));
+      await page.getByRole('link', { name: '数据质量' }).click();
+    }
+    await page.getByLabel('候选观察日', { exact: true }).selectOption('');
   }
   const manualPoll = page.waitForResponse((reply) => reply.url().includes('/api/status') && reply.ok());
   await page.getByRole('button', { name: '刷新数据' }).click();

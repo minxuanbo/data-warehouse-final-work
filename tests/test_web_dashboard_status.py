@@ -13,8 +13,9 @@ from scripts.serve_web_dashboard import DashboardServer
 
 class DashboardStatusTests(unittest.TestCase):
     def test_cached_candidate_survives_status_timeout_until_next_successful_poll(self):
-        before = {'published': {'id': 4}, 'preview': {'id': 7}, 'lastRun': {}}
-        after = {**before, 'preview': {'id': 8}}
+        before = {'published': {'id': 4}, 'preview': {'id': 7},
+                  'candidates': [{'id': 7}, {'id': 6}], 'lastRun': {}}
+        after = {**before, 'preview': {'id': 8}, 'candidates': [{'id': 8}, *before['candidates']]}
         index = {'release': {'release_id': 7}, 'jobs': []}
         details = {'20261203|jd|123': {'source_job_id': '123'}}
         with (
@@ -52,6 +53,8 @@ class DashboardStatusTests(unittest.TestCase):
                 recovered = request('/api/status')
                 self.assertFalse(recovered['stale'])
                 self.assertEqual(recovered['preview']['id'], 8)
+                self.assertEqual(request('/api/dashboard?view=preview&release=7'), index)
+                self.assertEqual(load.call_count, 1)
             finally:
                 server.shutdown()
                 worker.join(timeout=5)
