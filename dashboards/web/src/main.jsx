@@ -55,12 +55,19 @@ function App() {
       busy = true;
       setConnection((previous) => ({ ...previous, loading: true }));
       try {
-        const state = await api('/api/status', {}, controller.signal);
+        const signal = AbortSignal.any([controller.signal, AbortSignal.timeout(15_000)]);
+        const state = await api('/api/status', {}, signal);
         setStatus(state);
-        setConnection({ loading: false, time: new Date(), error: '' });
-      } catch (error) {
+        setConnection({
+          loading: false,
+          time: new Date(state.checkedAt),
+          error: state.stale ? '数仓版本暂时无法确认，当前显示上次确认的版本。稍后会自动重试。' : '',
+        });
+      } catch {
         if (!controller.signal.aborted) setConnection((previous) => ({
-          ...previous, loading: false, error: error.message,
+          ...previous, loading: false,
+          error: previous.time ? '数仓版本检查暂时中断，当前显示上次确认的版本。稍后会自动重试。'
+            : '暂时无法检查数仓版本，稍后会自动重试。',
         }));
       } finally { busy = false; }
     }
@@ -77,26 +84,36 @@ function App() {
   useEffect(() => {
     if (!release) return;
     const controller = new AbortController();
+    let retry;
     setDataError('');
-    api('/api/dashboard', { view, release }, controller.signal).then((snapshot) => {
-      setIndex({ key: dataKey, data: snapshot });
-      setFilters((previous) => {
-        const day = snapshot.days.some((item) => item.date_key === previous.day) ? previous.day : snapshot.days.at(-1).date_key;
-        const jobs = snapshot.jobs.filter((job) => job.date_key === day);
-        const retain = (value, exists) => value && exists ? value : '';
-        const places = jobs.flatMap((job) => job.cities);
-        return {
-          day, source: retain(previous.source, jobs.some((job) => job.source === previous.source)),
-          category: retain(previous.category, jobs.some((job) => job.category_group === previous.category)),
-          education: retain(previous.education, jobs.some((job) => job.education_group === previous.education)),
-          experience: retain(previous.experience, jobs.some((job) => job.experience_group === previous.experience)),
-          province: retain(previous.province, places.some((place) => place.province_name === previous.province)),
-          city: retain(previous.city, places.some((place) => place.city_name === previous.city &&
-            (!previous.province || place.province_name === previous.province))),
-        };
+    function load() {
+      const signal = AbortSignal.any([controller.signal, AbortSignal.timeout(90_000)]);
+      api('/api/dashboard', { view, release }, signal).then((snapshot) => {
+        setDataError('');
+        setIndex({ key: dataKey, data: snapshot });
+        setFilters((previous) => {
+          const day = snapshot.days.some((item) => item.date_key === previous.day) ? previous.day : snapshot.days.at(-1).date_key;
+          const jobs = snapshot.jobs.filter((job) => job.date_key === day);
+          const retain = (value, exists) => value && exists ? value : '';
+          const places = jobs.flatMap((job) => job.cities);
+          return {
+            day, source: retain(previous.source, jobs.some((job) => job.source === previous.source)),
+            category: retain(previous.category, jobs.some((job) => job.category_group === previous.category)),
+            education: retain(previous.education, jobs.some((job) => job.education_group === previous.education)),
+            experience: retain(previous.experience, jobs.some((job) => job.experience_group === previous.experience)),
+            province: retain(previous.province, places.some((place) => place.province_name === previous.province)),
+            city: retain(previous.city, places.some((place) => place.city_name === previous.city &&
+              (!previous.province || place.province_name === previous.province))),
+          };
+        });
+      }).catch((error) => {
+        if (controller.signal.aborted) return;
+        setDataError(error.name === 'TimeoutError' ? '读取版本超时，稍后会自动重试。' : error.message);
+        retry = window.setTimeout(load, 15_000);
       });
-    }).catch((error) => { if (!controller.signal.aborted) setDataError(error.message); });
-    return () => controller.abort();
+    }
+    load();
+    return () => { controller.abort(); window.clearTimeout(retry); };
   }, [view, release, dataKey, refresh]);
 
   function switchView(next) {

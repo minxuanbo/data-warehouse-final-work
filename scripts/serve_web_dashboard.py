@@ -2,13 +2,16 @@
 
 import argparse
 from contextlib import closing
-from datetime import date
+from datetime import date, datetime, timezone
 import gzip
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
 import logging
 from threading import Lock
+from time import monotonic
 from urllib.parse import parse_qs, urlsplit
+
+import pyodbc
 
 from scripts.web_dashboard_data import read_dashboard
 from warehouse.load import ROOT, connect
@@ -52,17 +55,17 @@ def checked_candidates(database):
 
 
 def release_status(database):
+    checked = list(checked_candidates(database))
     with closing(connect(database)) as conn:
         conn.timeout = 15
-        releases = records(conn, """SELECT b.release_id,
-            CASE WHEN p.release_id IS NULL THEN 0 ELSE 1 END AS is_sample
-            FROM audit.model_build b
-            LEFT JOIN audit.publication_pointer p ON p.release_id=b.release_id AND p.channel='sample'
-            WHERE b.status='ready' AND b.channel='sample' AND (p.release_id IS NOT NULL
-                OR NOT EXISTS (SELECT 1 FROM audit.publication_history h WHERE h.release_id=b.release_id))""")
-    published = next((row['release_id'] for row in releases if row['is_sample']), None)
-    available = {row['release_id'] for row in releases if not row['is_sample']}
-    candidate = next((ref for ref in checked_candidates(database)
+        published = conn.execute(
+            "SELECT release_id FROM audit.publication_pointer WHERE channel='sample'"
+        ).fetchval()
+        ready = records(conn, "SELECT release_id FROM audit.model_build WHERE channel='sample' AND status='ready'")
+        published_before = records(conn, 'SELECT DISTINCT release_id FROM audit.publication_history')
+    available = {row['release_id'] for row in ready} - {row['release_id'] for row in published_before}
+    available.discard(published)
+    candidate = next((ref for ref in checked
                       if ref['id'] in available and (published is None or ref['id'] > published)), None)
     last = read_json(LATEST) if LATEST.is_file() else {}
     return {
@@ -80,10 +83,43 @@ class DashboardServer(ThreadingHTTPServer):
         super().__init__(address, DashboardHandler)
         self.database = database
         self.snapshots = {}
-        self.snapshot_lock = Lock()
+        self.snapshot_locks = {view: Lock() for view in ('published', 'preview')}
+        self.confirmed_status = None
+        self.status_lock = Lock()
+        self.status_attempt = float('-inf')
+        self.status_stale = False
+
+    def status(self, *, refresh=False):
+        # Data and evidence routes use the last confirmed pointers. Only the
+        # status poll rechecks SQL, independently of browsing a cached snapshot.
+        cached = self.confirmed_status
+        if cached is not None and not refresh:
+            return {**cached, 'stale': self.status_stale}
+        if cached is not None and not self.status_lock.acquire(blocking=False):
+            return {**cached, 'stale': True}
+        if cached is None:
+            self.status_lock.acquire()
+        try:
+            if self.confirmed_status is not None and monotonic() - self.status_attempt < 2:
+                return {**self.confirmed_status, 'stale': self.status_stale}
+            try:
+                status = release_status(self.database)
+            except pyodbc.Error:
+                if self.confirmed_status is None:
+                    raise
+                LOG.exception('Warehouse status check failed; serving last confirmed versions')
+                self.status_stale = True
+            else:
+                self.confirmed_status = {**status, 'checkedAt': datetime.now(timezone.utc).isoformat()}
+                self.status_stale = False
+            finally:
+                self.status_attempt = monotonic()
+            return {**self.confirmed_status, 'stale': self.status_stale}
+        finally:
+            self.status_lock.release()
 
     def snapshot(self, view, release_id):
-        with self.snapshot_lock:
+        with self.snapshot_locks[view]:
             previous = self.snapshots.get(view)
             if previous and previous[0] == release_id:
                 return previous[1]
@@ -136,22 +172,23 @@ class DashboardHandler(SimpleHTTPRequestHandler):
             return
         except Exception:
             LOG.exception('Read-only dashboard request failed')
-            self.json_response(503, {'error': '无法读取数仓数据，请确认本机 SQL Server 正在运行后重试。'})
+            message = ('暂时无法检查数仓版本，稍后会自动重试。' if target.path == '/api/status'
+                       else '暂时无法加载这个版本，稍后会自动重试。')
+            self.json_response(503, {'error': message})
 
     def api(self, target):
         if target.path not in ('/api/status', '/api/dashboard', '/api/evidence'):
             self.json_response(404, {'error': '接口不存在。'})
             return
         query = parse_qs(target.query, max_num_fields=5)
-        status = release_status(self.server.database)
         if target.path == '/api/status':
-            self.json_response(200, status)
+            self.json_response(200, self.server.status(refresh=True))
             return
         view = query.get('view', ['published'])[0]
         if view not in ('published', 'preview'):
             self.json_response(400, {'error': '未知的数据视图。'})
             return
-        ref = status[view]
+        ref = self.server.status()[view]
         if ref is None:
             self.json_response(404, {'error': '这个视图暂时没有可用版本。'})
             return
