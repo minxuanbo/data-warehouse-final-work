@@ -1,0 +1,182 @@
+"""Serve the warehouse dashboard and its read-only API on localhost."""
+
+import argparse
+from contextlib import closing
+from datetime import date
+import gzip
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+import json
+import logging
+from threading import Lock
+from urllib.parse import parse_qs, urlsplit
+
+from scripts.web_dashboard_data import read_dashboard
+from warehouse.load import ROOT, connect
+from warehouse.release_build import records
+from warehouse.source_catalog import MEITUAN_SOURCES
+
+DIST = ROOT / 'dashboards/web/dist'
+DAILY = ROOT / 'reports/verification/daily_warehouse'
+LATEST = ROOT / '.local/daily_warehouse/latest.json'
+DEFAULT_DATABASE = 'recruitment_dw_dev_expansion_v1'
+LOG = logging.getLogger(__name__)
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def checked_candidates(database):
+    """Require a completed daily closeout, successful dbt, and independent topic reconciliation."""
+    for folder in sorted(DAILY.iterdir(), reverse=True):
+        if not folder.is_dir() or len(folder.name) != 8 or not folder.name.isascii() or not folder.name.isdigit():
+            continue
+        day = date(int(folder.name[:4]), int(folder.name[4:6]), int(folder.name[6:]))
+        for run in (folder / 'recovery_v2', folder):
+            if not (run / 'closeout.json').is_file():
+                continue
+            closeout = read_json(run / 'closeout.json')
+            if closeout.get('status') != 'passed' or closeout.get('day') != day.isoformat():
+                continue
+            result = read_json(run / 'warehouse.json')
+            subjects = result.get('subjects', {})
+            candidate = result.get('candidate_release', {})
+            release = closeout.get('candidate_release_id')
+            if (result.get('status') == 'passed' and result.get('dbt_exit_code') == 0
+                    and result.get('database') == database and candidate.get('status') in ('ready', 'unchanged')
+                    and candidate.get('release_id') == release and subjects.get('release_id') == release
+                    and subjects.get('status') == 'passed' and subjects.get('candidate') is True
+                    and candidate.get('dates') == [day.isoformat()]
+                    and set(subjects.get('sources', {})) == MEITUAN_SOURCES):
+                yield {'id': release, 'day': day.isoformat()}
+
+
+def release_status(database):
+    with closing(connect(database)) as conn:
+        conn.timeout = 15
+        releases = records(conn, """SELECT b.release_id,
+            CASE WHEN p.release_id IS NULL THEN 0 ELSE 1 END AS is_sample
+            FROM audit.model_build b
+            LEFT JOIN audit.publication_pointer p ON p.release_id=b.release_id AND p.channel='sample'
+            WHERE b.status='ready' AND b.channel='sample' AND (p.release_id IS NOT NULL
+                OR NOT EXISTS (SELECT 1 FROM audit.publication_history h WHERE h.release_id=b.release_id))""")
+    published = next((row['release_id'] for row in releases if row['is_sample']), None)
+    available = {row['release_id'] for row in releases if not row['is_sample']}
+    candidate = next((ref for ref in checked_candidates(database)
+                      if ref['id'] in available and (published is None or ref['id'] > published)), None)
+    last = read_json(LATEST) if LATEST.is_file() else {}
+    return {
+        'published': {'id': published} if published is not None else None,
+        'preview': candidate,
+        'lastRun': {
+            'day': last.get('day'), 'status': last.get('status'),
+            'missing': [item['source'] for item in last.get('unavailable_sources', [])],
+        },
+    }
+
+
+class DashboardServer(ThreadingHTTPServer):
+    def __init__(self, address, database):
+        super().__init__(address, DashboardHandler)
+        self.database = database
+        self.snapshots = {}
+        self.snapshot_lock = Lock()
+
+    def snapshot(self, view, release_id):
+        with self.snapshot_lock:
+            previous = self.snapshots.get(view)
+            if previous and previous[0] == release_id:
+                return previous[1]
+            result = read_dashboard(self.database, release_id, candidate=view == 'preview')
+            self.snapshots[view] = (release_id, result)
+            return result
+
+
+class DashboardHandler(SimpleHTTPRequestHandler):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, directory=str(DIST), **kwargs)
+
+    def allowed_host(self):
+        port = self.server.server_port
+        return self.headers.get('Host', '').lower() in {f'localhost:{port}', f'127.0.0.1:{port}'}
+
+    def json_response(self, status, body):
+        payload = json.dumps(body, ensure_ascii=False, separators=(',', ':')).encode('utf-8')
+        compressed = len(payload) > 1024 and 'gzip' in self.headers.get('Accept-Encoding', '').lower()
+        if compressed:
+            payload = gzip.compress(payload, compresslevel=3)
+        self.send_response(status)
+        self.send_header('Content-Type', 'application/json; charset=utf-8')
+        self.send_header('Cache-Control', 'no-store')
+        self.send_header('X-Content-Type-Options', 'nosniff')
+        self.send_header('Content-Length', str(len(payload)))
+        if compressed:
+            self.send_header('Content-Encoding', 'gzip')
+            self.send_header('Vary', 'Accept-Encoding')
+        self.end_headers()
+        self.wfile.write(payload)
+
+    def do_HEAD(self):
+        if not self.allowed_host():
+            self.send_error(403)
+            return
+        super().do_HEAD()
+
+    def do_GET(self):
+        if not self.allowed_host():
+            self.json_response(403, {'error': '请通过本机地址打开看板。'})
+            return
+        target = urlsplit(self.path)
+        if not target.path.startswith('/api/'):
+            super().do_GET()
+            return
+        try:
+            self.api(target)
+        except (BrokenPipeError, ConnectionResetError):
+            return
+        except Exception:
+            LOG.exception('Read-only dashboard request failed')
+            self.json_response(503, {'error': '无法读取数仓数据，请确认本机 SQL Server 正在运行后重试。'})
+
+    def api(self, target):
+        if target.path not in ('/api/status', '/api/dashboard', '/api/evidence'):
+            self.json_response(404, {'error': '接口不存在。'})
+            return
+        query = parse_qs(target.query, max_num_fields=5)
+        status = release_status(self.server.database)
+        if target.path == '/api/status':
+            self.json_response(200, status)
+            return
+        view = query.get('view', ['published'])[0]
+        if view not in ('published', 'preview'):
+            self.json_response(400, {'error': '未知的数据视图。'})
+            return
+        ref = status[view]
+        if ref is None:
+            self.json_response(404, {'error': '这个视图暂时没有可用版本。'})
+            return
+        if query.get('release') != [str(ref['id'])]:
+            self.json_response(409, {'error': '数仓版本已更新，请刷新当前视图。'})
+            return
+        index, details = self.server.snapshot(view, ref['id'])
+        if target.path == '/api/dashboard':
+            self.json_response(200, index)
+            return
+        detail = details.get(query.get('key', [''])[0])
+        if detail is None:
+            self.json_response(404, {'error': '当前版本没有该岗位。'})
+            return
+        self.json_response(200, detail)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--port', type=int, default=8766)
+    parser.add_argument('--database', default=DEFAULT_DATABASE)
+    args = parser.parse_args()
+    if not (DIST / 'index.html').is_file():
+        parser.error('Build dashboards/web with npm ci and npm run build first')
+    logging.basicConfig(level=logging.INFO)
+    with DashboardServer(('127.0.0.1', args.port), args.database) as server:
+        print(f'http://127.0.0.1:{server.server_port}', flush=True)
+        server.serve_forever()

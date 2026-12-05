@@ -1,0 +1,128 @@
+import assert from 'node:assert/strict';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { join, resolve } from 'node:path';
+import { chromium } from 'playwright-core';
+
+const base = process.env.DASHBOARD_TEST_URL || 'http://127.0.0.1:8766';
+const output = resolve(process.argv[2] || '../../.local/web-dashboard-check');
+await mkdir(output, { recursive: true });
+const browser = await chromium.launch({ channel: process.env.DASHBOARD_BROWSER || 'msedge', headless: true });
+const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
+const page = await context.newPage();
+const errors = [];
+const network = new Set();
+page.on('pageerror', (error) => errors.push(error.message));
+page.on('console', (message) => { if (message.type() === 'error') errors.push(message.text()); });
+page.on('request', (request) => network.add(new URL(request.url()).origin));
+const waitFor = (locator) => locator.waitFor({ timeout: 120_000 });
+const stat = (name) => page.locator('.stat').filter({ hasText: name }).locator('.stat-value strong');
+
+try {
+  const response = await context.request.get(base + '/api/status');
+  assert.equal(response.ok(), true);
+  const status = await response.json();
+  const indexResponse = await context.request.get(base + '/api/dashboard?view=published&release=' + status.published.id, { timeout: 120_000 });
+  assert.equal(indexResponse.ok(), true, await indexResponse.text().then((text) => text.slice(0, 150)));
+  const data = await indexResponse.json();
+  const latestDay = data.days.at(-1);
+  const candidate = status.preview;
+  await page.goto(base);
+  await waitFor(page.locator('.bar-plot canvas'));
+  assert.equal(await stat('核心岗位').textContent(), latestDay.core_posting_count.toLocaleString('zh-CN'));
+  await page.screenshot({ path: join(output, 'desktop.png'), fullPage: true });
+  assert.equal(await page.locator('.plot canvas').count(), 1);
+
+  const cohort = data.jobs.filter((job) => job.date_key === latestDay.date_key &&
+    job.education_group === '本科' && job.cities.some((city) => city.city_name === '北京'));
+  const developers = cohort.filter((job) => job.category_group === '开发');
+  assert.ok(developers.length, 'The real case has development roles');
+  await page.getByRole('button', { name: '查看北京本科案例' }).click();
+  assert.equal(await stat('核心岗位').textContent(), cohort.length.toLocaleString('zh-CN'));
+  await page.getByRole('button', { name: /^开发\s+\d/ }).click();
+  assert.equal(await stat('核心岗位').textContent(), developers.length.toLocaleString('zh-CN'));
+  const firstColumn = page.locator('table th').first();
+  assert.equal(await firstColumn.textContent(), '城市');
+  await page.getByRole('button', { name: '交换行列' }).click();
+  assert.equal(await firstColumn.textContent(), '方向');
+  await page.getByRole('link', { name: '技能与组合' }).click();
+  await waitFor(page.locator('.heatmap-plot canvas').first());
+  const body = developers.filter((job) => job.body_valid);
+  const expectedAny = body.filter((job) => job.skills.includes('Python') || job.skills.includes('Java')).length;
+  const expectedAll = body.filter((job) => job.skills.includes('Python') && job.skills.includes('Java')).length;
+  if (status.published.id === 4 && latestDay.date_key === 20261130) {
+    const reference = JSON.parse(await readFile('../../reports/analysis/business_cases_20261130/cases.json', 'utf8'));
+    assert.equal(cohort.length, reference.B01.core_cohort_jobs);
+    assert.equal(body.length, reference.B02.body_denominator);
+    assert.equal(expectedAny, reference.B02.python_or_java_jobs);
+    assert.equal(expectedAll, reference.B02.python_and_java_jobs);
+  }
+  await page.getByLabel('技能一', { exact: true }).selectOption('Python');
+  await page.getByLabel('技能二', { exact: true }).selectOption('Java');
+  assert.match(await page.getByText('当前命中', { exact: false }).textContent(), new RegExp(`${expectedAny} / ${body.length}`));
+  await page.getByLabel('匹配方式').selectOption('all');
+  assert.match(await page.getByText('当前命中', { exact: false }).textContent(), new RegExp(`${expectedAll} / ${body.length}`));
+  assert.equal(await stat('有效正文').textContent(), String(body.length));
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.screenshot({ path: join(output, 'skills.png'), fullPage: true });
+  const job = page.locator('tbody .table-link').first();
+  await job.click();
+  await waitFor(page.getByRole('heading', { name: '技能依据' }));
+  await page.getByText('原始文件与数仓标识').click();
+  assert.match(await page.locator('dialog .raw-reference dd').first().textContent(), /^[0-9a-f]{64}$/);
+  assert.match(await page.getByRole('link', { name: '打开官网' }).getAttribute('href'), /^https?:\/\//);
+  await page.screenshot({ path: join(output, 'evidence.png') });
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('dialog').count(), 0);
+
+  await page.getByRole('link', { name: '门槛与证据' }).click();
+  await waitFor(page.getByRole('heading', { name: '经验分布' }));
+  await page.getByLabel('搜索岗位标题').fill('没有此岗位的浏览器验收用语');
+  await waitFor(page.getByText('没有符合当前筛选的岗位。'));
+  await page.getByRole('link', { name: '数据质量' }).click();
+  await waitFor(page.getByRole('heading', { name: '来源覆盖' }));
+  assert.equal(await page.locator('tbody tr').count(), latestDay.observed_source_count);
+  if (candidate) {
+    await page.getByRole('button', { name: '最新候选' }).click();
+    await waitFor(page.getByText('未发布候选 ' + candidate.id, { exact: true }));
+    await waitFor(page.getByText(candidate.day + ' 观察', { exact: true }));
+    if (status.lastRun.day > candidate.day && status.lastRun.status !== 'passed') {
+      await waitFor(page.getByText('尚未形成通过验收的四来源候选', { exact: false }));
+    }
+  }
+  const manualPoll = page.waitForResponse((reply) => reply.url().includes('/api/status') && reply.ok());
+  await page.getByRole('button', { name: '刷新数据' }).click();
+  await manualPoll;
+  const automaticPoll = page.waitForResponse((reply) => reply.url().includes('/api/status') && reply.ok(), { timeout: 36_000 });
+  await automaticPoll;
+
+  await page.getByRole('button', { name: '已发布', exact: true }).click();
+  await page.getByRole('link', { name: '岗位方向', exact: true }).click();
+  await page.getByRole('button', { name: '清除筛选' }).click();
+  for (const width of [1440, 1024, 768, 390, 320]) {
+    await page.setViewportSize({ width, height: 900 });
+    await waitFor(page.locator('.bar-plot canvas'));
+    const sizing = await page.evaluate(() => ({
+      document: document.documentElement.scrollWidth,
+      screen: window.innerWidth,
+      canvas: document.querySelector('.bar-plot canvas').getBoundingClientRect().width,
+    }));
+    assert.ok(sizing.document <= sizing.screen && sizing.canvas > 0, JSON.stringify(sizing));
+    if (width === 390) await page.screenshot({ path: join(output, 'mobile.png'), fullPage: true });
+  }
+  assert.deepEqual(errors, []);
+  assert.deepEqual([...network], [new URL(base).origin]);
+  const result = {
+    status: 'passed', published: status.published.id, preview: candidate, observationDay: latestDay.date_key,
+    observations: latestDay.source_posting_count, coreJobs: latestDay.core_posting_count,
+    skillPairs: data.jobs.filter((job) => job.date_key === latestDay.date_key).reduce((n, y) => n + y.skills.length, 0),
+    cohort: cohort.length, developers: developers.length, body: body.length, pythonOrJava: expectedAny,
+    pythonAndJava: expectedAll, desktopAndMobileWidths: [1440, 1024, 768, 390, 320],
+    checks: ['published and preview visibility', 'filtering', 'pivot rotation', 'skill denominator',
+      'skill intersection and union', 'job drill-through and raw SHA-256', 'qualification page and search',
+      'coverage matrix', 'manual refresh', 'automatic 30-second polling', 'same-origin requests', 'no page errors'],
+  };
+  await writeFile(join(output, 'browser.json'), JSON.stringify(result, null, 2) + '\n');
+  console.log(JSON.stringify(result));
+} finally {
+  await browser.close();
+}
