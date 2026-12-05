@@ -103,7 +103,7 @@ h1 { font-size: clamp(28px, 3.6vw, 44px); letter-spacing: -.04em; line-height: 1
 .panel-heading { min-width: 0; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 15px; }
 .panel-heading h2 { font-size: 17px; }
 .panel-heading p, .note { color: var(--muted); font-size: 12px; margin-top: 7px; line-height: 1.65; }
-.plot { width: 100%; }
+.plot { width: 100%; overflow: hidden; }
 .bar-plot { height: 275px; }
 .heatmap-plot { height: 282px; }
 .direction-list { display: grid; gap: 3px; }

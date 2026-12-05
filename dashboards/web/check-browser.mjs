@@ -101,6 +101,11 @@ try {
   for (const width of [1440, 1024, 768, 390, 320]) {
     await page.setViewportSize({ width, height: 900 });
     await waitFor(page.locator('.bar-plot canvas'));
+    await page.waitForFunction(() => {
+      const plot = document.querySelector('.bar-plot');
+      const canvas = plot?.querySelector('canvas');
+      return canvas && Math.abs(canvas.getBoundingClientRect().width - plot.clientWidth) <= 1;
+    });
     const sizing = await page.evaluate(() => ({
       document: document.documentElement.scrollWidth,
       screen: window.innerWidth,
