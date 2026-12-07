@@ -1,0 +1,110 @@
+{
+  "tencent": {
+    "version": "same-batch-transport-recovery-1.0",
+    "failed_attempts_preserved": 0,
+    "recovered_attempts": 0,
+    "recoveries": [],
+    "network_requests": 0,
+    "coverage_upgraded": false,
+    "source": "tencent",
+    "batch_id": "tencent_20261207T031804Z_03485e3b",
+    "coverage": {
+      "version": "public-pagination-2.0",
+      "coverage_status": "partial",
+      "unique_listed_ids": 2002,
+      "listed_rows": 2015,
+      "reported_totals": [
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "business_total_changed_or_missing",
+        "duplicate_id_across_pages"
+      ]
+    },
+    "raw_manifest_sha256": "b4614f3896fa3a7a3954dc1efb0790cad04f0daa9fa5b3b41701a5bb7997fdad"
+  },
+  "netease": {
+    "version": "same-batch-transport-recovery-1.0",
+    "failed_attempts_preserved": 0,
+    "recovered_attempts": 0,
+    "recoveries": [],
+    "network_requests": 0,
+    "coverage_upgraded": false,
+    "source": "netease",
+    "batch_id": "netease_20261207T031804Z_de9121d3",
+    "coverage": {
+      "version": "public-pagination-2.0",
+      "coverage_status": "partial",
+      "unique_listed_ids": 2529,
+      "listed_rows": 2539,
+      "reported_totals": [
+        2539,
+        2540,
+        2541,
+        2542,
+        2543,
+        2544,
+        2545
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "business_total_changed_or_missing",
+        "duplicate_id_across_pages"
+      ]
+    },
+    "raw_manifest_sha256": "6e1c8abc654fa8a8599bf6bf94ea488f945e6b48518933b0fa745233ef452461"
+  },
+  "jd": {
+    "version": "same-batch-transport-recovery-1.0",
+    "failed_attempts_preserved": 0,
+    "recovered_attempts": 0,
+    "recoveries": [],
+    "network_requests": 0,
+    "coverage_upgraded": false,
+    "source": "jd",
+    "batch_id": "jd_20261207T031804Z_32576c7e",
+    "coverage": {
+      "version": "public-pagination-2.0",
+      "coverage_status": "partial",
+      "unique_listed_ids": 1361,
+      "listed_rows": 1367,
+      "reported_totals": [
+        1367,
+        1368
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "business_total_changed_or_missing",
+        "duplicate_id_across_pages",
+        "page_length_disagrees_with_total"
+      ]
+    },
+    "raw_manifest_sha256": "a9baf3919c7b09f9d964abbaf8493c1b188e2bdb7347f802128f34d197400678"
+  },
+  "meituan": {
+    "version": "same-batch-transport-recovery-1.0",
+    "failed_attempts_preserved": 0,
+    "recovered_attempts": 0,
+    "recoveries": [],
+    "network_requests": 0,
+    "coverage_upgraded": false,
+    "source": "meituan",
+    "batch_id": "meituan_20261207T031804Z_c28bac0e",
+    "coverage": {
+      "version": "meituan-pagination-1.0",
+      "coverage_status": "complete",
+      "unique_listed_ids": 2796,
+      "listed_rows": 2796,
+      "reported_totals": [
+        2796
+      ],
+      "validated_last_page": true,
+      "reasons": []
+    },
+    "raw_manifest_sha256": "8bc7918d5d31c1b3a6bf1afe20a11653eb8f5dd2de2d33a7e333f91eff278143"
+  }
+}
