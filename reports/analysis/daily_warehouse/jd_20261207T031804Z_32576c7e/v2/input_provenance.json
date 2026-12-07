@@ -1,0 +1,21 @@
+{
+  "source": "jd",
+  "batch_id": "jd_20261207T031804Z_32576c7e",
+  "jobs_sha256": "5cc360b3f6f551c8a33ee7c805aa6385e6e88d0d4c5444991583cf28726e5338",
+  "manifest_sha256": "44fccb67c6358b0d8cc7d3534bee23e1d36e291b9d51d756c96441eecee97c37",
+  "dictionary_sha256": "1b66fbdf4d3eb86b772ac19b080757c49c94b7c81570d3c347d011226e6627be",
+  "dictionary_version": "skills-dict-0.2.0",
+  "rule_version": "skills-rules-0.3.1",
+  "body_hash_version": "skills-body-1.1",
+  "body_hash_fields": [
+    "description_raw",
+    "requirements_raw",
+    "additional_requirements_raw"
+  ],
+  "scope_version": "digital_jobs_cn_core_v3.1",
+  "scope_policy_sha256": "90ce440025fd5c1a9a797486d65dbada412734af669c5b64c4d46f85882c3e12",
+  "source_postings": 159,
+  "core_postings": 159,
+  "extraction_code_sha256": "f62c82e24b0168817d84598971ce5a138145ec62e9c7ac20544e1204034fec2a",
+  "review_status": "automated_evidence_not_human_labels"
+}

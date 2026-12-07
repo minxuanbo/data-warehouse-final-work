@@ -1,0 +1,476 @@
+{
+  "status": "passed",
+  "database": "recruitment_dw_dev_expansion_v1",
+  "source_set_version": "expansion-meituan-v1",
+  "started_at": "2026-12-07T05:18:15.171933+00:00",
+  "inputs": [
+    {
+      "source": "tencent",
+      "batch_id": "tencent_20261207T031804Z_03485e3b",
+      "load": {
+        "status": "loaded_trial",
+        "batch_id": "tencent_20261207T031804Z_03485e3b",
+        "jobs": 686,
+        "files": 892,
+        "issues": 1329,
+        "requests": 888
+      },
+      "repeat_load": "unchanged",
+      "analysis": {
+        "status": "prepared",
+        "analysis_path": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\reports\\analysis\\daily_warehouse\\tencent_20261207T031804Z_03485e3b\\v2",
+        "source_postings": 686,
+        "core_postings": 607,
+        "posting_skill_pairs": 1975,
+        "input_hash": "a48fb32006e4ae026714afbef5146d3732d8e79c3a3eb917b4bf16e5d796924b"
+      },
+      "integrated": {
+        "status": "ready",
+        "build_id": 36,
+        "jobs": 686,
+        "core_jobs": 607,
+        "evidence": 3465,
+        "bridge_rows": 3274
+      }
+    },
+    {
+      "source": "netease",
+      "batch_id": "netease_20261207T031804Z_de9121d3",
+      "load": {
+        "status": "loaded_trial",
+        "batch_id": "netease_20261207T031804Z_de9121d3",
+        "jobs": 444,
+        "files": 263,
+        "issues": 2095,
+        "requests": 259
+      },
+      "repeat_load": "unchanged",
+      "analysis": {
+        "status": "prepared",
+        "analysis_path": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\reports\\analysis\\daily_warehouse\\netease_20261207T031804Z_de9121d3\\v2",
+        "source_postings": 444,
+        "core_postings": 442,
+        "posting_skill_pairs": 1271,
+        "input_hash": "898a43cb0110563e231f5c88c9ee2d2604a598ae46da96490afa6e420c5a3c58"
+      },
+      "integrated": {
+        "status": "ready",
+        "build_id": 37,
+        "jobs": 444,
+        "core_jobs": 442,
+        "evidence": 2112,
+        "bridge_rows": 1996
+      }
+    },
+    {
+      "source": "jd",
+      "batch_id": "jd_20261207T031804Z_32576c7e",
+      "load": {
+        "status": "loaded_trial",
+        "batch_id": "jd_20261207T031804Z_32576c7e",
+        "jobs": 159,
+        "files": 143,
+        "issues": 1208,
+        "requests": 139
+      },
+      "repeat_load": "unchanged",
+      "analysis": {
+        "status": "prepared",
+        "analysis_path": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\reports\\analysis\\daily_warehouse\\jd_20261207T031804Z_32576c7e\\v2",
+        "source_postings": 159,
+        "core_postings": 159,
+        "posting_skill_pairs": 165,
+        "input_hash": "c2e319e3e8562e1cce172a67ec0ebdd8a4c30eee4cf3097d763ee41f3553c4da"
+      },
+      "integrated": {
+        "status": "ready",
+        "build_id": 38,
+        "jobs": 159,
+        "core_jobs": 159,
+        "evidence": 247,
+        "bridge_rows": 242
+      }
+    },
+    {
+      "source": "meituan",
+      "batch_id": "meituan_20261207T031804Z_c28bac0e",
+      "load": {
+        "status": "loaded_trial",
+        "batch_id": "meituan_20261207T031804Z_c28bac0e",
+        "jobs": 2796,
+        "files": 65,
+        "issues": 5,
+        "requests": 61
+      },
+      "repeat_load": "unchanged",
+      "analysis": {
+        "status": "prepared",
+        "analysis_path": "C:\\Users\\21051\\Desktop\\datawarehouse\\data-warehouse-final-work\\reports\\analysis\\daily_warehouse\\meituan_20261207T031804Z_c28bac0e\\v2",
+        "source_postings": 2796,
+        "core_postings": 367,
+        "posting_skill_pairs": 796,
+        "input_hash": "95b527b06d2531b6676b5a90681ecb3a2c4ba76c62e1b61ee2b1a0ad437684a9"
+      },
+      "integrated": {
+        "status": "ready",
+        "build_id": 39,
+        "jobs": 2796,
+        "core_jobs": 367,
+        "evidence": 1867,
+        "bridge_rows": 1789
+      }
+    }
+  ],
+  "selected_release_before": {
+    "release_id": 4,
+    "snapshot_rows": 4086,
+    "core_rows": 1620,
+    "skill_pairs": 4328,
+    "release_inputs": [
+      [
+        "jd_20261130T031805Z_8d964662",
+        14
+      ],
+      [
+        "meituan_20261130T031805Z_406faaee",
+        15
+      ],
+      [
+        "netease_20261130T031805Z_72ca7203",
+        13
+      ],
+      [
+        "tencent_20261130T031805Z_5c4151a9",
+        12
+      ]
+    ]
+  },
+  "candidate_release": {
+    "status": "ready",
+    "release_id": 10,
+    "channel": "sample",
+    "source_observations": 4085,
+    "dates": [
+      "2026-12-07"
+    ]
+  },
+  "subjects": {
+    "checked_at_utc": "2026-12-07T05:30:11.577612+00:00",
+    "status": "passed",
+    "database": "recruitment_dw_dev_expansion_v1",
+    "release_id": 10,
+    "checks": [
+      "snapshot_grain",
+      "structure_population",
+      "entry_population",
+      "skill_numerator",
+      "skill_denominator",
+      "partial_change_gate"
+    ],
+    "sources": {
+      "netease": {
+        "source_postings": 444,
+        "core_postings": 442,
+        "body_denominator": 442,
+        "posting_skill_pairs": 1271,
+        "dates": [
+          "2026-12-07"
+        ]
+      },
+      "jd": {
+        "source_postings": 159,
+        "core_postings": 159,
+        "body_denominator": 159,
+        "posting_skill_pairs": 165,
+        "dates": [
+          "2026-12-07"
+        ]
+      },
+      "tencent": {
+        "source_postings": 686,
+        "core_postings": 607,
+        "body_denominator": 607,
+        "posting_skill_pairs": 1975,
+        "dates": [
+          "2026-12-07"
+        ]
+      },
+      "meituan": {
+        "source_postings": 2796,
+        "core_postings": 367,
+        "body_denominator": 367,
+        "posting_skill_pairs": 796,
+        "dates": [
+          "2026-12-07"
+        ]
+      }
+    },
+    "standard_category_counts": {
+      "开发": 727,
+      "测试": 97,
+      "算法/AI": 621,
+      "运维/安全": 51,
+      "数据开发/分析": 62,
+      "待分类": 17
+    },
+    "top_skills": [
+      [
+        "Python",
+        396
+      ],
+      [
+        "C++",
+        377
+      ],
+      [
+        "Linux",
+        181
+      ],
+      [
+        "PyTorch",
+        178
+      ],
+      [
+        "RAG",
+        156
+      ],
+      [
+        "Unreal Engine",
+        152
+      ],
+      [
+        "Java",
+        145
+      ],
+      [
+        "C",
+        118
+      ],
+      [
+        "MySQL",
+        105
+      ],
+      [
+        "SQL",
+        94
+      ]
+    ],
+    "top_pairs": [
+      [
+        [
+          "C++",
+          "Python"
+        ],
+        190
+      ],
+      [
+        [
+          "C",
+          "C++"
+        ],
+        108
+      ],
+      [
+        [
+          "C++",
+          "Unreal Engine"
+        ],
+        101
+      ],
+      [
+        [
+          "PyTorch",
+          "Python"
+        ],
+        100
+      ],
+      [
+        [
+          "PyTorch",
+          "TensorFlow"
+        ],
+        81
+      ],
+      [
+        [
+          "C++",
+          "Linux"
+        ],
+        76
+      ],
+      [
+        [
+          "C++",
+          "Lua"
+        ],
+        64
+      ],
+      [
+        [
+          "MySQL",
+          "Redis"
+        ],
+        62
+      ],
+      [
+        [
+          "SGLang",
+          "vLLM"
+        ],
+        57
+      ],
+      [
+        [
+          "C",
+          "Python"
+        ],
+        56
+      ]
+    ],
+    "education": [
+      [
+        [
+          "jd",
+          "未注明"
+        ],
+        118
+      ],
+      [
+        [
+          "jd",
+          "本科"
+        ],
+        34
+      ],
+      [
+        [
+          "jd",
+          "硕士"
+        ],
+        7
+      ],
+      [
+        [
+          "meituan",
+          "未注明"
+        ],
+        128
+      ],
+      [
+        [
+          "meituan",
+          "本科"
+        ],
+        168
+      ],
+      [
+        [
+          "meituan",
+          "硕士"
+        ],
+        71
+      ],
+      [
+        [
+          "netease",
+          "不限"
+        ],
+        46
+      ],
+      [
+        [
+          "netease",
+          "冲突待确认"
+        ],
+        109
+      ],
+      [
+        [
+          "netease",
+          "本科"
+        ],
+        278
+      ],
+      [
+        [
+          "netease",
+          "硕士"
+        ],
+        9
+      ],
+      [
+        [
+          "tencent",
+          "博士"
+        ],
+        4
+      ],
+      [
+        [
+          "tencent",
+          "未注明"
+        ],
+        252
+      ],
+      [
+        [
+          "tencent",
+          "本科"
+        ],
+        268
+      ],
+      [
+        [
+          "tencent",
+          "硕士"
+        ],
+        83
+      ]
+    ],
+    "candidate": true,
+    "note": "Category mapping is automatic initial classification; no human-review accuracy claim."
+  },
+  "validation_issues": 0,
+  "daily_completeness": [
+    {
+      "release_id": 10,
+      "date_key": 20261207,
+      "source_posting_count": 4085,
+      "core_posting_count": 1575,
+      "skill_denominator": 1575,
+      "expected_source_count": 4,
+      "observed_source_count": 4,
+      "complete_source_count": 1,
+      "is_complete": false
+    }
+  ],
+  "meituan_history_rows": 2796,
+  "selected_release_after": {
+    "release_id": 4,
+    "snapshot_rows": 4086,
+    "core_rows": 1620,
+    "skill_pairs": 4328,
+    "release_inputs": [
+      [
+        "jd_20261130T031805Z_8d964662",
+        14
+      ],
+      [
+        "meituan_20261130T031805Z_406faaee",
+        15
+      ],
+      [
+        "netease_20261130T031805Z_72ca7203",
+        13
+      ],
+      [
+        "tencent_20261130T031805Z_5c4151a9",
+        12
+      ]
+    ]
+  },
+  "dbt_exit_code": 0,
+  "publication_changed": false,
+  "note": "Ready sample candidate for structure, skills and qualifications. Old Xiaomi releases retained. No cross-company trend stitching.",
+  "finished_at": "2026-12-07T05:30:12.171333+00:00"
+}
