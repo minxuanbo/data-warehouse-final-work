@@ -1,0 +1,134 @@
+{
+  "day": "2026-12-04",
+  "status": "history_only_missing_jd",
+  "input_revision": "a8bdf3da1449e86e0786079118993fe612b6211f",
+  "approved_sources": [
+    "tencent",
+    "netease",
+    "jd",
+    "meituan"
+  ],
+  "unavailable": [
+    {
+      "source": "jd",
+      "reason": "partial_error_pending_review"
+    }
+  ],
+  "batches": [
+    {
+      "source": "tencent",
+      "batch_id": "tencent_20261204T031804Z_055cd136",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 692,
+      "observation_rows": 692,
+      "request_and_coverage_proof": {
+        "version": "same-batch-transport-recovery-1.0",
+        "failed_attempts_preserved": 0,
+        "recovered_attempts": 0,
+        "recoveries": [],
+        "network_requests": 0,
+        "coverage_upgraded": false,
+        "source": "tencent",
+        "batch_id": "tencent_20261204T031804Z_055cd136",
+        "coverage": {
+          "version": "public-pagination-2.0",
+          "coverage_status": "partial",
+          "unique_listed_ids": 2016,
+          "listed_rows": 2026,
+          "reported_totals": [
+            2026,
+            2027,
+            2028,
+            2029,
+            2030,
+            2032
+          ],
+          "validated_last_page": true,
+          "reasons": [
+            "business_total_changed_or_missing",
+            "duplicate_id_across_pages"
+          ]
+        },
+        "raw_manifest_sha256": "489e8e1a98fb4532c72bf089d07a51728f3b15d6ad8f535cda429f532799c217"
+      },
+      "review_evidence_sha256": "695c84fdc7eba40ff8117784531e984fb80ba1c5ff9f6b88c0e14df3fa3e8e3c"
+    },
+    {
+      "source": "netease",
+      "batch_id": "netease_20261204T031804Z_0eea9676",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 447,
+      "observation_rows": 447,
+      "request_and_coverage_proof": {
+        "version": "same-batch-transport-recovery-1.0",
+        "failed_attempts_preserved": 0,
+        "recovered_attempts": 0,
+        "recoveries": [],
+        "network_requests": 0,
+        "coverage_upgraded": false,
+        "source": "netease",
+        "batch_id": "netease_20261204T031804Z_0eea9676",
+        "coverage": {
+          "version": "public-pagination-2.0",
+          "coverage_status": "partial",
+          "unique_listed_ids": 2543,
+          "listed_rows": 2559,
+          "reported_totals": [
+            2558,
+            2559
+          ],
+          "validated_last_page": true,
+          "reasons": [
+            "business_total_changed_or_missing",
+            "duplicate_id_across_pages"
+          ]
+        },
+        "raw_manifest_sha256": "642fdb52001531115ffff1361e1e0a2c4886b72a013d8db4f7a9ec62694bb2e4"
+      },
+      "review_evidence_sha256": "e6c47dcff0938e968469209097a69f6b7080b0f0088bbf17ef20594f8234d015"
+    },
+    {
+      "source": "meituan",
+      "batch_id": "meituan_20261204T031804Z_7dde6bfa",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 2805,
+      "observation_rows": 2805,
+      "request_and_coverage_proof": {
+        "version": "same-batch-transport-recovery-1.0",
+        "failed_attempts_preserved": 0,
+        "recovered_attempts": 0,
+        "recoveries": [],
+        "network_requests": 0,
+        "coverage_upgraded": false,
+        "source": "meituan",
+        "batch_id": "meituan_20261204T031804Z_7dde6bfa",
+        "coverage": {
+          "version": "meituan-pagination-1.0",
+          "coverage_status": "partial",
+          "unique_listed_ids": 2805,
+          "listed_rows": 2806,
+          "reported_totals": [
+            2805,
+            2806
+          ],
+          "validated_last_page": true,
+          "reasons": [
+            "business_total_changed_or_missing",
+            "duplicate_id_across_pages"
+          ]
+        },
+        "raw_manifest_sha256": "b1ecd9ac8de4459fa361dbd8b5a937466eee316658da5f3b3c39f2ab54de8f54"
+      },
+      "review_evidence_sha256": "b098e98fc39c2f9a4ce853d4a2b126b41eb610a88f17647b03382ad208d364d1"
+    }
+  ],
+  "accepted_history_rows": 3944,
+  "original_history_load_evidence": "reports/verification/daily_warehouse/20261204/recovery_v2/history_only.json",
+  "candidate_created": false,
+  "publication_release_during_load": 4,
+  "network_requests": 0,
+  "database_writes": 0
+}

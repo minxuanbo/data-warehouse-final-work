@@ -1,0 +1,44 @@
+{
+  "day": "2026-12-04",
+  "source": "jd",
+  "batch_id": "jd_20261204T031804Z_2111a9d4",
+  "batch_path": "data/jd/jd_20261204T031804Z_2111a9d4",
+  "status": "held_traversal_failure",
+  "manifest_sha256": "a527ece809edc05fbdad198f2b6f633c81c59b90cb12a5e61135a51dd95eadc5",
+  "validated_files": 152,
+  "request_count": 148,
+  "failed_http_or_business_requests": 0,
+  "stop_reason": "request_or_business_failure",
+  "identical_ordered_id_pages": [
+    {
+      "pages": [
+        145,
+        146
+      ],
+      "same_ordered_id_count": 8
+    }
+  ],
+  "coverage": {
+    "version": "public-pagination-2.0",
+    "coverage_status": "partial",
+    "unique_listed_ids": 1442,
+    "listed_rows": 1456,
+    "reported_totals": [
+      1448,
+      1456
+    ],
+    "validated_last_page": true,
+    "reasons": [
+      "business_total_changed_or_missing",
+      "duplicate_id_across_pages",
+      "error_pages",
+      "not_source_exhausted",
+      "page_length_disagrees_with_total"
+    ]
+  },
+  "output_observations_held": 163,
+  "candidate_created_for_day": false,
+  "coverage_upgraded": false,
+  "database_writes": 0,
+  "network_requests": 0
+}
