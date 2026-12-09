@@ -1,0 +1,61 @@
+{
+  "status": "passed",
+  "day": "2026-12-09",
+  "candidate": 12,
+  "source_metrics": {
+    "netease": {
+      "observations": 445,
+      "core": 443,
+      "body_denominator": 443,
+      "skill_pairs": 1267
+    },
+    "jd": {
+      "observations": 145,
+      "core": 145,
+      "body_denominator": 145,
+      "skill_pairs": 159
+    },
+    "tencent": {
+      "observations": 693,
+      "core": 611,
+      "body_denominator": 611,
+      "skill_pairs": 1983
+    },
+    "meituan": {
+      "observations": 2822,
+      "core": 373,
+      "body_denominator": 373,
+      "skill_pairs": 799
+    }
+  },
+  "history_counts": {
+    "ods.posting_record": 60443,
+    "dwd.fact_posting_observation": 60443
+  },
+  "coverage": [
+    {
+      "release_id": 12,
+      "date_key": 20261209,
+      "source_posting_count": 4105,
+      "core_posting_count": 1572,
+      "skill_denominator": 1572,
+      "expected_source_count": 4,
+      "observed_source_count": 4,
+      "complete_source_count": 1,
+      "is_complete": false
+    }
+  ],
+  "checks": [
+    "snapshot_grain",
+    "structure_population",
+    "entry_population",
+    "skill_numerator",
+    "skill_denominator",
+    "partial_change_gate"
+  ],
+  "dbt_checks_passed": 59,
+  "dbt_log_sha256": "22e2f60f67721b4f9eeb3c689aea72484638c674cc0f34ad224ae1acffb37422",
+  "published_sample_and_powerbi_pinned_release": 4,
+  "network_requests": 0,
+  "database_writes": 0
+}

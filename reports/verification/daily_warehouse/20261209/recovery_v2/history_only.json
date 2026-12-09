@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-12-09T05:18:09.035437+00:00",
+  "database": "recruitment_dw_dev_expansion_v1",
+  "input_revision": "b95a7a5a6da136ce0ddc4dc947767212ac978e5a",
+  "batches": [
+    {
+      "source": "netease",
+      "batch_id": "netease_20261209T031804Z_422c407e",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 445,
+      "observation_rows": 445
+    },
+    {
+      "source": "jd",
+      "batch_id": "jd_20261209T031804Z_d02dd1d3",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 145,
+      "observation_rows": 145
+    },
+    {
+      "source": "meituan",
+      "batch_id": "meituan_20261209T031804Z_a5700f36",
+      "first": "loaded_trial",
+      "repeated": "unchanged",
+      "ods_rows": 2806,
+      "observation_rows": 2806
+    }
+  ],
+  "selected_release_before": {
+    "release_id": 4,
+    "snapshot_rows": 4086,
+    "core_rows": 1620,
+    "skill_pairs": 4328,
+    "release_inputs": [
+      [
+        "jd_20261130T031805Z_8d964662",
+        14
+      ],
+      [
+        "meituan_20261130T031805Z_406faaee",
+        15
+      ],
+      [
+        "netease_20261130T031805Z_72ca7203",
+        13
+      ],
+      [
+        "tencent_20261130T031805Z_5c4151a9",
+        12
+      ]
+    ]
+  },
+  "selected_release_after": {
+    "release_id": 4,
+    "snapshot_rows": 4086,
+    "core_rows": 1620,
+    "skill_pairs": 4328,
+    "release_inputs": [
+      [
+        "jd_20261130T031805Z_8d964662",
+        14
+      ],
+      [
+        "meituan_20261130T031805Z_406faaee",
+        15
+      ],
+      [
+        "netease_20261130T031805Z_72ca7203",
+        13
+      ],
+      [
+        "tencent_20261130T031805Z_5c4151a9",
+        12
+      ]
+    ]
+  },
+  "scope": "New source observations in ODS/history only; not an analytical release or market-growth claim"
+}
