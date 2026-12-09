@@ -35,7 +35,7 @@ def checked_candidates(database):
         if not folder.is_dir() or len(folder.name) != 8 or not folder.name.isascii() or not folder.name.isdigit():
             continue
         day = date(int(folder.name[:4]), int(folder.name[4:6]), int(folder.name[6:]))
-        for run in (folder / 'recovery_v2', folder):
+        for run in (folder / 'supplemental_v1', folder / 'recovery_v2', folder):
             if not (run / 'closeout.json').is_file():
                 continue
             closeout = read_json(run / 'closeout.json')
