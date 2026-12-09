@@ -1,0 +1,79 @@
+{
+  "netease": {
+    "version": "same-batch-transport-recovery-1.0",
+    "failed_attempts_preserved": 0,
+    "recovered_attempts": 0,
+    "recoveries": [],
+    "network_requests": 0,
+    "coverage_upgraded": false,
+    "source": "netease",
+    "batch_id": "netease_20261209T031804Z_422c407e",
+    "coverage": {
+      "version": "public-pagination-2.0",
+      "coverage_status": "partial",
+      "unique_listed_ids": 2529,
+      "listed_rows": 2542,
+      "reported_totals": [
+        2542,
+        2543
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "business_total_changed_or_missing",
+        "duplicate_id_across_pages"
+      ]
+    },
+    "raw_manifest_sha256": "409f7175c5dd598caeb4a5ca6f9277af380b6a043537b99ba90dae042cfcbc69"
+  },
+  "jd": {
+    "version": "same-batch-transport-recovery-1.0",
+    "failed_attempts_preserved": 0,
+    "recovered_attempts": 0,
+    "recoveries": [],
+    "network_requests": 0,
+    "coverage_upgraded": false,
+    "source": "jd",
+    "batch_id": "jd_20261209T031804Z_d02dd1d3",
+    "coverage": {
+      "version": "public-pagination-2.0",
+      "coverage_status": "partial",
+      "unique_listed_ids": 1336,
+      "listed_rows": 1342,
+      "reported_totals": [
+        1342
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "duplicate_id_across_pages",
+        "unique_ids_do_not_match_business_total"
+      ]
+    },
+    "raw_manifest_sha256": "dcec11851fc2b5a2f95da68ad55991466d8c42fef986183bf4e420c080faedd5"
+  },
+  "meituan": {
+    "version": "same-batch-transport-recovery-1.0",
+    "failed_attempts_preserved": 0,
+    "recovered_attempts": 0,
+    "recoveries": [],
+    "network_requests": 0,
+    "coverage_upgraded": false,
+    "source": "meituan",
+    "batch_id": "meituan_20261209T031804Z_a5700f36",
+    "coverage": {
+      "version": "meituan-pagination-1.0",
+      "coverage_status": "partial",
+      "unique_listed_ids": 2806,
+      "listed_rows": 2819,
+      "reported_totals": [
+        2819,
+        2820
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "business_total_changed_or_missing",
+        "duplicate_id_across_pages"
+      ]
+    },
+    "raw_manifest_sha256": "c3b0a6db1438356b13877a90b76866d8df0cb053481e84271637c1a960d1972c"
+  }
+}
