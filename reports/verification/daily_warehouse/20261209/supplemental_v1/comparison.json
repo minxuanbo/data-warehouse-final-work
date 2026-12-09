@@ -1,0 +1,449 @@
+{
+  "day": "2026-12-09",
+  "version": "supplemental-warehouse-1.0",
+  "observed_sources": {
+    "tencent": {
+      "scheduled": {
+        "status": "partial_error_pending_review",
+        "eligible": false,
+        "batch_path": "data/tencent/tencent_20261209T031804Z_be58dc9a",
+        "coverage": {
+          "version": "public-pagination-2.0",
+          "coverage_status": "partial",
+          "unique_listed_ids": 1478,
+          "listed_rows": 1480,
+          "reported_totals": [
+            2033,
+            2034
+          ],
+          "validated_last_page": false,
+          "reasons": [
+            "business_total_changed_or_missing",
+            "duplicate_id_across_pages",
+            "error_pages",
+            "ids_not_fully_accounted",
+            "no_validated_last_data_page",
+            "not_source_exhausted",
+            "unprocessed_ids"
+          ]
+        },
+        "batch_id": "tencent_20261209T031804Z_be58dc9a",
+        "manifest_sha256": "2bb83b5cb37d4298348a9e89465774e5f2a557c4542ae9ab6506358c5dea4107",
+        "source_observations": 513,
+        "failed_requests": 5,
+        "stop_reason": "request_or_business_failure",
+        "observed_started_utc": "2026-12-09T03:18:04Z",
+        "observed_finished_utc": "2026-12-09T03:53:01Z",
+        "error_pages": [
+          {
+            "reason": "('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))"
+          }
+        ]
+      },
+      "supplemental": {
+        "status": "collected_pending_review",
+        "eligible": true,
+        "batch_path": "data/tencent/tencent_20261209T050055Z_61f1f1c1",
+        "coverage": {
+          "version": "public-pagination-2.0",
+          "coverage_status": "partial",
+          "unique_listed_ids": 2022,
+          "listed_rows": 2033,
+          "reported_totals": [
+            2033
+          ],
+          "validated_last_page": true,
+          "reasons": [
+            "duplicate_id_across_pages",
+            "unique_ids_do_not_match_business_total"
+          ]
+        },
+        "batch_id": "tencent_20261209T050055Z_61f1f1c1",
+        "manifest_sha256": "ce377f345cef209e9c9d5f089a8e7700dc576ea9b31db4b79f03513531dc933e",
+        "source_observations": 693,
+        "failed_requests": 3,
+        "stop_reason": "source_exhausted",
+        "observed_started_utc": "2026-12-09T05:00:55Z",
+        "observed_finished_utc": "2026-12-09T05:46:52Z",
+        "error_pages": [],
+        "request_proof": {
+          "version": "same-batch-transport-recovery-1.0",
+          "failed_attempts_preserved": 3,
+          "recovered_attempts": 3,
+          "recoveries": [
+            {
+              "failed_request_id": "req_00165",
+              "recovered_request_id": "req_00167",
+              "response_path": "raw/detail_2061700926892322816.json"
+            },
+            {
+              "failed_request_id": "req_00166",
+              "recovered_request_id": "req_00167",
+              "response_path": "raw/detail_2061700926892322816.json"
+            },
+            {
+              "failed_request_id": "req_00367",
+              "recovered_request_id": "req_00368",
+              "response_path": "raw/detail_2068941069860646912.json"
+            }
+          ],
+          "network_requests": 0,
+          "coverage_upgraded": false,
+          "source": "tencent",
+          "batch_id": "tencent_20261209T050055Z_61f1f1c1",
+          "coverage": {
+            "version": "public-pagination-2.0",
+            "coverage_status": "partial",
+            "unique_listed_ids": 2022,
+            "listed_rows": 2033,
+            "reported_totals": [
+              2033
+            ],
+            "validated_last_page": true,
+            "reasons": [
+              "duplicate_id_across_pages",
+              "unique_ids_do_not_match_business_total"
+            ]
+          },
+          "raw_manifest_sha256": "ce377f345cef209e9c9d5f089a8e7700dc576ea9b31db4b79f03513531dc933e"
+        }
+      },
+      "selected": "supplemental"
+    },
+    "netease": {
+      "scheduled": {
+        "status": "collected_pending_review",
+        "eligible": true,
+        "batch_path": "data/netease/netease_20261209T031804Z_422c407e",
+        "coverage": {
+          "version": "public-pagination-2.0",
+          "coverage_status": "partial",
+          "unique_listed_ids": 2529,
+          "listed_rows": 2542,
+          "reported_totals": [
+            2542,
+            2543
+          ],
+          "validated_last_page": true,
+          "reasons": [
+            "business_total_changed_or_missing",
+            "duplicate_id_across_pages"
+          ]
+        },
+        "batch_id": "netease_20261209T031804Z_422c407e",
+        "manifest_sha256": "52e679cd20e66e993b81e860397d6419393da849e75649745a67c52ff51ca558",
+        "source_observations": 445,
+        "failed_requests": 0,
+        "stop_reason": "source_exhausted",
+        "observed_started_utc": "2026-12-09T03:18:04Z",
+        "observed_finished_utc": "2026-12-09T03:31:08Z",
+        "error_pages": [],
+        "request_proof": {
+          "version": "same-batch-transport-recovery-1.0",
+          "failed_attempts_preserved": 0,
+          "recovered_attempts": 0,
+          "recoveries": [],
+          "network_requests": 0,
+          "coverage_upgraded": false,
+          "source": "netease",
+          "batch_id": "netease_20261209T031804Z_422c407e",
+          "coverage": {
+            "version": "public-pagination-2.0",
+            "coverage_status": "partial",
+            "unique_listed_ids": 2529,
+            "listed_rows": 2542,
+            "reported_totals": [
+              2542,
+              2543
+            ],
+            "validated_last_page": true,
+            "reasons": [
+              "business_total_changed_or_missing",
+              "duplicate_id_across_pages"
+            ]
+          },
+          "raw_manifest_sha256": "52e679cd20e66e993b81e860397d6419393da849e75649745a67c52ff51ca558"
+        }
+      },
+      "supplemental": {
+        "status": "collected_pending_review",
+        "eligible": true,
+        "batch_path": "data/netease/netease_20261209T050055Z_8136c3fd",
+        "coverage": {
+          "version": "public-pagination-2.0",
+          "coverage_status": "partial",
+          "unique_listed_ids": 2520,
+          "listed_rows": 2542,
+          "reported_totals": [
+            2541,
+            2542
+          ],
+          "validated_last_page": true,
+          "reasons": [
+            "business_total_changed_or_missing",
+            "duplicate_id_across_pages"
+          ]
+        },
+        "batch_id": "netease_20261209T050055Z_8136c3fd",
+        "manifest_sha256": "b732ef2cb2b69d24b6f2ccd57c0404e60925d42abd41b346c1232af63d4654a3",
+        "source_observations": 444,
+        "failed_requests": 2,
+        "stop_reason": "source_exhausted",
+        "observed_started_utc": "2026-12-09T05:00:55Z",
+        "observed_finished_utc": "2026-12-09T05:14:31Z",
+        "error_pages": [],
+        "request_proof": {
+          "version": "same-batch-transport-recovery-1.0",
+          "failed_attempts_preserved": 2,
+          "recovered_attempts": 2,
+          "recoveries": [
+            {
+              "failed_request_id": "req_00165",
+              "recovered_request_id": "req_00167",
+              "response_path": "raw/list_000160.json"
+            },
+            {
+              "failed_request_id": "req_00166",
+              "recovered_request_id": "req_00167",
+              "response_path": "raw/list_000160.json"
+            }
+          ],
+          "network_requests": 0,
+          "coverage_upgraded": false,
+          "source": "netease",
+          "batch_id": "netease_20261209T050055Z_8136c3fd",
+          "coverage": {
+            "version": "public-pagination-2.0",
+            "coverage_status": "partial",
+            "unique_listed_ids": 2520,
+            "listed_rows": 2542,
+            "reported_totals": [
+              2541,
+              2542
+            ],
+            "validated_last_page": true,
+            "reasons": [
+              "business_total_changed_or_missing",
+              "duplicate_id_across_pages"
+            ]
+          },
+          "raw_manifest_sha256": "b732ef2cb2b69d24b6f2ccd57c0404e60925d42abd41b346c1232af63d4654a3"
+        }
+      },
+      "selected": "scheduled"
+    },
+    "jd": {
+      "scheduled": {
+        "status": "collected_pending_review",
+        "eligible": true,
+        "batch_path": "data/jd/jd_20261209T031804Z_d02dd1d3",
+        "coverage": {
+          "version": "public-pagination-2.0",
+          "coverage_status": "partial",
+          "unique_listed_ids": 1336,
+          "listed_rows": 1342,
+          "reported_totals": [
+            1342
+          ],
+          "validated_last_page": true,
+          "reasons": [
+            "duplicate_id_across_pages",
+            "unique_ids_do_not_match_business_total"
+          ]
+        },
+        "batch_id": "jd_20261209T031804Z_d02dd1d3",
+        "manifest_sha256": "2eec20677cb4ebd163ba912f674f00649db6cdc82ff809ac684596186d6f8394",
+        "source_observations": 145,
+        "failed_requests": 0,
+        "stop_reason": "source_exhausted",
+        "observed_started_utc": "2026-12-09T03:18:04Z",
+        "observed_finished_utc": "2026-12-09T03:24:55Z",
+        "error_pages": [],
+        "request_proof": {
+          "version": "same-batch-transport-recovery-1.0",
+          "failed_attempts_preserved": 0,
+          "recovered_attempts": 0,
+          "recoveries": [],
+          "network_requests": 0,
+          "coverage_upgraded": false,
+          "source": "jd",
+          "batch_id": "jd_20261209T031804Z_d02dd1d3",
+          "coverage": {
+            "version": "public-pagination-2.0",
+            "coverage_status": "partial",
+            "unique_listed_ids": 1336,
+            "listed_rows": 1342,
+            "reported_totals": [
+              1342
+            ],
+            "validated_last_page": true,
+            "reasons": [
+              "duplicate_id_across_pages",
+              "unique_ids_do_not_match_business_total"
+            ]
+          },
+          "raw_manifest_sha256": "2eec20677cb4ebd163ba912f674f00649db6cdc82ff809ac684596186d6f8394"
+        }
+      },
+      "supplemental": {
+        "status": "collected_pending_review",
+        "eligible": true,
+        "batch_path": "data/jd/jd_20261209T050055Z_5c496f15",
+        "coverage": {
+          "version": "public-pagination-2.0",
+          "coverage_status": "partial",
+          "unique_listed_ids": 1338,
+          "listed_rows": 1344,
+          "reported_totals": [
+            1344
+          ],
+          "validated_last_page": true,
+          "reasons": [
+            "duplicate_id_across_pages",
+            "unique_ids_do_not_match_business_total"
+          ]
+        },
+        "batch_id": "jd_20261209T050055Z_5c496f15",
+        "manifest_sha256": "9791afc62052c3bfe51b47195d09f39c85d6536e8788e337a40139de7791958d",
+        "source_observations": 145,
+        "failed_requests": 0,
+        "stop_reason": "source_exhausted",
+        "observed_started_utc": "2026-12-09T05:00:55Z",
+        "observed_finished_utc": "2026-12-09T05:07:43Z",
+        "error_pages": [],
+        "request_proof": {
+          "version": "same-batch-transport-recovery-1.0",
+          "failed_attempts_preserved": 0,
+          "recovered_attempts": 0,
+          "recoveries": [],
+          "network_requests": 0,
+          "coverage_upgraded": false,
+          "source": "jd",
+          "batch_id": "jd_20261209T050055Z_5c496f15",
+          "coverage": {
+            "version": "public-pagination-2.0",
+            "coverage_status": "partial",
+            "unique_listed_ids": 1338,
+            "listed_rows": 1344,
+            "reported_totals": [
+              1344
+            ],
+            "validated_last_page": true,
+            "reasons": [
+              "duplicate_id_across_pages",
+              "unique_ids_do_not_match_business_total"
+            ]
+          },
+          "raw_manifest_sha256": "9791afc62052c3bfe51b47195d09f39c85d6536e8788e337a40139de7791958d"
+        }
+      },
+      "selected": "scheduled"
+    },
+    "meituan": {
+      "scheduled": {
+        "status": "collected_pending_review",
+        "eligible": true,
+        "batch_path": "data/meituan/meituan_20261209T031804Z_a5700f36",
+        "coverage": {
+          "version": "meituan-pagination-1.0",
+          "coverage_status": "partial",
+          "unique_listed_ids": 2806,
+          "listed_rows": 2819,
+          "reported_totals": [
+            2819,
+            2820
+          ],
+          "validated_last_page": true,
+          "reasons": [
+            "business_total_changed_or_missing",
+            "duplicate_id_across_pages"
+          ]
+        },
+        "batch_id": "meituan_20261209T031804Z_a5700f36",
+        "manifest_sha256": "4dbfa172e1a1d48a34e22e471c1dc08c3251ecb1498ea66d54bfe111158135d2",
+        "source_observations": 2806,
+        "failed_requests": 0,
+        "stop_reason": "source_exhausted",
+        "observed_started_utc": "2026-12-09T03:18:04Z",
+        "observed_finished_utc": "2026-12-09T03:21:09Z",
+        "error_pages": [],
+        "request_proof": {
+          "version": "same-batch-transport-recovery-1.0",
+          "failed_attempts_preserved": 0,
+          "recovered_attempts": 0,
+          "recoveries": [],
+          "network_requests": 0,
+          "coverage_upgraded": false,
+          "source": "meituan",
+          "batch_id": "meituan_20261209T031804Z_a5700f36",
+          "coverage": {
+            "version": "meituan-pagination-1.0",
+            "coverage_status": "partial",
+            "unique_listed_ids": 2806,
+            "listed_rows": 2819,
+            "reported_totals": [
+              2819,
+              2820
+            ],
+            "validated_last_page": true,
+            "reasons": [
+              "business_total_changed_or_missing",
+              "duplicate_id_across_pages"
+            ]
+          },
+          "raw_manifest_sha256": "4dbfa172e1a1d48a34e22e471c1dc08c3251ecb1498ea66d54bfe111158135d2"
+        }
+      },
+      "supplemental": {
+        "status": "collected_pending_review",
+        "eligible": true,
+        "batch_path": "data/meituan/meituan_20261209T050055Z_4d28beaa",
+        "coverage": {
+          "version": "meituan-pagination-1.0",
+          "coverage_status": "complete",
+          "unique_listed_ids": 2822,
+          "listed_rows": 2822,
+          "reported_totals": [
+            2822
+          ],
+          "validated_last_page": true,
+          "reasons": []
+        },
+        "batch_id": "meituan_20261209T050055Z_4d28beaa",
+        "manifest_sha256": "57d9d4efc99755720598cc9057c2b95d045469d23a3b616e5fc8c728f66e96d2",
+        "source_observations": 2822,
+        "failed_requests": 0,
+        "stop_reason": "source_exhausted",
+        "observed_started_utc": "2026-12-09T05:00:55Z",
+        "observed_finished_utc": "2026-12-09T05:04:00Z",
+        "error_pages": [],
+        "request_proof": {
+          "version": "same-batch-transport-recovery-1.0",
+          "failed_attempts_preserved": 0,
+          "recovered_attempts": 0,
+          "recoveries": [],
+          "network_requests": 0,
+          "coverage_upgraded": false,
+          "source": "meituan",
+          "batch_id": "meituan_20261209T050055Z_4d28beaa",
+          "coverage": {
+            "version": "meituan-pagination-1.0",
+            "coverage_status": "complete",
+            "unique_listed_ids": 2822,
+            "listed_rows": 2822,
+            "reported_totals": [
+              2822
+            ],
+            "validated_last_page": true,
+            "reasons": []
+          },
+          "raw_manifest_sha256": "57d9d4efc99755720598cc9057c2b95d045469d23a3b616e5fc8c728f66e96d2"
+        }
+      },
+      "selected": "supplemental"
+    }
+  },
+  "policy": "One eligible batch per approved source on the real date. Complete beats partial; ties keep scheduled.",
+  "independent_collection_rounds": true,
+  "automatic_publication": false
+}
