@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "published": 4,
+  "preview": {
+    "id": 13,
+    "day": "2026-12-10"
+  },
+  "frozenCheck": {
+    "release": 14,
+    "dates": [
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10"
+    ],
+    "checkedCoverageDates": [
+      "2026-11-30",
+      "2026-12-10"
+    ]
+  },
+  "observationDay": 20261130,
+  "observations": 4086,
+  "coreJobs": 1620,
+  "skillPairs": 4328,
+  "cohort": 213,
+  "developers": 100,
+  "body": 100,
+  "pythonOrJava": 52,
+  "pythonAndJava": 3,
+  "desktopAndMobileWidths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "checks": [
+    "published and preview visibility",
+    "filtering",
+    "pivot rotation",
+    "skill denominator",
+    "skill intersection and union",
+    "job drill-through and raw SHA-256",
+    "qualification page and search",
+    "coverage matrix",
+    "manual refresh",
+    "automatic 30-second polling",
+    "same-origin requests",
+    "no page errors"
+  ]
+}
