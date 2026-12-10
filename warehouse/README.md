@@ -1,5 +1,7 @@
 # 数仓运行与交接说明
 
+**12 月 10 日冻结版复现入口**。组员从[交接步骤](../docs/组员交接_20261210.md)开始，在个人专用开发库使用 [reproduction_freeze_20261210.json](reproduction_freeze_20261210.json)。11 月 30 日的四来源命令继续用于单日回归。
+
 当前日常入口（2026-11-30更新）：11:18自动采集，13:15运行`scripts.daily_warehouse_v1`，根据冻结规则自动技术验收、版本化入仓及候选分析；自动任务截至12月10日。旧22:30任务已停用。当前执行计划见[12月20日收尾计划](../docs/项目收尾执行计划_20261220.md)。本页后续固定1579岗命令与数字是历史回归基线，不是日常新批的自动接入入口。正式Word、PPT、录屏继续暂缓。
 
 当天日志：`.local/daily_warehouse/latest.json`；分日结果：`reports/verification/daily_warehouse/YYYYMMDD/`。重试例子：`.\.venv-dbt\Scripts\python.exe -X utf8 -m scripts.daily_warehouse_v1 --day 2026-11-30`。脚本不会重写已接受批次或失败证据；规则指纹变化、访问限制、字段回放失败或他人已有Git暂存内容会保留原因并停止。自动验收仅为程序技术检查，不是人工签字。用户11月30日已明确确认并完成主库sample4及主Power BI固定4的切换；后续候选不会自动替换主报表。本次完整验收见`reports/verification/main_sample_20261130/`。

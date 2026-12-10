@@ -202,9 +202,12 @@ function App() {
               <button type="button" aria-pressed={view === 'preview'} onClick={() => switchView('preview')}>候选数据</button>
             </div>
             {view === 'preview' && candidates.length > 0 && <div className="candidate-picker">
-              <Field label="候选观察日" value={selectedCandidate?.id ?? ''} options={candidates.map((item) => item.id)}
+              <Field label="候选版本" value={selectedCandidate?.id ?? ''} options={candidates.map((item) => item.id)}
                 onChange={setCandidateId} empty={`跟随最新（${status.preview.day}）`}
-                format={(id) => candidates.find((item) => item.id === id).day} />
+                format={(id) => {
+                  const item = candidates.find((candidate) => candidate.id === id);
+                  return item.label ?? item.day;
+                }} />
             </div>}
           </div>
           <div className="toolbar-right">

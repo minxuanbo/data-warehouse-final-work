@@ -81,6 +81,7 @@ try {
   await page.getByRole('link', { name: '数据质量' }).click();
   await waitFor(page.getByRole('heading', { name: '来源覆盖' }));
   assert.equal(await page.locator('tbody tr').count(), latestDay.observed_source_count);
+  let frozenCheck = null;
   if (candidate) {
     await page.getByRole('button', { name: '候选数据' }).click();
     await waitFor(page.getByText('未发布候选 ' + candidate.id, { exact: true }));
@@ -91,7 +92,7 @@ try {
     for (const [day, observations, coreJobs] of [['2026-12-01', 4080, 1629], ['2026-12-02', 4100, 1619]]) {
       const historical = status.candidates.find((item) => item.day === day);
       if (!historical) continue;
-      await page.getByLabel('候选观察日', { exact: true }).selectOption(String(historical.id));
+      await page.getByLabel('候选版本', { exact: true }).selectOption(String(historical.id));
       await waitFor(page.getByText('未发布候选 ' + historical.id, { exact: true }));
       await waitFor(page.getByText(day + ' 观察', { exact: true }));
       assert.match(await page.getByRole('table').innerText(), /腾讯/);
@@ -102,7 +103,27 @@ try {
       assert.equal(await stat('核心岗位').textContent(), coreJobs.toLocaleString('zh-CN'));
       await page.getByRole('link', { name: '数据质量' }).click();
     }
-    await page.getByLabel('候选观察日', { exact: true }).selectOption('');
+    const frozen = status.candidates.find((item) => item.label?.startsWith('答辩冻结窗口'));
+    if (frozen) {
+      const manifest = JSON.parse(await readFile('../../warehouse/reproduction_freeze_20261210.json', 'utf8'));
+      const dates = Object.keys(manifest.included_days);
+      await page.getByLabel('候选版本', { exact: true }).selectOption(String(frozen.id));
+      await waitFor(page.getByText('未发布候选 ' + frozen.id, { exact: true }));
+      const dayPicker = page.getByLabel('观察日', { exact: true });
+      await waitFor(dayPicker);
+      const visibleDates = (await dayPicker.locator('option').allTextContents()).filter((text) => dates.includes(text));
+      assert.deepEqual(visibleDates, dates);
+      for (const day of [dates[0], dates.at(-1)]) {
+        await dayPicker.selectOption(day.replaceAll('-', ''));
+        await waitFor(page.getByText(day + ' 观察', { exact: true }));
+        const rows = await page.locator('table tbody tr td:first-of-type').allTextContents();
+        const expected = Object.values(manifest.included_days[day].sources)
+          .reduce((total, row) => total + row.source_postings, 0);
+        assert.equal(rows.reduce((total, value) => total + Number(value.replaceAll(',', '')), 0), expected);
+      }
+      frozenCheck = { release: frozen.id, dates, checkedCoverageDates: [dates[0], dates.at(-1)] };
+    }
+    await page.getByLabel('候选版本', { exact: true }).selectOption('');
   }
   const manualPoll = page.waitForResponse((reply) => reply.url().includes('/api/status') && reply.ok());
   await page.getByRole('button', { name: '刷新数据' }).click();
@@ -132,7 +153,7 @@ try {
   assert.deepEqual(errors, []);
   assert.deepEqual([...network], [new URL(base).origin]);
   const result = {
-    status: 'passed', published: status.published.id, preview: candidate, observationDay: latestDay.date_key,
+    status: 'passed', published: status.published.id, preview: candidate, frozenCheck, observationDay: latestDay.date_key,
     observations: latestDay.source_posting_count, coreJobs: latestDay.core_posting_count,
     skillPairs: data.jobs.filter((job) => job.date_key === latestDay.date_key).reduce((n, y) => n + y.skills.length, 0),
     cohort: cohort.length, developers: developers.length, body: body.length, pythonOrJava: expectedAny,

@@ -13,10 +13,12 @@ from urllib.parse import parse_qs, urlsplit
 
 import pyodbc
 
+from scripts.freeze_window_20261210 import EVIDENCE as FREEZE_EVIDENCE, FREEZE
 from scripts.web_dashboard_data import read_dashboard
 from warehouse.load import ROOT, connect
 from warehouse.release_build import records
 from warehouse.source_catalog import MEITUAN_SOURCES
+from warehouse.validate import digest
 
 DIST = ROOT / 'dashboards/web/dist'
 DAILY = ROOT / 'reports/verification/daily_warehouse'
@@ -54,6 +56,23 @@ def checked_candidates(database):
                 yield {'id': release, 'day': day.isoformat()}
 
 
+def checked_freeze(database, available):
+    result_path = FREEZE_EVIDENCE / 'candidate.json'
+    if not result_path.is_file() or not FREEZE.is_file():
+        return None
+    result = read_json(result_path)
+    rid = result['release_id']
+    if (result['database'] != database or result['status'] != 'passed' or result['dbt_exit_code'] != 0
+            or rid not in available or available[rid] != result['release_input_hash']
+            or digest(FREEZE.read_bytes()) != result['freeze_json_sha256']):
+        return None
+    manifest = read_json(FREEZE)
+    dates = list(manifest['included_days'])
+    if (set(manifest['expected_sources']) == MEITUAN_SOURCES and len(dates) > 1
+            and dates == result['dates'] and 'B04_unavailable' in result['checks']):
+        return {'id': rid, 'day': dates[-1], 'label': f'答辩冻结窗口（{dates[0]} 至 {dates[-1]}）'}
+
+
 def release_status(database):
     checked = list(checked_candidates(database))
     with closing(connect(database)) as conn:
@@ -61,11 +80,14 @@ def release_status(database):
         published = conn.execute(
             "SELECT release_id FROM audit.publication_pointer WHERE channel='sample'"
         ).fetchval()
-        ready = records(conn, "SELECT release_id FROM audit.model_build WHERE channel='sample' AND status='ready'")
+        ready = records(conn, "SELECT release_id,input_hash FROM audit.model_build WHERE channel='sample' AND status='ready'")
         published_before = records(conn, 'SELECT DISTINCT release_id FROM audit.publication_history')
-    available = {row['release_id'] for row in ready} - {row['release_id'] for row in published_before}
-    available.discard(published)
+    excluded = {published, *(row['release_id'] for row in published_before)}
+    available = {row['release_id']: row['input_hash'] for row in ready if row['release_id'] not in excluded}
     candidates = [ref for ref in checked if ref['id'] in available]
+    frozen = checked_freeze(database, available)
+    if frozen:
+        candidates.append(frozen)
     last = read_json(LATEST) if LATEST.is_file() else {}
     return {
         'published': {'id': published} if published is not None else None,

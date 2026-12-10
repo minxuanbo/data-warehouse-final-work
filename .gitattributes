@@ -45,3 +45,14 @@ warehouse/cd_policy.json -text
 /reports/verification/main_sample_20261130/** -text whitespace=cr-at-eol
 /reports/verification/main_sample_20261130/*.txt -whitespace
 /reports/verification/maintenance_*/** -text whitespace=cr-at-eol
+
+# Freeze and release hashes are checked against exact bytes.
+/warehouse/reproduction_freeze_20261210.json -text
+/reports/verification/freeze_20261210/**/*.json -text
+/reports/verification/freeze_20261210/*.dbt.txt -text -whitespace
+/warehouse/normalization.py text eol=lf
+/warehouse/qualifications.py text eol=lf
+/warehouse/release_build.py text eol=lf
+/warehouse/source_catalog.py text eol=lf
+/sql/004_release_schema.sql text eol=lf
+/sql/005_qualification_evidence.sql text eol=lf
