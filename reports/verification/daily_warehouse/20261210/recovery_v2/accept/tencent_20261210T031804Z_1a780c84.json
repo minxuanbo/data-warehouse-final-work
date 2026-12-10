@@ -1,0 +1,3499 @@
+{
+  "status": "passed_for_technical_acceptance",
+  "checked_at": "2026-12-10T05:16:16.068006+00:00",
+  "scope_review_version": "daily-software-title-1.0",
+  "source": "tencent",
+  "batch_id": "tencent_20261210T031804Z_1a780c84",
+  "jobs": 693,
+  "field_values_reconstructed": 14553,
+  "files_hashed": 900,
+  "request_attempts": 896,
+  "failed_attempts": 0,
+  "coverage_proof": {
+    "version": "public-pagination-2.0",
+    "coverage_status": "partial",
+    "unique_listed_ids": 2018,
+    "listed_rows": 2028,
+    "reported_totals": [
+      2028,
+      2029
+    ],
+    "validated_last_page": true,
+    "reasons": [
+      "business_total_changed_or_missing",
+      "duplicate_id_across_pages"
+    ]
+  },
+  "core_jobs": 611,
+  "scope_decisions": {
+    "2027658886831570944": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000001.json"
+    },
+    "2064594834597003264": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000001.json"
+    },
+    "1958073221844717568": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000001.json"
+    },
+    "2100835485801955328": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000001.json"
+    },
+    "1922205116874727424": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000001.json"
+    },
+    "2075441484701806592": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000002.json"
+    },
+    "2014276708835942400": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000002.json"
+    },
+    "2118623878107545600": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000002.json"
+    },
+    "2130855284510470144": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000002.json"
+    },
+    "2092449392501108736": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000002.json"
+    },
+    "1997832256168812544": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000003.json"
+    },
+    "1950032115714359296": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000003.json"
+    },
+    "2008789833664847872": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000003.json"
+    },
+    "1976944200704479232": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000003.json"
+    },
+    "2007768439787249664": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000003.json"
+    },
+    "2008479663327956992": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000003.json"
+    },
+    "2052284145601789952": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000004.json"
+    },
+    "2052284319824789504": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000004.json"
+    },
+    "2052284200551366656": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000004.json"
+    },
+    "2097970514055315456": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000004.json"
+    },
+    "2074756587444158464": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈开发工程师",
+      "raw_ref": "raw/list_000004.json"
+    },
+    "2072248646438666240": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000004.json"
+    },
+    "1958568465963044864": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000005.json"
+    },
+    "2074414767455518720": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000006.json"
+    },
+    "1940343174115491840": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000006.json"
+    },
+    "2097954502169767936": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000007.json"
+    },
+    "1901550591725875200": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000008.json"
+    },
+    "2040982136533712896": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000008.json"
+    },
+    "2063813057255223296": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000009.json"
+    },
+    "2067161117129617408": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000009.json"
+    },
+    "2130545897690542080": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000009.json"
+    },
+    "2061810859658887168": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 框架研发工程师",
+      "raw_ref": "raw/list_000009.json"
+    },
+    "1764494290471362560": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000010.json"
+    },
+    "2052679386385264640": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000010.json"
+    },
+    "1936679262442594304": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000010.json"
+    },
+    "2074683054592536576": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000010.json"
+    },
+    "2039169824982204416": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000011.json"
+    },
+    "1961707720809795584": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000011.json"
+    },
+    "2041352528490299392": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000011.json"
+    },
+    "2074478776548507648": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000012.json"
+    },
+    "2108125770894454784": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 系统架构师",
+      "raw_ref": "raw/list_000013.json"
+    },
+    "2037120831393525760": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000013.json"
+    },
+    "2086660240392241152": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000013.json"
+    },
+    "2038814818466689024": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000014.json"
+    },
+    "2102933911133929472": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000014.json"
+    },
+    "2078028283043299328": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000014.json"
+    },
+    "2127292001245380608": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000015.json"
+    },
+    "2072321535468810240": {
+      "is_core": true,
+      "reason": "标题明确软件平台或编程技术方向",
+      "raw_ref": "raw/list_000015.json"
+    },
+    "2097618245824724992": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000016.json"
+    },
+    "2097613233291702272": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000016.json"
+    },
+    "2108014529156923392": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台研发工程师",
+      "raw_ref": "raw/list_000016.json"
+    },
+    "2095435115055464448": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台研发工程师",
+      "raw_ref": "raw/list_000016.json"
+    },
+    "2127622733880799232": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000016.json"
+    },
+    "2130143458881613824": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000016.json"
+    },
+    "2130143456511832064": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000017.json"
+    },
+    "2130412143462498304": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000017.json"
+    },
+    "2130151404126515200": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000017.json"
+    },
+    "2125450209134821376": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000017.json"
+    },
+    "2130148265872769024": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000018.json"
+    },
+    "2129931826469449728": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000018.json"
+    },
+    "2129931828906340352": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000018.json"
+    },
+    "1936827497983352832": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000018.json"
+    },
+    "1976549654753599488": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000018.json"
+    },
+    "2125534670945959936": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000019.json"
+    },
+    "2072330929078190080": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 框架研发工程师",
+      "raw_ref": "raw/list_000019.json"
+    },
+    "2072607377244467200": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000019.json"
+    },
+    "2080186557356224512": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000019.json"
+    },
+    "2105251549516312576": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000019.json"
+    },
+    "1990560612077428736": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000020.json"
+    },
+    "2130200744098443264": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000020.json"
+    },
+    "2096953915974266880": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000020.json"
+    },
+    "2097270832681369600": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000021.json"
+    },
+    "1976128424510644224": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 框架开发工程师",
+      "raw_ref": "raw/list_000021.json"
+    },
+    "2101490748754145280": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000021.json"
+    },
+    "2101490751358808064": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈研发工程师",
+      "raw_ref": "raw/list_000022.json"
+    },
+    "2085632152413847552": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000022.json"
+    },
+    "2079454077317722112": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000022.json"
+    },
+    "2084268346076999680": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000022.json"
+    },
+    "2052685072754196480": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000022.json"
+    },
+    "2113462102973923328": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000023.json"
+    },
+    "2113462100310540288": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000023.json"
+    },
+    "2116136739608375296": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000023.json"
+    },
+    "2118179176891723776": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000024.json"
+    },
+    "2128668654940893184": {
+      "is_core": false,
+      "reason": "设计创作职责；AIGC工具使用不等于算法或软件研发",
+      "raw_ref": "raw/list_000025.json"
+    },
+    "2037467994921271296": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000026.json"
+    },
+    "2119283217256333312": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈开发工程师",
+      "raw_ref": "raw/list_000026.json"
+    },
+    "2038814816268873728": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000027.json"
+    },
+    "1967484294205169664": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000027.json"
+    },
+    "2078468631578198016": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000027.json"
+    },
+    "2061451043539169280": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000027.json"
+    },
+    "2070151600797827072": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000028.json"
+    },
+    "2097140299204837376": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000028.json"
+    },
+    "2095697889002176512": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000028.json"
+    },
+    "2110268821418979328": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000029.json"
+    },
+    "2080537756144156672": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000029.json"
+    },
+    "2091785106061701120": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000029.json"
+    },
+    "2036976620622999552": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000030.json"
+    },
+    "2121540742668267520": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000030.json"
+    },
+    "2122156551572733952": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 框架研发工程师",
+      "raw_ref": "raw/list_000030.json"
+    },
+    "2085294808083116032": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000030.json"
+    },
+    "2102933967144660992": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000030.json"
+    },
+    "2129007905511489536": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000031.json"
+    },
+    "2076875120449863680": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000031.json"
+    },
+    "2127905622459596800": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000031.json"
+    },
+    "2085188457096986624": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000031.json"
+    },
+    "1998671162179215360": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000031.json"
+    },
+    "2094710381053394944": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000031.json"
+    },
+    "2011617155061276672": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000032.json"
+    },
+    "2076584243550666752": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000033.json"
+    },
+    "2127418559989727232": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈研发工程师",
+      "raw_ref": "raw/list_000033.json"
+    },
+    "2127603018974277632": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端研发工程师",
+      "raw_ref": "raw/list_000033.json"
+    },
+    "2087735931724546048": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000034.json"
+    },
+    "1936827400029601792": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000034.json"
+    },
+    "2095697835549966336": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000034.json"
+    },
+    "1960611768854269952": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000035.json"
+    },
+    "2095054363822305280": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000035.json"
+    },
+    "2004181420859346944": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000035.json"
+    },
+    "2013876952615768064": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000035.json"
+    },
+    "2004181418607005696": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000035.json"
+    },
+    "2095048211722059776": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000036.json"
+    },
+    "2095053968454627328": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000036.json"
+    },
+    "2095051503260844032": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000036.json"
+    },
+    "1968873462378418176": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000036.json"
+    },
+    "2084637516971032576": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000036.json"
+    },
+    "2124354243220652032": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈开发工程师",
+      "raw_ref": "raw/list_000037.json"
+    },
+    "2059160518509379584": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000037.json"
+    },
+    "1670301957484453888": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000037.json"
+    },
+    "2091686248665235456": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000037.json"
+    },
+    "2084535921369329664": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000040.json"
+    },
+    "2094691641616154624": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000040.json"
+    },
+    "2095435240561623040": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000040.json"
+    },
+    "2091724429636841472": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000041.json"
+    },
+    "2095418906612248576": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000041.json"
+    },
+    "2102665620272361472": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈开发工程师",
+      "raw_ref": "raw/list_000041.json"
+    },
+    "2115001092596219904": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000042.json"
+    },
+    "1993913287074537472": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000042.json"
+    },
+    "1991009056084615168": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000042.json"
+    },
+    "2013876954679369728": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000042.json"
+    },
+    "2119629462948720640": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000043.json"
+    },
+    "2072330945872183296": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000043.json"
+    },
+    "2072607375201845248": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000044.json"
+    },
+    "2072607372890783744": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000044.json"
+    },
+    "2125924774877245440": {
+      "is_core": true,
+      "reason": "标题明确软件平台或编程技术方向",
+      "raw_ref": "raw/list_000044.json"
+    },
+    "1923261618968457216": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000045.json"
+    },
+    "2094760861490135040": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000045.json"
+    },
+    "2059914523263021056": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000045.json"
+    },
+    "2082710396749393920": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000046.json"
+    },
+    "2067065225080913920": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000046.json"
+    },
+    "2127351812087525376": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000046.json"
+    },
+    "2095063817066299392": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000046.json"
+    },
+    "2095065241003143168": {
+      "is_core": true,
+      "reason": "标题明确软件平台或编程技术方向",
+      "raw_ref": "raw/list_000046.json"
+    },
+    "2095061149577035776": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000046.json"
+    },
+    "2092937311057788928": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000047.json"
+    },
+    "2109484272145580032": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000047.json"
+    },
+    "2112015183055601664": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000048.json"
+    },
+    "2059914525578276864": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000048.json"
+    },
+    "2127334391381405696": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000048.json"
+    },
+    "2061700926892322816": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000048.json"
+    },
+    "2001341503481466880": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000048.json"
+    },
+    "2013144251273207808": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000048.json"
+    },
+    "2094785303813472256": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000049.json"
+    },
+    "1990262114463404032": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000049.json"
+    },
+    "1913052101655764992": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000049.json"
+    },
+    "1930885242768433152": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000049.json"
+    },
+    "2094770857091186688": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000049.json"
+    },
+    "2094760863792807936": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000049.json"
+    },
+    "2124795803548692480": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000050.json"
+    },
+    "2124795801040502784": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000050.json"
+    },
+    "2099340394696458240": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000050.json"
+    },
+    "2127376094863732736": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000050.json"
+    },
+    "2066729923632087040": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000051.json"
+    },
+    "2126567370939084800": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000051.json"
+    },
+    "2126567373229174784": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000051.json"
+    },
+    "2092538521884737536": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000051.json"
+    },
+    "2094685239933841408": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000051.json"
+    },
+    "2094682199537401856": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000052.json"
+    },
+    "2094695360348995584": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000052.json"
+    },
+    "2043890038449799168": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000052.json"
+    },
+    "2061654749727600640": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000052.json"
+    },
+    "2127292001945829376": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000052.json"
+    },
+    "1990986247778230272": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000052.json"
+    },
+    "2127288479753879552": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000052.json"
+    },
+    "2098260400775806976": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 服务端开发工程师",
+      "raw_ref": "raw/list_000053.json"
+    },
+    "1958076178912923648": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000053.json"
+    },
+    "2094265700456771584": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000053.json"
+    },
+    "2080195796250312704": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000055.json"
+    },
+    "2090022360525746176": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000055.json"
+    },
+    "1967856352005083136": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000056.json"
+    },
+    "1901550594292789248": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000056.json"
+    },
+    "2072477788216147968": {
+      "is_core": true,
+      "reason": "标题明确软件平台或编程技术方向",
+      "raw_ref": "raw/list_000056.json"
+    },
+    "2005542856462323712": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000057.json"
+    },
+    "2027658888916140032": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000057.json"
+    },
+    "2059914527440551936": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000058.json"
+    },
+    "1927639153244217344": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000058.json"
+    },
+    "1936827253514149888": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000058.json"
+    },
+    "2120820118580805632": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000058.json"
+    },
+    "2109534918714503168": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000059.json"
+    },
+    "1934984932162117632": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000060.json"
+    },
+    "1958073219999223808": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 框架研发工程师",
+      "raw_ref": "raw/list_000060.json"
+    },
+    "1945692266278551552": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000060.json"
+    },
+    "2026648959719735296": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000060.json"
+    },
+    "2082710399224033280": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000060.json"
+    },
+    "2082710402210381824": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000061.json"
+    },
+    "2082710392638976000": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000061.json"
+    },
+    "2099135598198697984": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000061.json"
+    },
+    "2082710394723545088": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000061.json"
+    },
+    "2126214672582623232": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000061.json"
+    },
+    "2126213163232964608": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台研发工程师",
+      "raw_ref": "raw/list_000061.json"
+    },
+    "2071430928898637824": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈研发工程师",
+      "raw_ref": "raw/list_000062.json"
+    },
+    "2034237425647255552": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000062.json"
+    },
+    "2026648914832293888": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000062.json"
+    },
+    "2077641750666719232": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000062.json"
+    },
+    "2082098244657262592": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000062.json"
+    },
+    "2091832458562682880": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000063.json"
+    },
+    "2092983717080510464": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000063.json"
+    },
+    "2092149663925977088": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000063.json"
+    },
+    "2082417763518955520": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000063.json"
+    },
+    "2048944910702379008": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000063.json"
+    },
+    "2093322000989859840": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000064.json"
+    },
+    "2064239874424352768": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000065.json"
+    },
+    "2112898585224982528": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000065.json"
+    },
+    "2109972727027904512": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000065.json"
+    },
+    "2109982523646980096": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈开发工程师",
+      "raw_ref": "raw/list_000065.json"
+    },
+    "1976459712002154496": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000065.json"
+    },
+    "2112811647805599744": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000066.json"
+    },
+    "2069700754796621824": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000067.json"
+    },
+    "2082308285108764672": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000067.json"
+    },
+    "2125787337215623168": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000067.json"
+    },
+    "2092600084561838080": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000067.json"
+    },
+    "2067452806960427008": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000068.json"
+    },
+    "2035012525405401088": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000068.json"
+    },
+    "2070518634735906816": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000068.json"
+    },
+    "2121174204811493376": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台研发工程师",
+      "raw_ref": "raw/list_000069.json"
+    },
+    "2112199650017718272": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端研发专家",
+      "raw_ref": "raw/list_000069.json"
+    },
+    "2070404302299643904": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000070.json"
+    },
+    "2070404306368118784": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000070.json"
+    },
+    "2070404304531013632": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000070.json"
+    },
+    "2081633907605942272": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000070.json"
+    },
+    "2092893584964628480": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000070.json"
+    },
+    "2080585829356580864": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000071.json"
+    },
+    "2080590451815133184": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000071.json"
+    },
+    "2098283820326502400": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000071.json"
+    },
+    "2044246233480069120": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000072.json"
+    },
+    "2044968720287297536": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000072.json"
+    },
+    "2081596607568195584": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000072.json"
+    },
+    "2125450265049083904": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000072.json"
+    },
+    "2092146386635243520": {
+      "is_core": true,
+      "reason": "标题明确软件平台或编程技术方向",
+      "raw_ref": "raw/list_000073.json"
+    },
+    "2080545122713518080": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000073.json"
+    },
+    "2091784383131463680": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000074.json"
+    },
+    "2070518632353542144": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000074.json"
+    },
+    "2070518636774342656": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000074.json"
+    },
+    "2122629120797093888": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000075.json"
+    },
+    "2122629118662197248": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000075.json"
+    },
+    "2122601265144971264": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000075.json"
+    },
+    "2122601216709148672": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000075.json"
+    },
+    "2122601212921688064": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000076.json"
+    },
+    "2122601132655296512": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000076.json"
+    },
+    "2092449390294904832": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000076.json"
+    },
+    "2092449394560516096": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000076.json"
+    },
+    "2092449396993212416": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000077.json"
+    },
+    "2125047991332159488": {
+      "is_core": false,
+      "reason": "设计创作职责；AIGC工具使用不等于算法或软件研发",
+      "raw_ref": "raw/list_000077.json"
+    },
+    "2092279866727776256": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000077.json"
+    },
+    "2118266933311877120": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000077.json"
+    },
+    "2112076044369571840": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000078.json"
+    },
+    "2119629464882294784": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000078.json"
+    },
+    "2080866356584169472": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000078.json"
+    },
+    "2080866359276912640": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000078.json"
+    },
+    "2091823342423289856": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000078.json"
+    },
+    "2124799769984548864": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈开发工程师",
+      "raw_ref": "raw/list_000079.json"
+    },
+    "2091785026114076672": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000079.json"
+    },
+    "2122587666636779520": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000079.json"
+    },
+    "2069315805996302336": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000080.json"
+    },
+    "2064981110395420672": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000080.json"
+    },
+    "2091790982050922496": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000080.json"
+    },
+    "2091790925369094144": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000080.json"
+    },
+    "2080545046582702080": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000080.json"
+    },
+    "2080544639538081792": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000080.json"
+    },
+    "2080545048625332224": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000080.json"
+    },
+    "2092149612814184448": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000081.json"
+    },
+    "1811226147589988352": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台研发工程师",
+      "raw_ref": "raw/list_000081.json"
+    },
+    "1930438817001635840": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000081.json"
+    },
+    "2092134936361484288": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000081.json"
+    },
+    "2124747252814757888": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000082.json"
+    },
+    "2124747259097821184": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000082.json"
+    },
+    "2124747261295636480": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000083.json"
+    },
+    "2124747257139081216": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000083.json"
+    },
+    "2124747248356208640": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000083.json"
+    },
+    "2124747255071293440": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000083.json"
+    },
+    "2046129304970096640": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000083.json"
+    },
+    "2036363308466073600": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000083.json"
+    },
+    "2102620761465466880": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000083.json"
+    },
+    "2092090904251908096": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000084.json"
+    },
+    "2092090907078868992": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000084.json"
+    },
+    "2110191895966826496": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000084.json"
+    },
+    "2124695003434496000": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000085.json"
+    },
+    "2090699892921118720": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000085.json"
+    },
+    "2068624480498003968": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000085.json"
+    },
+    "2101877681489625088": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000086.json"
+    },
+    "2101877445857820672": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000087.json"
+    },
+    "2009274767156334592": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000087.json"
+    },
+    "2109972730605645824": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000087.json"
+    },
+    "2119986711848206336": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000087.json"
+    },
+    "2091059890004082688": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000087.json"
+    },
+    "2091060441991262208": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000088.json"
+    },
+    "2091060154840825856": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000088.json"
+    },
+    "2009274773280018432": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000088.json"
+    },
+    "2034117544100655104": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000089.json"
+    },
+    "2089604837229641728": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000089.json"
+    },
+    "2109846092265996288": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈开发工程师",
+      "raw_ref": "raw/list_000090.json"
+    },
+    "2100383431103004672": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000090.json"
+    },
+    "2123662691158634496": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000090.json"
+    },
+    "2046443162679013376": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000091.json"
+    },
+    "2046088672834650112": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000091.json"
+    },
+    "2000481633232375808": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000091.json"
+    },
+    "2068941069860646912": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000091.json"
+    },
+    "2068941068765933568": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000091.json"
+    },
+    "2007743926701805568": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000091.json"
+    },
+    "2112508940502876160": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000092.json"
+    },
+    "2112508942931374080": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000092.json"
+    },
+    "2011617156839657472": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000092.json"
+    },
+    "1803020828879626240": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000092.json"
+    },
+    "1980268719548551168": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000092.json"
+    },
+    "2104760602634403840": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000092.json"
+    },
+    "1936112113181392896": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000093.json"
+    },
+    "2020723058859470848": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000093.json"
+    },
+    "2021521585860673536": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000093.json"
+    },
+    "2056671347148505088": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000094.json"
+    },
+    "2090623498723700736": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000094.json"
+    },
+    "2088458663969865728": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000094.json"
+    },
+    "2098253188510695424": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000094.json"
+    },
+    "2099340341776920576": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000095.json"
+    },
+    "2078639812935593984": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000096.json"
+    },
+    "2056993391002169344": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000096.json"
+    },
+    "2079125521983254528": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000096.json"
+    },
+    "2120442506620616704": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000096.json"
+    },
+    "1810211324303515648": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000097.json"
+    },
+    "2113177003082559488": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000098.json"
+    },
+    "2044972210678038528": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000098.json"
+    },
+    "2007768437438439424": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000098.json"
+    },
+    "2079038134749933568": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000099.json"
+    },
+    "2078468629443293184": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000099.json"
+    },
+    "2089991944880173056": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000101.json"
+    },
+    "2089728223888977920": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000102.json"
+    },
+    "2038450034349080576": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000102.json"
+    },
+    "2049487881189371904": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000102.json"
+    },
+    "2089544603412901888": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000102.json"
+    },
+    "2037411500376879104": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000102.json"
+    },
+    "2020821173599895552": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000103.json"
+    },
+    "2062097072978575360": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000103.json"
+    },
+    "2021416952777568256": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000103.json"
+    },
+    "1955829491829985280": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000103.json"
+    },
+    "2122504689126912000": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000104.json"
+    },
+    "2122503698335842304": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000104.json"
+    },
+    "2122347965157912576": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000104.json"
+    },
+    "2122348015627972608": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000104.json"
+    },
+    "2122666103573495808": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000104.json"
+    },
+    "2076490660172705792": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000104.json"
+    },
+    "2066810245954580480": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000104.json"
+    },
+    "1873621940523008000": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000105.json"
+    },
+    "2066685859809378304": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000105.json"
+    },
+    "2034532284522196992": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000105.json"
+    },
+    "2067515726658453504": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000106.json"
+    },
+    "2110578879772143616": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000106.json"
+    },
+    "2119715112666447872": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000106.json"
+    },
+    "2067104290106945536": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000106.json"
+    },
+    "2098252336337170432": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000106.json"
+    },
+    "2119685008418586624": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000107.json"
+    },
+    "2119685006426288128": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000107.json"
+    },
+    "1976128441346576384": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000107.json"
+    },
+    "1919951376599863296": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000107.json"
+    },
+    "2067065220651728896": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000107.json"
+    },
+    "2054531247396532224": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000107.json"
+    },
+    "2077214550939316224": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000107.json"
+    },
+    "1788096462568038400": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000108.json"
+    },
+    "2067065229401042944": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000108.json"
+    },
+    "2067065222975369216": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000108.json"
+    },
+    "2078318720920498176": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000109.json"
+    },
+    "2007656317103267840": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000109.json"
+    },
+    "2077312480664797184": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000110.json"
+    },
+    "2062097137205952512": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000110.json"
+    },
+    "2062097141408641024": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000110.json"
+    },
+    "2067065227102564352": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000110.json"
+    },
+    "1976128414842773504": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000111.json"
+    },
+    "2076940751543119872": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000111.json"
+    },
+    "2077292986491912192": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000111.json"
+    },
+    "2077293041282105344": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈开发工程师",
+      "raw_ref": "raw/list_000111.json"
+    },
+    "2118617283625664512": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈研发工程师",
+      "raw_ref": "raw/list_000112.json"
+    },
+    "2077641357278752768": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000112.json"
+    },
+    "1810211329928077312": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000112.json"
+    },
+    "2042427588500160512": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000112.json"
+    },
+    "2020723060671414272": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000112.json"
+    },
+    "2066702542833893376": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000113.json"
+    },
+    "2076872261968773120": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000113.json"
+    },
+    "2066702544654221312": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000113.json"
+    },
+    "2102663178751229952": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000113.json"
+    },
+    "2037411502792798208": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000113.json"
+    },
+    "2042527610751315968": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000114.json"
+    },
+    "2026189607191867392": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000115.json"
+    },
+    "2088463697747034112": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000115.json"
+    },
+    "2121086557418078208": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000115.json"
+    },
+    "2120809482392092672": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000115.json"
+    },
+    "2120809479330246656": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000115.json"
+    },
+    "2087100620363448320": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000115.json"
+    },
+    "2076588782953611264": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000116.json"
+    },
+    "2098594911686410240": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000116.json"
+    },
+    "2098253252868096000": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈开发工程师",
+      "raw_ref": "raw/list_000116.json"
+    },
+    "1935160167645683712": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000117.json"
+    },
+    "2077293039302393856": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000117.json"
+    },
+    "2088182151676870656": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 前端开发工程师",
+      "raw_ref": "raw/list_000118.json"
+    },
+    "2118266928710729728": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000118.json"
+    },
+    "2076669779162349568": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000118.json"
+    },
+    "2118602021094469632": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000118.json"
+    },
+    "2120780249947095040": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000119.json"
+    },
+    "2099774651340337152": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000119.json"
+    },
+    "2074396169051746304": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000119.json"
+    },
+    "2118164375071272960": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后端研发工程师",
+      "raw_ref": "raw/list_000119.json"
+    },
+    "1960556482487541760": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000120.json"
+    },
+    "2041324866405302272": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000120.json"
+    },
+    "2072885240124321792": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000120.json"
+    },
+    "1958073234469572608": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000120.json"
+    },
+    "2031289374469160960": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000120.json"
+    },
+    "2028415054453567488": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000121.json"
+    },
+    "2120929740708823040": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000121.json"
+    },
+    "2120808855029071872": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000121.json"
+    },
+    "2063913279272697856": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000121.json"
+    },
+    "1976128396710797312": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000121.json"
+    },
+    "1976128427379548160": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000121.json"
+    },
+    "2010916224795561984": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000122.json"
+    },
+    "1919951383084244992": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000122.json"
+    },
+    "2115355362180902912": {
+      "is_core": true,
+      "reason": "标题明确软件平台或编程技术方向",
+      "raw_ref": "raw/list_000122.json"
+    },
+    "2040982131504738304": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000122.json"
+    },
+    "2063913281596338176": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000123.json"
+    },
+    "2009467972866957312": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000124.json"
+    },
+    "1976541211254743040": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000124.json"
+    },
+    "2086789748948643840": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000124.json"
+    },
+    "2098594910914654208": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000125.json"
+    },
+    "2098594908700061696": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后端开发工程师",
+      "raw_ref": "raw/list_000125.json"
+    },
+    "2098594909744443392": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后端开发工程师",
+      "raw_ref": "raw/list_000125.json"
+    },
+    "2075037592683986944": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000125.json"
+    },
+    "2042191990493446144": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000126.json"
+    },
+    "2086656013209092096": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000126.json"
+    },
+    "2086789751029022720": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000126.json"
+    },
+    "1905178449329360896": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000127.json"
+    },
+    "2101515428282150912": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000127.json"
+    },
+    "2113523905925922816": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000127.json"
+    },
+    "2120340766067961856": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000127.json"
+    },
+    "2117825129072472064": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000128.json"
+    },
+    "2100466641904250880": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000128.json"
+    },
+    "2075502072886898688": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000128.json"
+    },
+    "1788096480758734848": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000128.json"
+    },
+    "1994221520314064896": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000129.json"
+    },
+    "2075441482017456128": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000129.json"
+    },
+    "2119990971918888960": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈研发工程师",
+      "raw_ref": "raw/list_000129.json"
+    },
+    "2053714330876297216": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000129.json"
+    },
+    "2117789747048001536": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000129.json"
+    },
+    "2117789745156374528": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台研发工程师",
+      "raw_ref": "raw/list_000130.json"
+    },
+    "2074111273825648640": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000130.json"
+    },
+    "1962418323614490624": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000130.json"
+    },
+    "2117190277168021504": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000130.json"
+    },
+    "2117190279269363712": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000130.json"
+    },
+    "2117190359745474560": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000130.json"
+    },
+    "1996725660873285632": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000131.json"
+    },
+    "2086728265619386368": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000131.json"
+    },
+    "1958073231227375616": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000131.json"
+    },
+    "2041324863637061632": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000131.json"
+    },
+    "2046589946659241984": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000132.json"
+    },
+    "1922120447667838976": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000132.json"
+    },
+    "2075037597444521984": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000132.json"
+    },
+    "1907282625777737728": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000132.json"
+    },
+    "2113227819223003136": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000133.json"
+    },
+    "2115329891506499584": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000133.json"
+    },
+    "2084242272450424832": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000133.json"
+    },
+    "2084242224543084544": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000133.json"
+    },
+    "2086660245152776192": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000134.json"
+    },
+    "2118553020076834816": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000135.json"
+    },
+    "2118589234158944256": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000135.json"
+    },
+    "2100396691214745600": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000136.json"
+    },
+    "2100399124452130816": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000136.json"
+    },
+    "2115698806090805248": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000136.json"
+    },
+    "2118244734064570368": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000136.json"
+    },
+    "2117825034327339008": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 框架研发工程师",
+      "raw_ref": "raw/list_000136.json"
+    },
+    "2117825027947802624": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000136.json"
+    },
+    "2115001234858622976": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000137.json"
+    },
+    "2096891189017096192": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000137.json"
+    },
+    "2118272142553559040": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000138.json"
+    },
+    "2117825036860698624": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000138.json"
+    },
+    "2117825030359527424": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000138.json"
+    },
+    "2115333813881188352": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000138.json"
+    },
+    "2115328186102493184": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000138.json"
+    },
+    "2115328188094787584": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000139.json"
+    },
+    "2072330940650270720": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000139.json"
+    },
+    "2117430093717618688": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000140.json"
+    },
+    "2112851436600733696": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000141.json"
+    },
+    "2117148325626163200": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000141.json"
+    },
+    "2117148293325828096": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000141.json"
+    },
+    "2114668850799886336": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000141.json"
+    },
+    "2114668853077393408": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000141.json"
+    },
+    "2114892055439392768": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000141.json"
+    },
+    "2112438865699717120": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000143.json"
+    },
+    "2113089267273216000": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000143.json"
+    },
+    "2117169901797027840": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000143.json"
+    },
+    "2117094389141647360": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000143.json"
+    },
+    "2111019425472884736": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000144.json"
+    },
+    "2112189784016470016": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000144.json"
+    },
+    "2113556933100351488": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000144.json"
+    },
+    "2116065338520158208": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000144.json"
+    },
+    "2116084604950720512": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000144.json"
+    },
+    "2098252450778759168": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000144.json"
+    },
+    "2115714592318603264": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000145.json"
+    },
+    "2099328213837856768": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈开发工程师",
+      "raw_ref": "raw/list_000146.json"
+    },
+    "2113089038390050816": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000146.json"
+    },
+    "2114892099144036352": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000147.json"
+    },
+    "2115304628043300864": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000148.json"
+    },
+    "2100123327883554816": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000148.json"
+    },
+    "2114963351808425984": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000149.json"
+    },
+    "2114645407819804672": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000149.json"
+    },
+    "2114645451792887808": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000149.json"
+    },
+    "2114572205189935104": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000150.json"
+    },
+    "2108442094254338048": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000150.json"
+    },
+    "2113112644033626112": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000150.json"
+    },
+    "2114542590786453504": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000151.json"
+    },
+    "2113548009236246528": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000151.json"
+    },
+    "2109545684914057216": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000151.json"
+    },
+    "2110518539122294784": {
+      "is_core": true,
+      "reason": "标题明确软件平台或编程技术方向",
+      "raw_ref": "raw/list_000151.json"
+    },
+    "2100407810012655616": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000152.json"
+    },
+    "2100383730874101760": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000152.json"
+    },
+    "2113606410410573824": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000152.json"
+    },
+    "2113576194787160064": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000152.json"
+    },
+    "2110653068445134848": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000153.json"
+    },
+    "2110621118984531968": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000153.json"
+    },
+    "2110620275749076992": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000153.json"
+    },
+    "2113089274038628352": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000153.json"
+    },
+    "2113089272218300416": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000153.json"
+    },
+    "2113089269949186048": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000153.json"
+    },
+    "2113112646369853440": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000154.json"
+    },
+    "2108741444050268160": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000154.json"
+    },
+    "2110256329754062848": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000155.json"
+    },
+    "2112458159451979776": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000155.json"
+    },
+    "2102953118521274368": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000156.json"
+    },
+    "2108404400027512832": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000156.json"
+    },
+    "2112508937835294720": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000156.json"
+    },
+    "2112508935415181312": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000157.json"
+    },
+    "2112508932995067904": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000157.json"
+    },
+    "2108542690080768000": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000157.json"
+    },
+    "2112473204512702464": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000157.json"
+    },
+    "2108585609361797120": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000157.json"
+    },
+    "2112426655820726272": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000158.json"
+    },
+    "2109837871568564224": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000158.json"
+    },
+    "2112361077181427712": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000158.json"
+    },
+    "2098332758412804096": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000158.json"
+    },
+    "2105251552037089280": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台研发工程师",
+      "raw_ref": "raw/list_000158.json"
+    },
+    "2098332756202401792": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000158.json"
+    },
+    "2109837811703263232": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000158.json"
+    },
+    "2112372156364140544": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 框架研发工程师",
+      "raw_ref": "raw/list_000158.json"
+    },
+    "2112367450493468672": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000159.json"
+    },
+    "2112367487340429312": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000159.json"
+    },
+    "2098253255363702784": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈开发工程师",
+      "raw_ref": "raw/list_000159.json"
+    },
+    "2102397717010624512": {
+      "is_core": true,
+      "reason": "标题明确软件平台或编程技术方向",
+      "raw_ref": "raw/list_000159.json"
+    },
+    "2112136844383793152": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000160.json"
+    },
+    "2112136759986012160": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000160.json"
+    },
+    "2112015111257505792": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000160.json"
+    },
+    "2111994000482414592": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000162.json"
+    },
+    "2111749161903894528": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000163.json"
+    },
+    "2100835370852855808": {
+      "is_core": true,
+      "reason": "标题明确软件平台或编程技术方向",
+      "raw_ref": "raw/list_000163.json"
+    },
+    "2111019427544870912": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000163.json"
+    },
+    "2100891686417907712": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000164.json"
+    },
+    "2100891684085870592": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000164.json"
+    },
+    "2108441874246316032": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000164.json"
+    },
+    "2110978732121567232": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000164.json"
+    },
+    "2110978734168387584": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000165.json"
+    },
+    "2110978736655613952": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000165.json"
+    },
+    "2110978738656292864": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000165.json"
+    },
+    "2043988683102777344": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000166.json"
+    },
+    "2001689019871813632": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后端开发工程师",
+      "raw_ref": "raw/list_000166.json"
+    },
+    "2108144612332974080": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000166.json"
+    },
+    "2108144321000816640": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000166.json"
+    },
+    "2110628351998869504": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000167.json"
+    },
+    "2110299617324351488": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000168.json"
+    },
+    "2102279767322701824": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈开发工程师",
+      "raw_ref": "raw/list_000169.json"
+    },
+    "2102933913356910592": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000169.json"
+    },
+    "2104523326599905280": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000169.json"
+    },
+    "2101503130079510528": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000169.json"
+    },
+    "2101503128963825664": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000169.json"
+    },
+    "2104523324230119424": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000170.json"
+    },
+    "2109827931642703872": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000170.json"
+    },
+    "2105251554616586240": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000170.json"
+    },
+    "2100045796681629696": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000170.json"
+    },
+    "2105679157043310592": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000171.json"
+    },
+    "2108854783036272640": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 框架研发工程师",
+      "raw_ref": "raw/list_000171.json"
+    },
+    "2099383903608553472": {
+      "is_core": true,
+      "reason": "标题明确软件平台或编程技术方向",
+      "raw_ref": "raw/list_000171.json"
+    },
+    "2108520197760663552": {
+      "is_core": false,
+      "reason": "非本期软件数据数字技术职责或管理/运营岗位",
+      "raw_ref": "raw/list_000172.json"
+    },
+    "2099730685832114176": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000172.json"
+    },
+    "2101507113946886144": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000172.json"
+    },
+    "2100047910967357440": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000172.json"
+    },
+    "2100835480995278848": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000172.json"
+    },
+    "2100835483444752384": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000172.json"
+    },
+    "2100835490176610304": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000172.json"
+    },
+    "2100835488054296576": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000172.json"
+    },
+    "2100835478730358784": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000173.json"
+    },
+    "2100835471780397056": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000173.json"
+    },
+    "2100835474477334528": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000173.json"
+    },
+    "2100835476603842560": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000173.json"
+    },
+    "2104460198444974080": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台研发工程师",
+      "raw_ref": "raw/list_000173.json"
+    },
+    "2104460196175851520": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台研发工程师",
+      "raw_ref": "raw/list_000173.json"
+    },
+    "2105251548329324544": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000174.json"
+    },
+    "2108125773377486848": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 系统架构师",
+      "raw_ref": "raw/list_000175.json"
+    },
+    "2100835469314142208": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000175.json"
+    },
+    "2101630018500341760": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000175.json"
+    },
+    "2100751656630267904": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000175.json"
+    },
+    "2100751659188797440": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000175.json"
+    },
+    "2100751653711036416": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000175.json"
+    },
+    "2105510758057164800": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000176.json"
+    },
+    "2100835467141496832": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000176.json"
+    },
+    "2104513138056675328": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 全栈开发专家",
+      "raw_ref": "raw/list_000176.json"
+    },
+    "2102218203940958208": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000178.json"
+    },
+    "2104449759719899136": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000178.json"
+    },
+    "2101697822352125952": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000178.json"
+    },
+    "2101697870813114368": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000178.json"
+    },
+    "2047410232166088704": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000179.json"
+    },
+    "2047410236825960448": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000179.json"
+    },
+    "2098260402944262144": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 服务端开发工程师",
+      "raw_ref": "raw/list_000179.json"
+    },
+    "2103026924338200576": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000179.json"
+    },
+    "2102975349318135808": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000179.json"
+    },
+    "2099353692665982976": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000180.json"
+    },
+    "2100123321357221888": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000180.json"
+    },
+    "2101890746188738560": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台开发工程师",
+      "raw_ref": "raw/list_000180.json"
+    },
+    "2098260405263712256": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000181.json"
+    },
+    "2098260398326329344": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000181.json"
+    },
+    "2102462973938417664": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000181.json"
+    },
+    "2102462978543763456": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000181.json"
+    },
+    "2098252452842352640": {
+      "is_core": true,
+      "reason": "标题明确软件平台或编程技术方向",
+      "raw_ref": "raw/list_000181.json"
+    },
+    "2101876720834621440": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000181.json"
+    },
+    "2099548760744050688": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000182.json"
+    },
+    "2100902021447200768": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000182.json"
+    },
+    "2100835555658084352": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000182.json"
+    },
+    "2100835549295325184": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000182.json"
+    },
+    "2100835547202367488": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000183.json"
+    },
+    "2100835551291813888": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000183.json"
+    },
+    "2100835553435103232": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000183.json"
+    },
+    "2100835562503192576": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000183.json"
+    },
+    "2097961426047123456": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 客户端开发工程师",
+      "raw_ref": "raw/list_000183.json"
+    },
+    "2100502397540548608": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000183.json"
+    },
+    "2100605726455148544": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000184.json"
+    },
+    "2100123159490637824": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000184.json"
+    },
+    "2099827030479777792": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000184.json"
+    },
+    "2096941304775884800": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000185.json"
+    },
+    "2099328402279546880": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台研发工程师",
+      "raw_ref": "raw/list_000185.json"
+    },
+    "2099328406809391104": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000185.json"
+    },
+    "2098332760807747584": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台研发工程师",
+      "raw_ref": "raw/list_000185.json"
+    },
+    "2099328404741603328": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台研发工程师",
+      "raw_ref": "raw/list_000185.json"
+    },
+    "2099353689729974272": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000186.json"
+    },
+    "2099332927883231232": {
+      "is_core": true,
+      "reason": "标题/来源类别与任职要求共同支持数字技术职责",
+      "raw_ref": "raw/list_000186.json"
+    },
+    "2099381579045584896": {
+      "is_core": true,
+      "reason": "新版标题职责复核：明确软件研发职能优先于营销/运营等部门前缀；依据 后台研发专家",
+      "raw_ref": "raw/list_000186.json"
+    },
+    "2098283818011242496": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000186.json"
+    },
+    "2099609161070456832": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000186.json"
+    },
+    "2098265310531600384": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000187.json"
+    },
+    "2098069031708966912": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000187.json"
+    },
+    "2095441701685608448": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000187.json"
+    },
+    "2077156254513541120": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000189.json"
+    },
+    "2079798639026421760": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000191.json"
+    },
+    "2060048494093320192": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000191.json"
+    },
+    "2079798633762570240": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000191.json"
+    },
+    "2082773271266373632": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000192.json"
+    },
+    "2043574951784640512": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000193.json"
+    },
+    "2079798628515491840": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000193.json"
+    },
+    "2079798622702190592": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000193.json"
+    },
+    "2079542264975245312": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000194.json"
+    },
+    "2076597566186893312": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000195.json"
+    },
+    "2029502206922883072": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000195.json"
+    },
+    "2001054765555015680": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000195.json"
+    },
+    "2002912013084418048": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000196.json"
+    },
+    "2066813070956740608": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000196.json"
+    },
+    "2064653849993592832": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000196.json"
+    },
+    "2057315507438268416": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000196.json"
+    },
+    "2062102036903800832": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000197.json"
+    },
+    "2056258524597628928": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000197.json"
+    },
+    "2049161781397602304": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000198.json"
+    },
+    "2030921554711445504": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000199.json"
+    },
+    "2016033453757325312": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000200.json"
+    },
+    "1877601288456282112": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000200.json"
+    },
+    "1996328613821173760": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000201.json"
+    },
+    "1976216090312855552": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000201.json"
+    },
+    "1852249246523224064": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000201.json"
+    },
+    "1985607970624524288": {
+      "is_core": true,
+      "reason": "标题明确数字技术方向",
+      "raw_ref": "raw/list_000201.json"
+    },
+    "1981455625703546880": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000202.json"
+    },
+    "1972592219001081856": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000202.json"
+    },
+    "1968938150176907264": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000202.json"
+    },
+    "1948689715007979520": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000203.json"
+    },
+    "1938739146692599808": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000203.json"
+    },
+    "1960890105157804032": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000203.json"
+    },
+    "1947255265967603712": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000203.json"
+    },
+    "1928396005867388928": {
+      "is_core": false,
+      "reason": "标题未明确属于本期数字技术方向，保守排除",
+      "raw_ref": "raw/list_000203.json"
+    },
+    "1839308966304178176": {
+      "is_core": false,
+      "reason": "来源明确为境外城市，不进入本期中国大陆核心范围",
+      "raw_ref": "raw/list_000203.json"
+    }
+  },
+  "human_annotation": false,
+  "review_actor": "Deterministic automated technical review authorized by user on 2026-11-30",
+  "acceptance_scope": "Collected subset and source lineage; not full market coverage or independent precision/recall",
+  "automatic_technical_review": true
+}

@@ -1,0 +1,80 @@
+{
+  "tencent": {
+    "version": "same-batch-transport-recovery-1.0",
+    "failed_attempts_preserved": 0,
+    "recovered_attempts": 0,
+    "recoveries": [],
+    "network_requests": 0,
+    "coverage_upgraded": false,
+    "source": "tencent",
+    "batch_id": "tencent_20261210T031804Z_1a780c84",
+    "coverage": {
+      "version": "public-pagination-2.0",
+      "coverage_status": "partial",
+      "unique_listed_ids": 2018,
+      "listed_rows": 2028,
+      "reported_totals": [
+        2028,
+        2029
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "business_total_changed_or_missing",
+        "duplicate_id_across_pages"
+      ]
+    },
+    "raw_manifest_sha256": "c3395b8c993641d6eca878840a71f6c9cb6a426b98dc4745769f6a00c5822b74"
+  },
+  "netease": {
+    "version": "same-batch-transport-recovery-1.0",
+    "failed_attempts_preserved": 0,
+    "recovered_attempts": 0,
+    "recoveries": [],
+    "network_requests": 0,
+    "coverage_upgraded": false,
+    "source": "netease",
+    "batch_id": "netease_20261210T031804Z_ee9e2abb",
+    "coverage": {
+      "version": "public-pagination-2.0",
+      "coverage_status": "partial",
+      "unique_listed_ids": 2497,
+      "listed_rows": 2528,
+      "reported_totals": [
+        2528
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "duplicate_id_across_pages",
+        "unique_ids_do_not_match_business_total"
+      ]
+    },
+    "raw_manifest_sha256": "5457c40687c78cf35b681d0476e93de6707042aad80e381b0805856230c734cf"
+  },
+  "meituan": {
+    "version": "same-batch-transport-recovery-1.0",
+    "failed_attempts_preserved": 0,
+    "recovered_attempts": 0,
+    "recoveries": [],
+    "network_requests": 0,
+    "coverage_upgraded": false,
+    "source": "meituan",
+    "batch_id": "meituan_20261210T031804Z_92882ca6",
+    "coverage": {
+      "version": "meituan-pagination-1.0",
+      "coverage_status": "partial",
+      "unique_listed_ids": 2840,
+      "listed_rows": 2842,
+      "reported_totals": [
+        2840,
+        2841,
+        2842
+      ],
+      "validated_last_page": true,
+      "reasons": [
+        "business_total_changed_or_missing",
+        "duplicate_id_across_pages"
+      ]
+    },
+    "raw_manifest_sha256": "a5e71c056a140ccffe3c53a7063a80f80d45532d5d67e2a89695e33e5bd94e25"
+  }
+}
