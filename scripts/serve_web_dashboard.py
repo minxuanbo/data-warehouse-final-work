@@ -140,16 +140,17 @@ class DashboardServer(ThreadingHTTPServer):
         finally:
             self.status_lock.release()
 
-    def snapshot(self, view, release_id):
+    def snapshot(self, view, release_id, selected_day=None):
+        cache_key = (release_id, selected_day)
         cache = self.snapshots[view]
-        cached = cache.get(release_id)
+        cached = cache.get(cache_key)
         if cached is not None:
             return cached
         with self.snapshot_locks[view]:
-            if release_id in cache:
-                return cache[release_id]
-            result = read_dashboard(self.database, release_id, candidate=view == 'preview')
-            cache[release_id] = result
+            if cache_key in cache:
+                return cache[cache_key]
+            result = read_dashboard(self.database, release_id, candidate=view == 'preview', selected_day=selected_day)
+            cache[cache_key] = result
             if len(cache) > 4:
                 del cache[next(iter(cache))]
             return result
@@ -225,7 +226,17 @@ class DashboardHandler(SimpleHTTPRequestHandler):
         if ref is None:
             self.json_response(409, {'error': '数仓版本已更新，请刷新当前视图。'})
             return
-        index, details = self.server.snapshot(view, ref['id'])
+        days = query.get('day', [])
+        if days == ['latest']:
+            selected_day = 'latest'
+        elif len(days) == 1 and len(days[0]) == 8 and days[0].isascii() and days[0].isdigit():
+            selected_day = int(days[0])
+        elif days:
+            self.json_response(400, {'error': '未知的观察日期。'})
+            return
+        else:
+            selected_day = None
+        index, details = self.server.snapshot(view, ref['id'], selected_day)
         if target.path == '/api/dashboard':
             self.json_response(200, index)
             return

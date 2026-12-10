@@ -83,8 +83,14 @@ def read_build(item):
     raise ValueError(f"No local analysis artifact matches build {item['build_id']}")
 
 
-def read_dashboard(database, release_id, *, candidate):
+def read_dashboard(database, release_id, *, candidate, selected_day=None):
     release, days, inputs, source_totals = release_inputs(database, release_id, candidate)
+    loaded_day = days[-1]['date_key'] if selected_day == 'latest' else selected_day
+    loaded_days = [day for day in days if loaded_day is None or day['date_key'] == loaded_day]
+    require(loaded_days, 'The release does not contain the requested observation date')
+    if loaded_day is not None:
+        inputs = [item for item in inputs if item['date_key'] == loaded_day]
+        source_totals = [item for item in source_totals if item['date_key'] == loaded_day]
     source_totals = {(item['date_key'], item['build_id']): item for item in source_totals}
     jobs = []
     details = {}
@@ -147,10 +153,10 @@ def read_dashboard(database, release_id, *, candidate):
                 'Per-source dashboard population differs from daily fact')
         reported[item['date_key']] += len(enriched)
     require(not source_totals, 'Unmatched observations in daily fact')
-    for day in days:
+    for day in loaded_days:
         subset = [job for job in jobs if job['date_key'] == day['date_key']]
         require((reported[day['date_key']], len(subset), sum(job['body_valid'] for job in subset))
                 == (day['source_posting_count'], day['core_posting_count'], day['skill_denominator']),
                 'Dashboard totals differ from ADS daily summary')
     jobs.sort(key=lambda job: (job['date_key'], job['source'], job['title_raw'], job['key']))
-    return {'release': release, 'days': days, 'inputs': inputs, 'jobs': jobs}, details
+    return {'release': release, 'days': days, 'inputs': inputs, 'jobs': jobs, 'loadedDay': loaded_day}, details

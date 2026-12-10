@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "database": "recruitment_dw_dev_expansion_v1",
+  "release_id": 14,
+  "release_input_hash": "a0dd240ec750a1c9f4fb36a737bcf44ea120ed940a8072946647c507350be9df",
+  "freeze_json_sha256": "67cd871d9d88a53f82ba5ee362656cdc68e8742549575489abd9b9714b9b87f9",
+  "dbt_exit_code": 0,
+  "sample_release": 4,
+  "checked_at": "2026-12-10T18:04:10.793964+08:00",
+  "checks": [
+    "source_day_batch_coverage",
+    "date_job_grain",
+    "city_skill_bridge_sets",
+    "qualification_and_observation_lineage",
+    "B01_structure",
+    "B02_skills_and_pairs",
+    "B03_entry",
+    "B04_unavailable"
+  ],
+  "source_observations": 40969,
+  "core_postings": 15930,
+  "posting_skill_pairs": 42583,
+  "dates": [
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+  ],
+  "complete_days": [],
+  "trend_comparable_days": []
+}

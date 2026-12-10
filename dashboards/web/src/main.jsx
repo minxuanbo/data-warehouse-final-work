@@ -30,6 +30,7 @@ function App() {
   const [page, setPage] = useState(pageFromHash);
   const [view, setView] = useState(() => localStorage.getItem('warehouse-web-view') === 'preview' ? 'preview' : 'published');
   const [candidateId, setCandidateId] = useState('');
+  const [dayChoice, setDayChoice] = useState(null);
   const [status, setStatus] = useState(null);
   const [connection, setConnection] = useState({ loading: true, time: null, error: '' });
   const [refresh, setRefresh] = useState(0);
@@ -41,7 +42,9 @@ function App() {
   const candidates = status?.candidates ?? [];
   const selectedCandidate = candidates.find((item) => String(item.id) === candidateId);
   const release = (view === 'preview' ? selectedCandidate ?? status?.preview : status?.published)?.id;
-  const dataKey = `${view}:${release}`;
+  const versionKey = `${view}:${release}`;
+  const requestedDay = dayChoice?.version === versionKey ? dayChoice.day : 'latest';
+  const dataKey = `${versionKey}:${requestedDay}`;
   const data = index?.key === dataKey ? index.data : null;
 
   useEffect(() => {
@@ -91,11 +94,11 @@ function App() {
     setDataError('');
     function load() {
       const signal = AbortSignal.any([controller.signal, AbortSignal.timeout(90_000)]);
-      api('/api/dashboard', { view, release }, signal).then((snapshot) => {
+      api('/api/dashboard', { view, release, day: requestedDay }, signal).then((snapshot) => {
         setDataError('');
         setIndex({ key: dataKey, data: snapshot });
         setFilters((previous) => {
-          const day = snapshot.days.some((item) => item.date_key === previous.day) ? previous.day : snapshot.days.at(-1).date_key;
+          const day = snapshot.loadedDay;
           const jobs = snapshot.jobs.filter((job) => job.date_key === day);
           const retain = (value, exists) => value && exists ? value : '';
           const places = jobs.flatMap((job) => job.cities);
@@ -117,7 +120,7 @@ function App() {
     }
     load();
     return () => { controller.abort(); window.clearTimeout(retry); };
-  }, [view, release, dataKey, refresh]);
+  }, [view, release, requestedDay, dataKey, refresh]);
 
   function switchView(next) {
     localStorage.setItem('warehouse-web-view', next);
@@ -127,6 +130,7 @@ function App() {
   }
 
   function setFilter(key, value) {
+    if (key === 'day') setDayChoice({ version: versionKey, day: value });
     setFilters((current) => ({
       ...current, ...(key === 'day' ? blank : {}), [key]: value, ...(key === 'province' ? { city: '' } : {}),
     }));
@@ -148,7 +152,7 @@ function App() {
     const request = { job, release, view };
     setEvidence({ request, job });
     try {
-      const detail = await api('/api/evidence', { view, release, key: job.key });
+      const detail = await api('/api/evidence', { view, release, day: requestedDay, key: job.key });
       setEvidence((current) => current?.request === request ? { ...current, detail } : current);
     } catch (error) {
       setEvidence((current) => current?.request === request ? { ...current, error: error.message } : current);

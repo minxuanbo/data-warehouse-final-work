@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "revision": "90a669608745695a935ca4be1a7838346cc80e75",
+  "checked_at": "2026-12-10T18:04:06.273773+08:00",
+  "clone_source": "https://github.com/minxuanbo/data-warehouse-final-work.git",
+  "same_machine": true,
+  "python_environment": "reused local .venv-dbt",
+  "database_written": false,
+  "freeze_json_sha256": "67cd871d9d88a53f82ba5ee362656cdc68e8742549575489abd9b9714b9b87f9",
+  "validated_batches": 40,
+  "checks": [
+    "frozen evidence and rule hashes",
+    "pinned revisions and raw manifests",
+    "run_pipeline dry-run; no discovered or pending batches",
+    "clean git status"
+  ]
+}

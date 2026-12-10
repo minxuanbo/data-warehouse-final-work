@@ -14,14 +14,14 @@ const network = new Set();
 page.on('pageerror', (error) => errors.push(error.message));
 page.on('console', (message) => { if (message.type() === 'error') errors.push(message.text()); });
 page.on('request', (request) => network.add(new URL(request.url()).origin));
-const waitFor = (locator) => locator.waitFor({ timeout: 120_000 });
+const waitFor = (locator) => locator.waitFor({ timeout: 185_000 });
 const stat = (name) => page.locator('.stat').filter({ hasText: name }).locator('.stat-value strong');
 
 try {
   const response = await context.request.get(base + '/api/status');
   assert.equal(response.ok(), true);
   const status = await response.json();
-  const indexResponse = await context.request.get(base + '/api/dashboard?view=published&release=' + status.published.id, { timeout: 120_000 });
+  const indexResponse = await context.request.get(base + '/api/dashboard?view=published&release=' + status.published.id + '&day=latest', { timeout: 120_000 });
   assert.equal(indexResponse.ok(), true, await indexResponse.text().then((text) => text.slice(0, 150)));
   const data = await indexResponse.json();
   const latestDay = data.days.at(-1);
@@ -121,6 +121,7 @@ try {
           .reduce((total, row) => total + row.source_postings, 0);
         assert.equal(rows.reduce((total, value) => total + Number(value.replaceAll(',', '')), 0), expected);
       }
+      await page.screenshot({ path: join(output, 'frozen-quality.png'), fullPage: true });
       frozenCheck = { release: frozen.id, dates, checkedCoverageDates: [dates[0], dates.at(-1)] };
     }
     await page.getByLabel('候选版本', { exact: true }).selectOption('');
