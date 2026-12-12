@@ -1,0 +1,564 @@
+{
+  "status": "passed",
+  "database": "recruitment_dw_dev_zhongyang_freeze_20261210",
+  "release_id": 1,
+  "source_counts": [
+    {
+      "source": "jd",
+      "source_postings": 1616,
+      "core_postings": 1612,
+      "body_denominator": 1612
+    },
+    {
+      "source": "meituan",
+      "source_postings": 27898,
+      "core_postings": 3676,
+      "body_denominator": 3676
+    },
+    {
+      "source": "netease",
+      "source_postings": 4467,
+      "core_postings": 4445,
+      "body_denominator": 4445
+    },
+    {
+      "source": "tencent",
+      "source_postings": 6988,
+      "core_postings": 6197,
+      "body_denominator": 6197
+    }
+  ],
+  "posting_skill_pairs": [
+    {
+      "source": "jd",
+      "posting_skill_pairs": 1767
+    },
+    {
+      "source": "meituan",
+      "posting_skill_pairs": 7941
+    },
+    {
+      "source": "netease",
+      "posting_skill_pairs": 12750
+    },
+    {
+      "source": "tencent",
+      "posting_skill_pairs": 20125
+    }
+  ],
+  "inputs": "tracked repository files at the pinned source revisions",
+  "pipeline": {
+    "started_at": "2026-12-12T12:34:34.724912+00:00",
+    "database": "recruitment_dw_dev_zhongyang_freeze_20261210",
+    "pending_batches": [],
+    "inputs": [
+      {
+        "batch_id": "tencent_20261130T031805Z_5c4151a9",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 1,
+          "jobs": 712,
+          "core_jobs": 637,
+          "evidence": 3591,
+          "bridge_rows": 3391
+        }
+      },
+      {
+        "batch_id": "netease_20261130T031805Z_72ca7203",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 2,
+          "jobs": 451,
+          "core_jobs": 448,
+          "evidence": 2109,
+          "bridge_rows": 1997
+        }
+      },
+      {
+        "batch_id": "jd_20261130T031805Z_8d964662",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 3,
+          "jobs": 178,
+          "core_jobs": 177,
+          "evidence": 325,
+          "bridge_rows": 317
+        }
+      },
+      {
+        "batch_id": "meituan_20261130T031805Z_406faaee",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 4,
+          "jobs": 2745,
+          "core_jobs": 358,
+          "evidence": 1817,
+          "bridge_rows": 1747
+        }
+      },
+      {
+        "batch_id": "tencent_20261201T031805Z_3787bc7d",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 5,
+          "jobs": 715,
+          "core_jobs": 638,
+          "evidence": 3621,
+          "bridge_rows": 3420
+        }
+      },
+      {
+        "batch_id": "netease_20261201T031805Z_d65da912",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 6,
+          "jobs": 459,
+          "core_jobs": 456,
+          "evidence": 2164,
+          "bridge_rows": 2047
+        }
+      },
+      {
+        "batch_id": "jd_20261201T031805Z_7add6bd9",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 7,
+          "jobs": 175,
+          "core_jobs": 174,
+          "evidence": 312,
+          "bridge_rows": 304
+        }
+      },
+      {
+        "batch_id": "meituan_20261201T031805Z_388e01ed",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 8,
+          "jobs": 2731,
+          "core_jobs": 361,
+          "evidence": 1836,
+          "bridge_rows": 1764
+        }
+      },
+      {
+        "batch_id": "tencent_20261202T031805Z_adc0cfd9",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 9,
+          "jobs": 710,
+          "core_jobs": 630,
+          "evidence": 3572,
+          "bridge_rows": 3374
+        }
+      },
+      {
+        "batch_id": "netease_20261202T031805Z_251f69f3",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 10,
+          "jobs": 453,
+          "core_jobs": 451,
+          "evidence": 2135,
+          "bridge_rows": 2020
+        }
+      },
+      {
+        "batch_id": "jd_20261202T031805Z_1b5a044d",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 11,
+          "jobs": 175,
+          "core_jobs": 174,
+          "evidence": 311,
+          "bridge_rows": 303
+        }
+      },
+      {
+        "batch_id": "meituan_20261202T031805Z_43c34048",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 12,
+          "jobs": 2762,
+          "core_jobs": 364,
+          "evidence": 1855,
+          "bridge_rows": 1782
+        }
+      },
+      {
+        "batch_id": "tencent_20261203T031803Z_00c1613f",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 13,
+          "jobs": 703,
+          "core_jobs": 624,
+          "evidence": 3535,
+          "bridge_rows": 3341
+        }
+      },
+      {
+        "batch_id": "netease_20261203T031803Z_921af1ed",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 14,
+          "jobs": 447,
+          "core_jobs": 445,
+          "evidence": 2113,
+          "bridge_rows": 1997
+        }
+      },
+      {
+        "batch_id": "jd_20261203T031803Z_67c859c3",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 15,
+          "jobs": 164,
+          "core_jobs": 163,
+          "evidence": 257,
+          "bridge_rows": 251
+        }
+      },
+      {
+        "batch_id": "meituan_20261203T031803Z_462b9785",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 16,
+          "jobs": 2766,
+          "core_jobs": 366,
+          "evidence": 1871,
+          "bridge_rows": 1797
+        }
+      },
+      {
+        "batch_id": "tencent_20261205T031804Z_37e628c9",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 17,
+          "jobs": 692,
+          "core_jobs": 613,
+          "evidence": 3505,
+          "bridge_rows": 3313
+        }
+      },
+      {
+        "batch_id": "netease_20261205T031804Z_bdb636c6",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 18,
+          "jobs": 443,
+          "core_jobs": 441,
+          "evidence": 2101,
+          "bridge_rows": 1985
+        }
+      },
+      {
+        "batch_id": "jd_20261205T031804Z_ecd7e9b6",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 19,
+          "jobs": 162,
+          "core_jobs": 162,
+          "evidence": 255,
+          "bridge_rows": 250
+        }
+      },
+      {
+        "batch_id": "meituan_20261205T031804Z_2b8c8daf",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 20,
+          "jobs": 2810,
+          "core_jobs": 370,
+          "evidence": 1878,
+          "bridge_rows": 1802
+        }
+      },
+      {
+        "batch_id": "tencent_20261206T031803Z_c70b13f9",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 21,
+          "jobs": 693,
+          "core_jobs": 614,
+          "evidence": 3500,
+          "bridge_rows": 3309
+        }
+      },
+      {
+        "batch_id": "netease_20261206T031803Z_7de92666",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 22,
+          "jobs": 443,
+          "core_jobs": 441,
+          "evidence": 2112,
+          "bridge_rows": 1996
+        }
+      },
+      {
+        "batch_id": "jd_20261206T031803Z_07745217",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 23,
+          "jobs": 162,
+          "core_jobs": 162,
+          "evidence": 255,
+          "bridge_rows": 250
+        }
+      },
+      {
+        "batch_id": "meituan_20261206T031803Z_2b85f8e3",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 24,
+          "jobs": 2809,
+          "core_jobs": 371,
+          "evidence": 1873,
+          "bridge_rows": 1797
+        }
+      },
+      {
+        "batch_id": "tencent_20261207T031804Z_03485e3b",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 25,
+          "jobs": 686,
+          "core_jobs": 607,
+          "evidence": 3465,
+          "bridge_rows": 3274
+        }
+      },
+      {
+        "batch_id": "netease_20261207T031804Z_de9121d3",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 26,
+          "jobs": 444,
+          "core_jobs": 442,
+          "evidence": 2112,
+          "bridge_rows": 1996
+        }
+      },
+      {
+        "batch_id": "jd_20261207T031804Z_32576c7e",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 27,
+          "jobs": 159,
+          "core_jobs": 159,
+          "evidence": 247,
+          "bridge_rows": 242
+        }
+      },
+      {
+        "batch_id": "meituan_20261207T031804Z_c28bac0e",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 28,
+          "jobs": 2796,
+          "core_jobs": 367,
+          "evidence": 1867,
+          "bridge_rows": 1789
+        }
+      },
+      {
+        "batch_id": "tencent_20261208T031804Z_e7604d78",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 29,
+          "jobs": 691,
+          "core_jobs": 612,
+          "evidence": 3483,
+          "bridge_rows": 3292
+        }
+      },
+      {
+        "batch_id": "netease_20261208T031804Z_a0194b85",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 30,
+          "jobs": 444,
+          "core_jobs": 442,
+          "evidence": 2087,
+          "bridge_rows": 1975
+        }
+      },
+      {
+        "batch_id": "jd_20261208T031804Z_72332438",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 31,
+          "jobs": 155,
+          "core_jobs": 155,
+          "evidence": 249,
+          "bridge_rows": 244
+        }
+      },
+      {
+        "batch_id": "meituan_20261208T031804Z_fd2e7d7c",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 32,
+          "jobs": 2817,
+          "core_jobs": 369,
+          "evidence": 1878,
+          "bridge_rows": 1799
+        }
+      },
+      {
+        "batch_id": "tencent_20261209T050055Z_61f1f1c1",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 33,
+          "jobs": 693,
+          "core_jobs": 611,
+          "evidence": 3502,
+          "bridge_rows": 3296
+        }
+      },
+      {
+        "batch_id": "netease_20261209T031804Z_422c407e",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 34,
+          "jobs": 445,
+          "core_jobs": 443,
+          "evidence": 2099,
+          "bridge_rows": 1987
+        }
+      },
+      {
+        "batch_id": "jd_20261209T031804Z_d02dd1d3",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 35,
+          "jobs": 145,
+          "core_jobs": 145,
+          "evidence": 237,
+          "bridge_rows": 234
+        }
+      },
+      {
+        "batch_id": "meituan_20261209T050055Z_4d28beaa",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 36,
+          "jobs": 2822,
+          "core_jobs": 373,
+          "evidence": 1877,
+          "bridge_rows": 1797
+        }
+      },
+      {
+        "batch_id": "tencent_20261210T031804Z_1a780c84",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 37,
+          "jobs": 693,
+          "core_jobs": 611,
+          "evidence": 3495,
+          "bridge_rows": 3287
+        }
+      },
+      {
+        "batch_id": "netease_20261210T031804Z_ee9e2abb",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 38,
+          "jobs": 438,
+          "core_jobs": 436,
+          "evidence": 2087,
+          "bridge_rows": 1976
+        }
+      },
+      {
+        "batch_id": "jd_20261210T093526Z_e0406492",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 39,
+          "jobs": 141,
+          "core_jobs": 141,
+          "evidence": 225,
+          "bridge_rows": 222
+        }
+      },
+      {
+        "batch_id": "meituan_20261210T031804Z_92882ca6",
+        "load": "loaded_trial",
+        "analysis": {
+          "status": "ready",
+          "build_id": 40,
+          "jobs": 2840,
+          "core_jobs": 377,
+          "evidence": 1881,
+          "bridge_rows": 1802
+        }
+      }
+    ],
+    "status": "passed",
+    "release": {
+      "status": "ready",
+      "release_id": 1,
+      "channel": "sample",
+      "source_observations": 40969,
+      "dates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ]
+    },
+    "publication": {
+      "status": "published",
+      "release_id": 1,
+      "previous_release_id": null,
+      "channel": "sample"
+    },
+    "finished_at": "2026-12-12T12:46:58.957803+00:00"
+  },
+  "powerbi_prepared": false
+}

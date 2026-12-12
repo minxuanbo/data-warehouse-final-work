@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "published": 1,
+  "preview": null,
+  "frozenCheck": null,
+  "observationDay": 20261210,
+  "observations": 4112,
+  "coreJobs": 1565,
+  "skillPairs": 4174,
+  "cohort": 219,
+  "developers": 98,
+  "body": 98,
+  "pythonOrJava": 50,
+  "pythonAndJava": 3,
+  "desktopAndMobileWidths": [
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "checks": [
+    "published and preview visibility",
+    "filtering",
+    "pivot rotation",
+    "skill denominator",
+    "skill intersection and union",
+    "job drill-through and raw SHA-256",
+    "qualification page and search",
+    "coverage matrix",
+    "manual refresh",
+    "automatic 30-second polling",
+    "same-origin requests",
+    "no page errors"
+  ]
+}
