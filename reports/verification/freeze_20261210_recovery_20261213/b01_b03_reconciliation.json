@@ -1,0 +1,110 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-13T02:26:57.213018+00:00",
+  "database": "recruitment_dw_dev_zhongyang_freeze_20261210",
+  "release_id": 1,
+  "analysis_date_key": 20261210,
+  "reference_case": "reports/analysis/business_cases_freeze_20261210/cases.json",
+  "B01": {
+    "core_cohort_jobs": 219,
+    "directions": {
+      "测试": 7,
+      "开发": 98,
+      "算法/AI": 85,
+      "数据开发/分析": 10,
+      "运维/安全": 8,
+      "待分类": 11
+    },
+    "matched": true
+  },
+  "B02": {
+    "body_denominator": 98,
+    "zero_skill_jobs": 20,
+    "top_skills": [
+      [
+        "Java",
+        39
+      ],
+      [
+        "MySQL",
+        23
+      ],
+      [
+        "C++",
+        17
+      ],
+      [
+        "Cursor",
+        15
+      ],
+      [
+        "Python",
+        14
+      ],
+      [
+        "Redis",
+        12
+      ],
+      [
+        "Linux",
+        9
+      ],
+      [
+        "C",
+        8
+      ]
+    ],
+    "python_jobs": 14,
+    "java_jobs": 39,
+    "mysql_jobs": 23,
+    "python_or_java_jobs": 50,
+    "python_and_java_jobs": 3,
+    "java_and_mysql_jobs": 18,
+    "matched": true
+  },
+  "B03": {
+    "same_cohort_experience": {
+      "未注明": 17,
+      "3年以上": 41,
+      "3-5年": 3,
+      "2年以上": 10,
+      "5-10年": 2,
+      "5年以上": 12,
+      "4年": 1,
+      "4年以上": 4,
+      "待确认": 4,
+      "3-6年": 1,
+      "1年以上": 2,
+      "8年以上": 1
+    },
+    "matched": true
+  },
+  "coverage_10_days_matched": true,
+  "lineage_examples_verified": [
+    {
+      "source": "meituan",
+      "source_job_id": "2242501682",
+      "batch_id": "meituan_20261210T031804Z_92882ca6",
+      "raw_ref": "raw/list_000011.json",
+      "raw_sha256": "74c564472c16da47dcf5ae0b200d73dbeee717dbeef82d8f828865dec05adb7a",
+      "matched": true
+    },
+    {
+      "source": "meituan",
+      "source_job_id": "2717831123",
+      "batch_id": "meituan_20261210T031804Z_92882ca6",
+      "raw_ref": "raw/list_000046.json",
+      "raw_sha256": "f4d1b6151ed6aab562a8d2336299be02564d802d70ac88fd1af553bf6209fe16",
+      "matched": true
+    },
+    {
+      "source": "meituan",
+      "source_job_id": "2853037190",
+      "batch_id": "meituan_20261210T031804Z_92882ca6",
+      "raw_ref": "raw/list_000034.json",
+      "raw_sha256": "596b0bd7f79552a0c08ffaacb057b384a1c92b944174d89350277f51955faebe",
+      "matched": true
+    }
+  ],
+  "b04_comparable_rows": 0
+}
