@@ -1,0 +1,891 @@
+{
+  "status": "completed",
+  "analyzed_at": "2026-12-13T13:36:32.641350+00:00",
+  "reviewer": "钟洋",
+  "observation_day": "2026-11-30",
+  "database": "recruitment_dw_dev_zhongyang_freeze_20261210",
+  "release_id": 1,
+  "sample_size": 100,
+  "methodology_note": "四来源分层抽核（每源25岗），禁止将未加权分源通过数直接合并宣称为全市场/总体泛化准确率或召回率；以下全部按来源分列并与2026-11-30机器规则逐条对照。",
+  "per_source": {
+    "meituan": {
+      "sample": 25,
+      "core_agree": 22,
+      "human_core_machine_core": 13,
+      "human_core_machine_noncore": 3,
+      "human_noncore_machine_core": 0,
+      "human_noncore_machine_noncore": 9,
+      "edu_coarse_agree_on_both_core": 13,
+      "exp_coarse_agree_on_both_core": 13,
+      "both_core_count": 13
+    },
+    "jd": {
+      "sample": 25,
+      "core_agree": 25,
+      "human_core_machine_core": 24,
+      "human_core_machine_noncore": 0,
+      "human_noncore_machine_core": 0,
+      "human_noncore_machine_noncore": 1,
+      "edu_coarse_agree_on_both_core": 24,
+      "exp_coarse_agree_on_both_core": 22,
+      "both_core_count": 24
+    },
+    "tencent": {
+      "sample": 25,
+      "core_agree": 20,
+      "human_core_machine_core": 12,
+      "human_core_machine_noncore": 4,
+      "human_noncore_machine_core": 1,
+      "human_noncore_machine_noncore": 8,
+      "edu_coarse_agree_on_both_core": 11,
+      "exp_coarse_agree_on_both_core": 5,
+      "both_core_count": 12
+    },
+    "netease": {
+      "sample": 25,
+      "core_agree": 22,
+      "human_core_machine_core": 21,
+      "human_core_machine_noncore": 2,
+      "human_noncore_machine_core": 1,
+      "human_noncore_machine_noncore": 1,
+      "edu_coarse_agree_on_both_core": 12,
+      "exp_coarse_agree_on_both_core": 0,
+      "both_core_count": 21
+    }
+  },
+  "core_disagreements_count": 11,
+  "core_disagreements": [
+    {
+      "review_id": "R006",
+      "source": "meituan",
+      "source_job_id": "3509148119",
+      "title": "AI产品经理（金融业务 Agent 方向）",
+      "locations": "北京市；上海市",
+      "source_category": "产品",
+      "human_is_core": true,
+      "machine_is_core": false,
+      "machine_category_group": "算法/AI",
+      "issue_or_disagreement": "无",
+      "evidence_quote": "本科及以上学历，2年以上 AI 产品经理经验，熟悉大模型技术原理与应用场景，具备大模型、对话系统、AI 机器人（外呼/催收/客服）应用经验者优先。 | 有利用 AI 技术（Prompt、LLM、AI Coding、工作流软件）独立制作产品/Demo 的经验者优先。 | 专业经验："
+    },
+    {
+      "review_id": "R009",
+      "source": "netease",
+      "source_job_id": "73830",
+      "title": "IDC服务器硬件主管（杭州）",
+      "locations": "杭州市",
+      "source_category": "技术",
+      "human_is_core": true,
+      "machine_is_core": false,
+      "machine_category_group": "开发",
+      "issue_or_disagreement": "无",
+      "evidence_quote": "• 电子信息工程、计算机科学与技术、自动化等相关专业，本科及以上学历 | • 5年以上服务器硬件研发、选型或测试相关工作经验，2年以上团队管理经验 | • 具备数据中心、云计算、互联网行业大规模硬件部署管理经验者优先 | • 精通服务器核心硬件（CPU、内存、硬盘、主板、电源、散"
+    },
+    {
+      "review_id": "R031",
+      "source": "meituan",
+      "source_job_id": "4735098641",
+      "title": "交易产品经理",
+      "locations": "上海市",
+      "source_category": "产品",
+      "human_is_core": true,
+      "machine_is_core": false,
+      "machine_category_group": "待分类",
+      "issue_or_disagreement": "无",
+      "evidence_quote": "1. 本科及以上学历，3年以上产品经验，具备用户需求洞察、逻辑分析和问题拆解能力，能理解和拆解交易过程中的关键要素。**有交易产品相关经验优先。**"
+    },
+    {
+      "review_id": "R043",
+      "source": "tencent",
+      "source_job_id": "2094760863792807936",
+      "title": "腾讯营销-搜索广告算法专家",
+      "locations": "北京",
+      "source_category": "技术",
+      "human_is_core": true,
+      "machine_is_core": false,
+      "machine_category_group": "算法/AI",
+      "issue_or_disagreement": "无",
+      "evidence_quote": "1.学历与专业：硕士及以上学历，计算机科学与技术、人工智能、机器学习等相关专业背景，具备扎实的理论基础； | 2.工作经验：拥有 3-5 年大模型算法研究或实际落地经验，熟悉大模型训练、调优及应用全流程，有相关项目实战经历者优先； | 3.代码能力：熟练掌握Python和C++编"
+    },
+    {
+      "review_id": "R057",
+      "source": "tencent",
+      "source_job_id": "2114963351808425984",
+      "title": "腾讯安全-内容风控合规运营工程师",
+      "locations": "深圳",
+      "source_category": "",
+      "human_is_core": true,
+      "machine_is_core": false,
+      "machine_category_group": "运维/安全",
+      "issue_or_disagreement": "无",
+      "evidence_quote": "1.熟悉网络安全和web安全相关技术与原理，具备违规识别/安全检测/黑灰产对抗等方面经验； | 3.具备复杂项目的管理推动相关工作经验，自驱力强；优秀的创造力、逻辑思维与系统分析能力；"
+    },
+    {
+      "review_id": "R068",
+      "source": "tencent",
+      "source_job_id": "2102462978543763456",
+      "title": "Site Reliability Engineer (SRE) Intern — AI Infrastructure 108158",
+      "locations": "帕罗奥多",
+      "source_category": "技术",
+      "human_is_core": false,
+      "machine_is_core": true,
+      "machine_category_group": "算法/AI",
+      "issue_or_disagreement": "无",
+      "evidence_quote": "Familiarity with networking fundamentals and Linux system administration. | Basic understanding of server hardware, firmware lifecycle, and "
+    },
+    {
+      "review_id": "R069",
+      "source": "meituan",
+      "source_job_id": "4773392460",
+      "title": "Key Account Team Lead",
+      "locations": "利雅得",
+      "source_category": "销售",
+      "human_is_core": true,
+      "machine_is_core": false,
+      "machine_category_group": "待分类",
+      "issue_or_disagreement": "无",
+      "evidence_quote": "1、大客户管理经验：5年以上大客户/重点品牌客户管理经验，能独立主导商务谈判并落地共赢合作条款；有餐饮、即时零售或本地生活行业经验者优先。"
+    },
+    {
+      "review_id": "R075",
+      "source": "tencent",
+      "source_job_id": "2114892055439392768",
+      "title": "客服部研发负责人",
+      "locations": "深圳",
+      "source_category": "技术",
+      "human_is_core": true,
+      "machine_is_core": false,
+      "machine_category_group": "开发",
+      "issue_or_disagreement": "无",
+      "evidence_quote": "1.本科及以上学历，计算机、软件工程、人工智能等相关专业优先，具备扎实的计算机基础（操作系统、网络、数据库）；10 年以上研发经验，有主导大型复杂系统研发并成功交付的经验； | 3.5 年以上一定规模研发团队的综合管理经验，有 50 人以上研发团队管理经验者优先，管理过 100 "
+    },
+    {
+      "review_id": "R076",
+      "source": "netease",
+      "source_job_id": "78675",
+      "title": "专项测试工程师",
+      "locations": "广州市",
+      "source_category": "游戏测试",
+      "human_is_core": false,
+      "machine_is_core": true,
+      "machine_category_group": "测试",
+      "issue_or_disagreement": "无",
+      "evidence_quote": "1、专业背景： 全日制统招本科及以上学历，市场营销、心理学、游戏设计相关专业优先。 2年以上玩家私域运营或游戏测试相关经验，有大型项目经验者优先。 | - 具备一线游戏公司玩家运营或测试经验。 - 熟悉游戏研发全流程。"
+    },
+    {
+      "review_id": "R088",
+      "source": "netease",
+      "source_job_id": "74475",
+      "title": "多模态数据标注实习生（图文方向）",
+      "locations": "杭州市",
+      "source_category": "技术",
+      "human_is_core": true,
+      "machine_is_core": false,
+      "machine_category_group": "开发",
+      "issue_or_disagreement": "无",
+      "evidence_quote": "【2027年及之后毕业，保证每周到岗时间4天及3个月以上的实习期】 | 1、在读本科或研究生，专业不限；需有视觉设计背景，设计、计算机、语言学、信息管理等相关专业优先；"
+    },
+    {
+      "review_id": "R099",
+      "source": "tencent",
+      "source_job_id": "2117825129072472064",
+      "title": "海量算力运营开发（AI Native 工程）（北京/深圳）",
+      "locations": "北京",
+      "source_category": "技术",
+      "human_is_core": true,
+      "machine_is_core": false,
+      "machine_category_group": "算法/AI",
+      "issue_or_disagreement": "无",
+      "evidence_quote": "2.精通 Go / C++ / Java / Rust 之一； | 7.做过 Agent / MCP 开发（MCP Server、Agent 工作流、RAG、A2A 通信）； | 3.熟悉 Linux、容器 、K8s 编排与 Cloud Native 体系；"
+    }
+  ],
+  "edu_disagreements_on_both_core_count": 10,
+  "edu_disagreements_on_both_core": [
+    {
+      "review_id": "R010",
+      "source": "netease",
+      "title": "广告算法工程师（网易云音乐）",
+      "human_edu": "硕士及以上",
+      "human_edu_norm": "硕士",
+      "machine_edu": "冲突待确认",
+      "machine_edu_norm": "冲突/待确认",
+      "evidence_quote": "1、计算机、信息、数学相关专业硕士及以上学历，有 ACM 竞赛经历、国际学术会议（KDD / SIGIR / WWW / CIKM / RecSys 等）论文发表、各类算法竞赛获奖，或开源大模型开发经历者优先； | 3、熟练掌握 PyTorch、TensorFlow 等深度学习框"
+    },
+    {
+      "review_id": "R011",
+      "source": "netease",
+      "title": "资深逆向开发工程师（安卓/IOS）",
+      "human_edu": "未注明",
+      "human_edu_norm": "未注明",
+      "machine_edu": "不限",
+      "machine_edu_norm": "不限",
+      "evidence_quote": "1、熟悉汇编语言和加解密算法， | 2、熟悉常用的逆向分析、代码追踪、动态调试技术，了解注入、Hook技术原理 | 4、具备扎实的 c/c++ 基础 | 3、有游戏逆向或协议逆向相关经验优先"
+    },
+    {
+      "review_id": "R016",
+      "source": "netease",
+      "title": "游戏测试工程师（大世界/战斗/表现）",
+      "human_edu": "未注明",
+      "human_edu_norm": "未注明",
+      "machine_edu": "不限",
+      "machine_edu_norm": "不限",
+      "evidence_quote": "1. 具备扎实的计算机知识和工具开发能力，熟练掌握C++\\Python； | 3.喜爱游戏，有海盗\\航海题材游戏经验优先； | 4.有一定代码能力，能对复杂问题进行代码层面的分析和定位；"
+    },
+    {
+      "review_id": "R022",
+      "source": "netease",
+      "title": "高级/资深服务端开发（蛋仔派对）",
+      "human_edu": "本科及以上",
+      "human_edu_norm": "本科",
+      "machine_edu": "冲突待确认",
+      "machine_edu_norm": "冲突/待确认",
+      "evidence_quote": "1.本科及以上学历，2年以上服务端开发经历； | 2.熟练掌握C++的使用，至少熟悉Python/lua一种脚本语言 | 7.熟悉AI Coding工作流，掌握常用AI开发模型，熟练使用MCP、Skill等AI工具； | 3.熟练掌握常用数据结构与算法； | 8.对AI Agen"
+    },
+    {
+      "review_id": "R027",
+      "source": "netease",
+      "title": "高级服务器开发工程师（梦幻西游网页版）",
+      "human_edu": "未注明",
+      "human_edu_norm": "未注明",
+      "machine_edu": "本科",
+      "machine_edu_norm": "本科",
+      "evidence_quote": "2. 精通至少一门程序语言，具备充分的工程实践经验；"
+    },
+    {
+      "review_id": "R028",
+      "source": "netease",
+      "title": "客户端开发实习生（在研项目）",
+      "human_edu": "本科及以上",
+      "human_edu_norm": "本科",
+      "machine_edu": "冲突待确认",
+      "machine_edu_norm": "冲突/待确认",
+      "evidence_quote": "• 计算机或相关专业在读本科及以上。 | • 编程语言：C# 扎实（类、泛型、委托与事件、集合、LINQ），能读懂较大的 C# 工程（Unity 项目也算）；有 C++ 基础，能读懂 C++ 代码。 | • 会用 Git。 | • 可连续实习 3 个月以上。"
+    },
+    {
+      "review_id": "R045",
+      "source": "netease",
+      "title": "U3D客户端开发-GamePlay",
+      "human_edu": "本科及以上",
+      "human_edu_norm": "本科",
+      "machine_edu": "冲突待确认",
+      "machine_edu_norm": "冲突/待确认",
+      "evidence_quote": "1.计算机本科及以上学历，五年及以上工作经验; | 1.使用Unity引擎和C#语言进行功能开发； | 4.有过多种不同类型游戏GamePlay开发经验。 | 2.热爱游戏行业，在游戏行业从业多年；"
+    },
+    {
+      "review_id": "R056",
+      "source": "netease",
+      "title": "客户端开发工程师-玩法（无限大）",
+      "human_edu": "未注明",
+      "human_edu_norm": "未注明",
+      "machine_edu": "本科",
+      "machine_edu_norm": "本科",
+      "evidence_quote": "1.熟练掌握Unity游戏引擎，精通C#/Lua编程语言，具有良好的编程习惯和代码管理能力 | 4.具备一定的编辑器工具开发经验，可以编写简单的调试工具"
+    },
+    {
+      "review_id": "R061",
+      "source": "netease",
+      "title": "游戏图形算法工程师（实习生）",
+      "human_edu": "本科及以上",
+      "human_edu_norm": "本科",
+      "machine_edu": "冲突待确认",
+      "machine_edu_norm": "冲突/待确认",
+      "evidence_quote": "• 计算机、软件工程、计算机图形学、数学或相关专业，本科在读及以上学历； | • 熟悉 C/C++ 或 Python，能够独立完成算法原型开发与实验验证； | • 扎实的计算机基础知识，熟悉常用数据结构与算法；"
+    },
+    {
+      "review_id": "R092",
+      "source": "tencent",
+      "title": "微信-语音识别算法工程师",
+      "human_edu": "硕士及以上",
+      "human_edu_norm": "硕士",
+      "machine_edu": "未注明",
+      "machine_edu_norm": "未注明",
+      "evidence_quote": "1.计算机、人工智能、语音信号处理等相关专业，硕士及以上学历优先； | 2.具备流式语音识别模型研发经验，熟悉模型训练、流式解码、状态缓存和延迟优化； | 3.熟悉 CTC、Transducer、Conformer、Transformer、语言模型融合等技术； | 6.熟练使用 "
+    }
+  ],
+  "exp_disagreements_on_both_core_count": 30,
+  "exp_disagreements_on_both_core": [
+    {
+      "review_id": "R004",
+      "source": "tencent",
+      "title": "推理框架研发工程师-国产GPU方向-深圳/北京/上海",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "3年以上",
+      "machine_exp_norm": "3年以上",
+      "evidence_quote": "1.熟练掌握C/C++、Python编程语言，具备良好的coding和调试能力； | 2.熟悉主流大模型推理框架，如vllm，sglang，tensorrt-llm等，具备语言、多模态模型大规模部署和优化经验； | 6.具备GPU、AI芯片体系结构知识，熟悉芯片特性，具备系统性能"
+    },
+    {
+      "review_id": "R010",
+      "source": "netease",
+      "title": "广告算法工程师（网易云音乐）",
+      "human_exp": "实习",
+      "human_exp_norm": "实习",
+      "machine_exp": "不限",
+      "machine_exp_norm": "不限",
+      "evidence_quote": "1、计算机、信息、数学相关专业硕士及以上学历，有 ACM 竞赛经历、国际学术会议（KDD / SIGIR / WWW / CIKM / RecSys 等）论文发表、各类算法竞赛获奖，或开源大模型开发经历者优先； | 3、熟练掌握 PyTorch、TensorFlow 等深度学习框"
+    },
+    {
+      "review_id": "R011",
+      "source": "netease",
+      "title": "资深逆向开发工程师（安卓/IOS）",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "不限",
+      "machine_exp_norm": "不限",
+      "evidence_quote": "1、熟悉汇编语言和加解密算法， | 2、熟悉常用的逆向分析、代码追踪、动态调试技术，了解注入、Hook技术原理 | 4、具备扎实的 c/c++ 基础 | 3、有游戏逆向或协议逆向相关经验优先"
+    },
+    {
+      "review_id": "R014",
+      "source": "netease",
+      "title": "AI Infra工程师（平台工具开发）",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "3-5年",
+      "machine_exp_norm": "3-5年",
+      "evidence_quote": "计算机科学或相关领域的学士及以上学位； | 有公司内中台基建业务经验，熟悉微服务分布式技术栈，了解云原生更佳 | 具备扎实的编程能力和良好的工程素养，熟悉服务开发、测试、部署及维护全流程； | 熟悉 Claude Code、Cursor、ChatGPT 等 AI Coding 软"
+    },
+    {
+      "review_id": "R016",
+      "source": "netease",
+      "title": "游戏测试工程师（大世界/战斗/表现）",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "不限",
+      "machine_exp_norm": "不限",
+      "evidence_quote": "1. 具备扎实的计算机知识和工具开发能力，熟练掌握C++\\Python； | 3.喜爱游戏，有海盗\\航海题材游戏经验优先； | 4.有一定代码能力，能对复杂问题进行代码层面的分析和定位；"
+    },
+    {
+      "review_id": "R019",
+      "source": "tencent",
+      "title": "大模型推理引擎研发工程师（深圳/北京/上海/杭州）",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "1年以上",
+      "machine_exp_norm": "1年以上",
+      "evidence_quote": "1.熟练掌握C/C++、Python编程语言，具备良好的coding和调试能力； | 2.熟悉GPU/AI芯片编程，如CUDA，OpenCL，Ascend C等，熟悉cutlass等加速库是加分项； | 5.熟悉并行策略，如模型并行、流水线并行等，了解NVLINK、GPU通信者优"
+    },
+    {
+      "review_id": "R020",
+      "source": "netease",
+      "title": "客户端开发工程师(大话2经典版)",
+      "human_exp": "3年以上",
+      "human_exp_norm": "3年以上",
+      "machine_exp": "3-5年",
+      "machine_exp_norm": "3-5年",
+      "evidence_quote": "1. 本科及以上学历，3年以上游戏客户端开发经验； | 2. 熟悉C/C++，熟练使用Python优先； | 6. 熟练使用AI工具, 能有效使用AI辅助开发系统; | 4. 熟悉3D图形学和3d引擎知识，对至少一种游戏引擎源码有一定了解；"
+    },
+    {
+      "review_id": "R022",
+      "source": "netease",
+      "title": "高级/资深服务端开发（蛋仔派对）",
+      "human_exp": "2年以上",
+      "human_exp_norm": "2年以上",
+      "machine_exp": "不限",
+      "machine_exp_norm": "不限",
+      "evidence_quote": "1.本科及以上学历，2年以上服务端开发经历； | 2.熟练掌握C++的使用，至少熟悉Python/lua一种脚本语言 | 7.熟悉AI Coding工作流，掌握常用AI开发模型，熟练使用MCP、Skill等AI工具； | 3.熟练掌握常用数据结构与算法； | 8.对AI Agen"
+    },
+    {
+      "review_id": "R025",
+      "source": "tencent",
+      "title": "大模型推理后台开发工程师（深圳/北京/上海/杭州）",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "3年以上",
+      "machine_exp_norm": "3年以上",
+      "evidence_quote": "1.具备扎实的后端研发功底，熟练掌握 Golang/C++/Python 至少一门语言，对Linux环境下的分布式系统开发与挑战有深刻理解，具备复杂业务系统的设计与落地经验； | 1).有AI推理平台核心模块的设计与研发经验；"
+    },
+    {
+      "review_id": "R027",
+      "source": "netease",
+      "title": "高级服务器开发工程师（梦幻西游网页版）",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "不限",
+      "machine_exp_norm": "不限",
+      "evidence_quote": "2. 精通至少一门程序语言，具备充分的工程实践经验；"
+    },
+    {
+      "review_id": "R028",
+      "source": "netease",
+      "title": "客户端开发实习生（在研项目）",
+      "human_exp": "实习",
+      "human_exp_norm": "实习",
+      "machine_exp": "不限",
+      "machine_exp_norm": "不限",
+      "evidence_quote": "• 计算机或相关专业在读本科及以上。 | • 编程语言：C# 扎实（类、泛型、委托与事件、集合、LINQ），能读懂较大的 C# 工程（Unity 项目也算）；有 C++ 基础，能读懂 C++ 代码。 | • 会用 Git。 | • 可连续实习 3 个月以上。"
+    },
+    {
+      "review_id": "R032",
+      "source": "netease",
+      "title": "服务端开发（开放世界武侠项目）",
+      "human_exp": "3年以上",
+      "human_exp_norm": "3年以上",
+      "machine_exp": "3-5年",
+      "machine_exp_norm": "3-5年",
+      "evidence_quote": "1、本科及以上学历，计算机、软件工程及通信等相关专业优先； | 2、3年及以上服务端开发经验，有线上维护经验优先； | 3、熟悉C/C++/Golang任一，熟悉Python/Lua任一，熟悉常见的数据结构和算法； | 4、熟悉分布式架构，有大DAU和高承载优化经验优先； | 5"
+    },
+    {
+      "review_id": "R034",
+      "source": "netease",
+      "title": "资深/高级全栈开发工程师（HR系统）",
+      "human_exp": "3年以上",
+      "human_exp_norm": "3年以上",
+      "machine_exp": "3-5年",
+      "machine_exp_norm": "3-5年",
+      "evidence_quote": "1. 本科及以上学历，3年以上前后端开发经验，有HR企业信息化等复杂业务系统经验者优先。 | 2. 熟悉Spring Cloud生态、MySQL、Redis、MongoDB 及常用中间件；具备复杂业务系统架构设计和实施能力。 | 4. 深度使用 Claude Code、Codex"
+    },
+    {
+      "review_id": "R039",
+      "source": "jd",
+      "title": "嵌入式工程师",
+      "human_exp": "3年以上",
+      "human_exp_norm": "3年以上",
+      "machine_exp": "未注明",
+      "machine_exp_norm": "未注明",
+      "evidence_quote": "（1）本科及以上学历，电子、通信、自动化、计算机、测控、机电等相关专业。 | （3）3 年及以上硬件研发、硬件测试、研发质量、可靠性工程或质量管理相关经验。"
+    },
+    {
+      "review_id": "R040",
+      "source": "netease",
+      "title": "资深全栈开发工程师（MPC方向）",
+      "human_exp": "4年以上",
+      "human_exp_norm": "4年以上",
+      "machine_exp": "3-5年",
+      "machine_exp_norm": "3-5年",
+      "evidence_quote": "1. 本科及以上学历，计算机相关专业优先；具备4年以上 Java 开发经验，有复杂业务系统或核心业务模块独立负责经验。 | 2. Java 基础扎实，熟悉 Spring Boot / Spring Cloud，具备良好的系统设计及工程实践能力。 | 6. 具备 AI Coding"
+    },
+    {
+      "review_id": "R044",
+      "source": "netease",
+      "title": "高级/资深Golang开发工程师",
+      "human_exp": "3年以上",
+      "human_exp_norm": "3年以上",
+      "machine_exp": "3-5年",
+      "machine_exp_norm": "3-5年",
+      "evidence_quote": "1）本科及以上学历，计算机科学、软件工程等相关专业； | 2）3年以上Golang服务端开发经验，具备扎实的编程基础和良好的编程习惯； | 4）熟悉 RESTful API 设计规范，具备良好的 API 开发和调试能力； | 7）具备高并发业务相关经验，熟悉活动中台、数据流转场景"
+    },
+    {
+      "review_id": "R045",
+      "source": "netease",
+      "title": "U3D客户端开发-GamePlay",
+      "human_exp": "5年以上",
+      "human_exp_norm": "5年以上",
+      "machine_exp": "不限",
+      "machine_exp_norm": "不限",
+      "evidence_quote": "1.计算机本科及以上学历，五年及以上工作经验; | 1.使用Unity引擎和C#语言进行功能开发； | 4.有过多种不同类型游戏GamePlay开发经验。 | 2.热爱游戏行业，在游戏行业从业多年；"
+    },
+    {
+      "review_id": "R048",
+      "source": "jd",
+      "title": "无人车规控模型算法工程师",
+      "human_exp": "3年以上",
+      "human_exp_norm": "3年以上",
+      "machine_exp": "未注明",
+      "machine_exp_norm": "未注明",
+      "evidence_quote": "1、自动化、机器人、车辆工程、计算机等相关专业全日制硕士及以上学历； | 2、三年以上自动驾驶，ADAS，移动机器人等实际开发经验； | 3、熟练掌握常见的决策模型和规划算法，包括POMDP、决策树、A*/Hybrid A*、iLQR等； | 4、掌握扎实的强化学习理论基础，熟悉"
+    },
+    {
+      "review_id": "R053",
+      "source": "tencent",
+      "title": "AI infra规划架构师",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "5年以上",
+      "machine_exp_norm": "5年以上",
+      "evidence_quote": "1.2年以上相关开发经验，熟悉Go/C++/Python/Java等至少两门语言； | 2.有TensorFlow、Pytorch使用或者优化经验，有机器学习平台开发经验优先；"
+    },
+    {
+      "review_id": "R056",
+      "source": "netease",
+      "title": "客户端开发工程师-玩法（无限大）",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "不限",
+      "machine_exp_norm": "不限",
+      "evidence_quote": "1.熟练掌握Unity游戏引擎，精通C#/Lua编程语言，具有良好的编程习惯和代码管理能力 | 4.具备一定的编辑器工具开发经验，可以编写简单的调试工具"
+    },
+    {
+      "review_id": "R058",
+      "source": "tencent",
+      "title": "《三角洲行动》-AI 应用开发工程师-游戏研发方向",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "1年以上",
+      "machine_exp_norm": "1年以上",
+      "evidence_quote": "1.具备扎实的软件开发基础，掌握至少一种主流编程语言，能够完成业务功能、接口或工具的开发、调试与维护； | 2.有 AI 应用或 AI 工具的实际开发经验，了解模型调用、上下文组织、工具集成和结果验证中的常见问题；"
+    },
+    {
+      "review_id": "R060",
+      "source": "netease",
+      "title": "资深渲染开发工程师-在研项目",
+      "human_exp": "5年以上",
+      "human_exp_norm": "5年以上",
+      "machine_exp": "不限",
+      "machine_exp_norm": "不限",
+      "evidence_quote": "1、本科及以上学历，计算机或数学相关专业优先； | 2、5年及以上 Unity 开发经验，其中至少2年以上渲染开经验，有上线项目经验者优先； | 8、熟悉AI编程，对AI的应用有深入的思考。"
+    },
+    {
+      "review_id": "R061",
+      "source": "netease",
+      "title": "游戏图形算法工程师（实习生）",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "不限",
+      "machine_exp_norm": "不限",
+      "evidence_quote": "• 计算机、软件工程、计算机图形学、数学或相关专业，本科在读及以上学历； | • 熟悉 C/C++ 或 Python，能够独立完成算法原型开发与实验验证； | • 扎实的计算机基础知识，熟悉常用数据结构与算法；"
+    },
+    {
+      "review_id": "R083",
+      "source": "netease",
+      "title": "游戏服务端开发工程师",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "不限",
+      "machine_exp_norm": "不限",
+      "evidence_quote": "1、本科及以上学历，计算机、软件工程及通信等相关专业优先； | 2、3年及以上服务端开发经验，有线上维护经验优先； | 3、熟悉C/C++/Golang任一，熟悉Python/Lua任一，熟悉常见的数据结构和算法； | 4、熟悉分布式架构，有大DAU和高承载优化经验优先； | 5"
+    },
+    {
+      "review_id": "R090",
+      "source": "netease",
+      "title": "游戏测试工程师（武侠MMO）",
+      "human_exp": "3年以上",
+      "human_exp_norm": "3年以上",
+      "machine_exp": "3-5年",
+      "machine_exp_norm": "3-5年",
+      "evidence_quote": "1.本科及以上学历，3年以上游戏测试经验。 | 5.熟悉计算机基础知识，熟悉python、lua、C++语言，可以进行白盒测试。"
+    },
+    {
+      "review_id": "R092",
+      "source": "tencent",
+      "title": "微信-语音识别算法工程师",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "不限",
+      "machine_exp_norm": "不限",
+      "evidence_quote": "1.计算机、人工智能、语音信号处理等相关专业，硕士及以上学历优先； | 2.具备流式语音识别模型研发经验，熟悉模型训练、流式解码、状态缓存和延迟优化； | 3.熟悉 CTC、Transducer、Conformer、Transformer、语言模型融合等技术； | 6.熟练使用 "
+    },
+    {
+      "review_id": "R093",
+      "source": "netease",
+      "title": "资深/专家引擎开发工程师（在研新项目）",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "5-10年",
+      "machine_exp_norm": "5-10年",
+      "evidence_quote": "1、计算机相关专业本科以上学历，5年以上工作经验； | 4、有大型游戏群战、动作、物理相关优化工作经历者优先"
+    },
+    {
+      "review_id": "R097",
+      "source": "netease",
+      "title": "游戏测试工程师（射击类）",
+      "human_exp": "2年以上",
+      "human_exp_norm": "2年以上",
+      "machine_exp": "不限",
+      "machine_exp_norm": "不限",
+      "evidence_quote": "1. 本科及以上学历，2年及以上游戏测试经验；有经历过完整大型游戏项目研发上线者优先。 | 2. 熟悉游戏开发及测试流程，对质量体系、流程、测试风险把控有很好的理解和应用，能针对问题给出解决方案以及推动解决。 | 5. 掌握一门脚本语言（Lua/Python等），能编写测试脚本。"
+    },
+    {
+      "review_id": "R098",
+      "source": "netease",
+      "title": "AI 应用工程师（研发效能方向）",
+      "human_exp": "5年以上",
+      "human_exp_norm": "5年以上",
+      "machine_exp": "3-5年",
+      "machine_exp_norm": "3-5年",
+      "evidence_quote": "1. 本科以上学历，计算机相关专业，5 年以上开发经验，或 2 年以上 AI 工程化落地经验； | 2. 扎实的编程功底，掌握 Python / TypeScript / Java 中至少一门语言，具备使用 AI 快速掌握新语言的能力； | 3. 深入使用过大语言模型（GPT /"
+    },
+    {
+      "review_id": "R100",
+      "source": "tencent",
+      "title": "应用网关高级开发工程师",
+      "human_exp": "未注明",
+      "human_exp_norm": "未注明",
+      "machine_exp": "3年以上",
+      "machine_exp_norm": "3年以上",
+      "evidence_quote": "1.熟悉Linux操作系统，熟悉C/C++/Go/Python等(至少一种语言）有扎实的编程功底和良好的代码规范，加分项：熟练使用AI编程工具； | 2.熟悉流量网关或AI网关原理，熟悉Nginx/Envoy/Kong/LiteLLM 等至少一种开源软件具备实际二次开发经验者优先"
+    }
+  ],
+  "human_noted_issues": {
+    "境外岗位": 6
+  },
+  "out_of_dictionary_skills_top20": [
+    [
+      "Spring",
+      4
+    ],
+    [
+      "Git",
+      1
+    ]
+  ],
+  "human_in_dict_skills_missed_by_machine_count": 19,
+  "human_in_dict_skills_missed_by_machine": [
+    {
+      "review_id": "R003",
+      "source": "jd",
+      "title": "数据开发",
+      "human_in_dict_not_in_machine": [
+        "Java",
+        "Python"
+      ],
+      "machine_skills": [
+        "ClickHouse",
+        "Doris",
+        "Flink",
+        "Hive",
+        "Kafka",
+        "SQL",
+        "Spark"
+      ]
+    },
+    {
+      "review_id": "R010",
+      "source": "netease",
+      "title": "广告算法工程师（网易云音乐）",
+      "human_in_dict_not_in_machine": [
+        "C++",
+        "Java",
+        "Python"
+      ],
+      "machine_skills": [
+        "Claude Code",
+        "Codex",
+        "Hive",
+        "PyTorch",
+        "Spark",
+        "TensorFlow"
+      ]
+    },
+    {
+      "review_id": "R013",
+      "source": "tencent",
+      "title": "腾讯会议-iOS 研发工程师",
+      "human_in_dict_not_in_machine": [
+        "C"
+      ],
+      "machine_skills": [
+        "C++",
+        "Objective-C",
+        "iOS"
+      ]
+    },
+    {
+      "review_id": "R021",
+      "source": "jd",
+      "title": "地图搜索算法工程师",
+      "human_in_dict_not_in_machine": [
+        "C++",
+        "Java",
+        "Python"
+      ],
+      "machine_skills": [
+        "Flink",
+        "Hadoop",
+        "Hive",
+        "PyTorch",
+        "Spark",
+        "TensorFlow"
+      ]
+    },
+    {
+      "review_id": "R025",
+      "source": "tencent",
+      "title": "大模型推理后台开发工程师（深圳/北京/上海/杭州）",
+      "human_in_dict_not_in_machine": [
+        "C",
+        "C++"
+      ],
+      "machine_skills": [
+        "vLLM"
+      ]
+    },
+    {
+      "review_id": "R026",
+      "source": "jd",
+      "title": "IT运维负责人",
+      "human_in_dict_not_in_machine": [
+        "Python",
+        "SQL"
+      ],
+      "machine_skills": []
+    },
+    {
+      "review_id": "R030",
+      "source": "tencent",
+      "title": "数据库平台高级工程师",
+      "human_in_dict_not_in_machine": [
+        "C",
+        "C++",
+        "Java"
+      ],
+      "machine_skills": [
+        "Docker",
+        "Kubernetes",
+        "MongoDB",
+        "MySQL",
+        "PostgreSQL",
+        "Redis",
+        "SQL"
+      ]
+    },
+    {
+      "review_id": "R032",
+      "source": "netease",
+      "title": "服务端开发（开放世界武侠项目）",
+      "human_in_dict_not_in_machine": [
+        "C",
+        "C++"
+      ],
+      "machine_skills": [
+        "MongoDB",
+        "Redis"
+      ]
+    },
+    {
+      "review_id": "R035",
+      "source": "tencent",
+      "title": "微信支付-数据与算法工程师",
+      "human_in_dict_not_in_machine": [
+        "C++",
+        "Go",
+        "Python"
+      ],
+      "machine_skills": []
+    },
+    {
+      "review_id": "R036",
+      "source": "meituan",
+      "title": "下沉技术-Agent工程开发",
+      "human_in_dict_not_in_machine": [
+        "C++",
+        "Go",
+        "Python",
+        "TypeScript"
+      ],
+      "machine_skills": [
+        "RAG"
+      ]
+    },
+    {
+      "review_id": "R050",
+      "source": "jd",
+      "title": "多模态算法工程师",
+      "human_in_dict_not_in_machine": [
+        "C++",
+        "Python"
+      ],
+      "machine_skills": []
+    },
+    {
+      "review_id": "R053",
+      "source": "tencent",
+      "title": "AI infra规划架构师",
+      "human_in_dict_not_in_machine": [
+        "C++",
+        "Go",
+        "Java",
+        "Python"
+      ],
+      "machine_skills": [
+        "CUDA",
+        "RAG"
+      ]
+    },
+    {
+      "review_id": "R061",
+      "source": "netease",
+      "title": "游戏图形算法工程师（实习生）",
+      "human_in_dict_not_in_machine": [
+        "C",
+        "C++",
+        "Python"
+      ],
+      "machine_skills": []
+    },
+    {
+      "review_id": "R063",
+      "source": "tencent",
+      "title": "异构计算引擎研发（北京/深圳/上海/杭州）",
+      "human_in_dict_not_in_machine": [
+        "Java"
+      ],
+      "machine_skills": [
+        "C++",
+        "Python",
+        "Ray",
+        "SQL",
+        "Spark",
+        "StarRocks"
+      ]
+    },
+    {
+      "review_id": "R064",
+      "source": "meituan",
+      "title": "自动驾驶数据闭环工程师",
+      "human_in_dict_not_in_machine": [
+        "C++",
+        "Java",
+        "Python"
+      ],
+      "machine_skills": []
+    },
+    {
+      "review_id": "R083",
+      "source": "netease",
+      "title": "游戏服务端开发工程师",
+      "human_in_dict_not_in_machine": [
+        "C",
+        "C++",
+        "Go"
+      ],
+      "machine_skills": [
+        "MongoDB",
+        "Redis"
+      ]
+    },
+    {
+      "review_id": "R085",
+      "source": "tencent",
+      "title": "混元AI平台SRE工程师（深圳/北京）",
+      "human_in_dict_not_in_machine": [
+        "Go",
+        "Python"
+      ],
+      "machine_skills": [
+        "Docker",
+        "Kubernetes",
+        "Linux"
+      ]
+    },
+    {
+      "review_id": "R098",
+      "source": "netease",
+      "title": "AI 应用工程师（研发效能方向）",
+      "human_in_dict_not_in_machine": [
+        "Java",
+        "Python",
+        "TypeScript"
+      ],
+      "machine_skills": [
+        "CI/CD",
+        "Claude Code",
+        "Codex",
+        "RAG"
+      ]
+    },
+    {
+      "review_id": "R100",
+      "source": "tencent",
+      "title": "应用网关高级开发工程师",
+      "human_in_dict_not_in_machine": [
+        "C",
+        "C++",
+        "Go",
+        "Python"
+      ],
+      "machine_skills": [
+        "Linux"
+      ]
+    }
+  ]
+}
