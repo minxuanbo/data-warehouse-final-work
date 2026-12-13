@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-13T06:57:59.675Z",
+  "database": "recruitment_dw_dev_zhongyang_freeze_20261210",
+  "release_id": 1,
+  "observation_day": "2026-12-10",
+  "verified": {
+    "full_day_core_postings": 1565,
+    "B01_beijing_bachelor_core": 219,
+    "B01_dev_core": 98,
+    "B02_body_denominator": 98,
+    "B02_java_and_mysql": "当前命中 18 / 98 岗（18.4%）",
+    "B02_python_or_java": "当前命中 50 / 98 岗（51.0%）",
+    "B02_python_and_java": "当前命中 3 / 98 岗（3.1%）",
+    "B03_lineage_job": "交易系统平台部-权益平台-高级Java开发工程师 (meituan/2717831123)",
+    "B03_lineage_raw_sha256": "f4d1b6151ed6aab562a8d2336299be02564d802d70ac88fd1af553bf6209fe16"
+  },
+  "screenshots": [
+    "01_b01_beijing_bachelor.png",
+    "02_b01_dev_pivot.png",
+    "03_b02_java_and_mysql.png",
+    "04_b03_qualifications.png",
+    "05_b03_lineage_evidence.png",
+    "06_s01_quality_coverage.png"
+  ],
+  "console_or_page_errors": []
+}
