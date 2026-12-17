@@ -105,10 +105,10 @@ export function Entry({ jobs, referenceJobs, filters, setFilter, onJob }) {
   const select = (field) => (name) => setFilter(field, filters[field] === name ? '' : name);
   return <>
     <div className="columns">
-      <Panel title="学历分布" subtitle="按同一范围的核心岗位计数，点击图形可筛选。">
+      <Panel title="学历分布" subtitle={`对照范围 ${referenceJobs.length} 岗，按日期、来源、地点和方向计数。`}>
         <Bars rows={education} name="学历分布" onSelect={select('education')} active={filters.education} />
       </Panel>
-      <Panel title="经验分布" subtitle="显示岗位数最多的 9 个分组，其余分组可用筛选器查看。">
+      <Panel title="经验分布" subtitle={`对照范围 ${referenceJobs.length} 岗，按日期、来源、地点和方向统计前 9 组。`}>
         <Bars rows={experience} name="经验分布" color="#ad633a" onSelect={select('experience')} active={filters.experience} />
       </Panel>
     </div>

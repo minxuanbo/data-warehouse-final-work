@@ -44,7 +44,9 @@ $freezeArgs = @('--database', $freezeDb, '--config', 'warehouse/reproduction_fre
 npm.cmd --prefix dashboards/web ci
 npm.cmd --prefix dashboards/web run build
 .\.venv-dbt\Scripts\python.exe -X utf8 -m scripts.serve_web_dashboard --database $freezeDb --port 8766
-node dashboards/web/check-browser.mjs
+Push-Location dashboards/web
+node check-browser.mjs
+Pop-Location
 ```
 
 ## 4. 两轮复现结果与对账
