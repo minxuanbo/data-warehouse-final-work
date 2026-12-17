@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import {
-  ArrowRight, BriefcaseBusiness, ChartBar, CircleHelp, ClipboardList, Database,
+  BriefcaseBusiness, ChartBar, CircleHelp, ClipboardList, Database,
   FileText, Layers3, RefreshCw, ShieldCheck, SlidersHorizontal, Workflow,
 } from 'lucide-react';
 import { Direction, Entry, Evidence, Field, Quality, Skills } from './views';
@@ -142,12 +142,6 @@ function App() {
     location.hash = next;
   }
 
-  function demo() {
-    setFilters({ ...blank, day: filters.day, city: '北京', education: '本科' });
-    setSelection(noSkills);
-    setPageAndHash('direction');
-  }
-
   async function openJob(job) {
     const request = { job, release, view };
     setEvidence({ request, job });
@@ -228,9 +222,6 @@ function App() {
         <div className="workspace">
           <header className="intro" key={page} data-enter>
             <div><h1>{pages[page].label}</h1><p>{pages[page].description}</p></div>
-            {data && daySummary && <button type="button" className="primary" onClick={demo}>
-              查看北京本科案例 <ArrowRight size={17} />
-            </button>}
           </header>
           {connection.error && <p className="notice" role="alert">{connection.error}</p>}
           {dataError && <p className="notice" role="alert">{dataError}</p>}
@@ -278,7 +269,8 @@ function App() {
                 filters={filters} setFilter={setFilter} openSkills={() => setPageAndHash('skills')} />}
               {page === 'skills' && <Skills jobs={current} summary={summary} selection={selection} setSelection={setSelection} onJob={openJob} />}
               {page === 'entry' && <Entry jobs={current}
-                referenceJobs={selectJobs(dayJobs, { ...filters, education: '', experience: '' })}
+                educationJobs={selectJobs(dayJobs, { ...filters, education: '' })}
+                experienceJobs={selectJobs(dayJobs, { ...filters, experience: '' })}
                 filters={filters} setFilter={setFilter} onJob={openJob} />}
               {page === 'quality' && <Quality data={data} day={filters.day} />}
             </div>

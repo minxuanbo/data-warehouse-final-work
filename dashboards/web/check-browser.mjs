@@ -31,18 +31,37 @@ try {
   assert.equal(await stat('核心岗位').textContent(), latestDay.core_posting_count.toLocaleString('zh-CN'));
   await page.screenshot({ path: join(output, 'desktop.png'), fullPage: true });
   assert.equal(await page.locator('.plot canvas').count(), 1);
+  assert.equal(await page.getByRole('button', { name: '查看北京本科案例' }).count(), 0);
+
+  const crossTable = page.getByLabel('地区方向交叉表');
+  const firstColumn = crossTable.locator('thead th').first();
+  const placeRow = crossTable.locator('tbody tr').first();
+  assert.equal(await firstColumn.textContent(), '省份');
+  assert.ok(await crossTable.locator('tbody tr').count() > 1);
+  const place = await placeRow.getByRole('rowheader').textContent();
+  const direction = await crossTable.locator('thead th').nth(1).textContent();
+  const cell = await placeRow.getByRole('cell').first().textContent();
+  const rotate = page.getByRole('button', { name: '交换行列' });
+  await rotate.click();
+  assert.equal(await firstColumn.textContent(), '方向');
+  assert.equal(await crossTable.getByRole('columnheader').nth(1).textContent(), place);
+  const directionRow = crossTable.getByRole('row').filter({
+    has: page.getByRole('rowheader', { name: direction, exact: true }),
+  });
+  assert.equal(await directionRow.getByRole('cell').first().textContent(), cell);
+  await rotate.click();
 
   const cohort = data.jobs.filter((job) => job.date_key === latestDay.date_key &&
     job.education_group === '本科' && job.cities.some((city) => city.city_name === '北京'));
   const developers = cohort.filter((job) => job.category_group === '开发');
   assert.ok(developers.length, 'The real case has development roles');
-  await page.getByRole('button', { name: '查看北京本科案例' }).click();
+  await page.getByLabel('城市', { exact: true }).selectOption('北京');
+  await page.getByLabel('学历', { exact: true }).selectOption('本科');
   assert.equal(await stat('核心岗位').textContent(), cohort.length.toLocaleString('zh-CN'));
   await page.getByRole('button', { name: /^开发\s+\d/ }).click();
   assert.equal(await stat('核心岗位').textContent(), developers.length.toLocaleString('zh-CN'));
-  const firstColumn = page.locator('table th').first();
   assert.equal(await firstColumn.textContent(), '城市');
-  await page.getByRole('button', { name: '交换行列' }).click();
+  await rotate.click();
   assert.equal(await firstColumn.textContent(), '方向');
   await page.getByRole('link', { name: '技能与组合' }).click();
   await waitFor(page.locator('.heatmap-plot canvas').first());
@@ -123,6 +142,24 @@ try {
       }
       await page.screenshot({ path: join(output, 'frozen-quality.png'), fullPage: true });
       frozenCheck = { release: frozen.id, dates, checkedCoverageDates: [dates[0], dates.at(-1)] };
+      await page.getByRole('link', { name: '门槛与证据' }).click();
+      await page.getByLabel('城市', { exact: true }).selectOption('北京');
+      await page.getByLabel('学历', { exact: true }).selectOption('本科');
+      await page.getByLabel('岗位方向', { exact: true }).selectOption('开发');
+      assert.equal(await stat('核心岗位').textContent(), '98');
+      await waitFor(page.getByText('98 岗 · 学历：本科 · 最多展示 9 组', { exact: true }));
+      const experience = page.getByRole('img', { name: /^经验分布条形图/ });
+      const distribution = await experience.getAttribute('aria-label');
+      for (const expected of ['3年以上 41 岗', '未注明 17 岗', '待确认 4 岗']) {
+        assert.ok(distribution.includes(expected), distribution);
+      }
+      await page.getByLabel('经验', { exact: true }).selectOption('3年以上');
+      assert.equal(await stat('核心岗位').textContent(), '41');
+      assert.equal(await experience.getAttribute('aria-label'), distribution);
+      await waitFor(page.getByText(/经验：3年以上 · 对照各学历/));
+      const education = page.getByRole('img', { name: /^学历分布条形图/ });
+      assert.match(await education.getAttribute('aria-label'), /本科 41 岗/);
+      frozenCheck.beijingBachelorDevelopmentExperience = { jobs: 98, threeYearsOrMore: 41, unspecified: 17, pending: 4 };
     }
     await page.getByLabel('候选版本', { exact: true }).selectOption('');
   }
@@ -160,7 +197,7 @@ try {
     cohort: cohort.length, developers: developers.length, body: body.length, pythonOrJava: expectedAny,
     pythonAndJava: expectedAll, desktopAndMobileWidths: [1440, 1024, 768, 390, 320],
     checks: ['published and preview visibility', 'filtering', 'pivot rotation', 'skill denominator',
-      'skill intersection and union', 'job drill-through and raw SHA-256', 'qualification page and search',
+      'skill intersection and union', 'job drill-through and raw SHA-256', 'qualification cross-filtering and search',
       'coverage matrix', 'manual refresh', 'automatic 30-second polling', 'same-origin requests', 'no page errors'],
   };
   await writeFile(join(output, 'browser.json'), JSON.stringify(result, null, 2) + '\n');

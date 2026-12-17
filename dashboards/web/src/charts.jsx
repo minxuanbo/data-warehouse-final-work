@@ -51,7 +51,8 @@ export function Bars({ rows, name, unit = '岗', color = '#28785f', onSelect, ac
         itemStyle: { color: active && label !== active ? '#a0b9ad' : color, borderRadius: [0, 4, 4, 0] } })),
     }],
   };
-  return <Chart className="bar-plot" option={option} onSelect={onSelect} label={`${name}条形图`} />;
+  const values = rows.map(([label, count]) => `${label} ${count} ${unit}`).join('，');
+  return <Chart className="bar-plot" option={option} onSelect={onSelect} label={`${name}条形图：${values}`} />;
 }
 
 export function SkillHeatmap({ summary, onPair }) {

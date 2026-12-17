@@ -99,16 +99,16 @@ export function Skills({ jobs, summary, selection, setSelection, onJob }) {
   </>;
 }
 
-export function Entry({ jobs, referenceJobs, filters, setFilter, onJob }) {
-  const education = rank(referenceJobs.map((job) => job.education_group));
-  const experience = rank(referenceJobs.map((job) => job.experience_group)).slice(0, 9);
+export function Entry({ jobs, educationJobs, experienceJobs, filters, setFilter, onJob }) {
+  const education = rank(educationJobs.map((job) => job.education_group));
+  const experience = rank(experienceJobs.map((job) => job.experience_group)).slice(0, 9);
   const select = (field) => (name) => setFilter(field, filters[field] === name ? '' : name);
   return <>
     <div className="columns">
-      <Panel title="学历分布" subtitle={`对照范围 ${referenceJobs.length} 岗，按日期、来源、地点和方向计数。`}>
+      <Panel title="学历分布" subtitle={`${number(educationJobs.length)} 岗 · 经验：${filters.experience || '全部'} · 对照各学历`}>
         <Bars rows={education} name="学历分布" onSelect={select('education')} active={filters.education} />
       </Panel>
-      <Panel title="经验分布" subtitle={`对照范围 ${referenceJobs.length} 岗，按日期、来源、地点和方向统计前 9 组。`}>
+      <Panel title="经验分布" subtitle={`${number(experienceJobs.length)} 岗 · 学历：${filters.education || '全部'} · 最多展示 9 组`}>
         <Bars rows={experience} name="经验分布" color="#ad633a" onSelect={select('experience')} active={filters.experience} />
       </Panel>
     </div>
