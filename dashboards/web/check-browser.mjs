@@ -122,7 +122,7 @@ try {
       assert.equal(await stat('核心岗位').textContent(), coreJobs.toLocaleString('zh-CN'));
       await page.getByRole('link', { name: '数据质量' }).click();
     }
-    const frozen = status.candidates.find((item) => item.label?.startsWith('答辩冻结窗口'));
+    const frozen = status.candidates.find((item) => item.label?.startsWith('多日观察窗口'));
     if (frozen) {
       const manifest = JSON.parse(await readFile('../../warehouse/reproduction_freeze_20261210.json', 'utf8'));
       const dates = Object.keys(manifest.included_days);

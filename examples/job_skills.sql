@@ -1,6 +1,7 @@
--- 适用于主库候选 14。若在独立复现库运行，请先核对样本版本和观察窗口。
-DECLARE @release_id bigint = 14;
+-- 只读查询。请在已按四来源清单重建的独立库中执行，观察日为 2026-12-10。
+DECLARE @release_id bigint = (SELECT release_id FROM audit.publication_pointer WHERE channel = 'sample');
 SET NOCOUNT ON;
+-- 1. 按岗位日去重，比较桥表连接前后的行数。
 WITH f AS (
  SELECT release_id,date_key,job_key FROM dwd.fact_job_daily
  WHERE release_id=@release_id AND date_key=20261210 AND is_core=1
@@ -16,6 +17,7 @@ WITH f AS (
 SELECT (SELECT COUNT(*) FROM f) AS core_jobs,SUM(join_rows) AS joined_rows,COUNT(*) AS distinct_job_days,
  SUM(CASE WHEN cities=2 AND skills=3 THEN 1 ELSE 0 END) AS two_cities_three_skills FROM pairs;
 
+-- 2. 北京本科开发岗。保留有效正文中未命中词典的岗位。
 WITH dev AS (
  SELECT f.release_id,f.date_key,f.job_key FROM dwd.fact_job_daily f
  JOIN dim.education e ON e.education_key=f.education_key

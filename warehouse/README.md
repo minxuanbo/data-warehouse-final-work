@@ -1,19 +1,12 @@
-# 数仓运行与交接说明
+# 数仓运行与历史回归
 
-**12 月 10 日冻结版复现入口**。组员从[交接步骤](../docs/组员交接_20261210.md)开始，在个人专用开发库使用 [reproduction_freeze_20261210.json](reproduction_freeze_20261210.json)。11 月 30 日的四来源命令继续用于单日回归。
+**新环境请先阅读[本地复现指南](../docs/quickstart.md)**。使用 [四来源配置](reproduction_freeze_20261210.json) 重建 40 批数据，通过 [Web 看板](../dashboards/web/README.md) 查看。下方使用默认配置的命令面向早期回归样本，输入范围不同。
 
-当前日常入口（2026-11-30更新）：11:18自动采集，13:15运行`scripts.daily_warehouse_v1`，根据冻结规则自动技术验收、版本化入仓及候选分析；自动任务截至12月10日。旧22:30任务已停用。当前执行计划见[12月20日收尾计划](../docs/项目收尾执行计划_20261220.md)。本页后续固定1579岗命令与数字是历史回归基线，不是日常新批的自动接入入口。[课程设计报告](../期末大作业报告.docx)已同步 12 月 10 日冻结版。录屏与跨机验收见[组员交接](../docs/组员交接_20261210.md)。
-
-当天日志：`.local/daily_warehouse/latest.json`；分日结果：`reports/verification/daily_warehouse/YYYYMMDD/`。重试例子：`.\.venv-dbt\Scripts\python.exe -X utf8 -m scripts.daily_warehouse_v1 --day 2026-11-30`。脚本不会重写已接受批次或失败证据；规则指纹变化、访问限制、字段回放失败或他人已有Git暂存内容会保留原因并停止。自动验收仅为程序技术检查，不是人工签字。用户11月30日已明确确认并完成主库sample4及主Power BI固定4的切换；后续候选不会自动替换主报表。本次完整验收见`reports/verification/main_sample_20261130/`。
-
-**当前四来源跨机复现**使用`--config warehouse/reproduction_daily_20261130.json`，预期4086条观察、1620核心/正文岗位、4328对岗位技能关系；具体命令、证据和截止见[收尾计划的跨机步骤](../docs/项目收尾执行计划_20261220.md)。本页下方默认配置仍是含小米的历史基线。`--prepare-bi`会改报表工程，复现时不要添加该选项。
-
-
-本页是当前操作入口，已切换到四来源扩量配置。先读[逻辑模型](../docs/design/04_逻辑设计.md)理解分析事实；业务分析见[主题报告](../reports/analysis/岗位需求主题分析.md)。历史 trial/CD 脚本仍保留供追溯，新成员不必逐个猜测运行顺序。
+采集窗口内的计划任务曾在北京时间 11:18 启动采集、13:15 启动技术验收和加工，现已停用。运行证据位于 `reports/verification/daily_warehouse/`。历史 Power BI 工程供旧版本契约测试使用，当前 Web 流程无需安装 Power BI。
 
 ## 1 环境准备
 
-前置：Windows、Python 3.12、Git、SQL Server 2025 默认本机实例、ODBC Driver 18；首次创建专用开发库需要相应 Windows 权限。Power BI Desktop 只在查看报表时需要。不要使用其他组员的口令。
+前置：Windows、Python 3.12、Git、SQL Server 2025 默认本机实例、ODBC Driver 18；首次创建专用开发库需要相应 Windows 权限。Power BI Desktop 只在查看报表时需要。
 
 在仓库根目录执行：
 
@@ -22,7 +15,7 @@ py -3.12 -m venv .venv-dbt
 .\.venv-dbt\Scripts\python.exe -m pip install -r warehouse/requirements.lock.txt
 ```
 
-已有该环境无需重建。默认 `lpc:localhost` 使用本机共享内存和当前 Windows 身份；其他实例通过 `DW_SERVER` 设置。localhost 指操作者自己的电脑，不是组长电脑。
+已有该环境无需重建。默认 `lpc:localhost` 使用本机共享内存和当前 Windows 身份；其他实例通过 `DW_SERVER` 设置。localhost 指操作者自己的电脑。
 
 ## 2 从干净仓库重建固定真实基线
 
@@ -30,7 +23,7 @@ py -3.12 -m venv .venv-dbt
 .\.venv-dbt\Scripts\python.exe -X utf8 -m scripts.reproduce --database recruitment_dw_dev_reproduction
 ```
 
-脚本校验固定 Git 修订下的仓库内 `data/`、`reports/analysis/<batch>/expanded-v2.1/` 和 `etl/skills/dictionary.json`，创建缺失的专用开发库，运行加载、提取接入、维度/日状态、dbt 模型和质量门，发布 sample 并对账。**不依赖组长电脑原有的 .local 输入目录**。Git 若缺固定修订，先获取完整 main 历史；不要绕过输入修订校验。
+脚本校验固定 Git 修订下的仓库内 `data/`、`reports/analysis/<batch>/expanded-v2.1/` 和 `etl/skills/dictionary.json`，创建缺失的专用开发库，运行加载、提取接入、维度/日状态、dbt 模型和质量门，发布 sample 并对账。**不依赖其他机器上的 .local 输入目录**。Git 若缺固定修订，先获取完整 main 历史；不要绕过输入修订校验。
 
 预期：腾讯431/416、网易448/444、小米500/497、京东200/199（来源岗/核心岗）；核心有效正文共1556岗，有效岗位技能对依次1304/1263/1170/263，共4000对。四来源partial，当前变化不可比较。各机器 build_id/release_id 可以不同。重复运行应 unchanged，不重复入账；不删除已有数据库来让测试通过。
 
@@ -88,7 +81,7 @@ py -3.12 -m venv .venv-dbt
 
 ## 5 接新批与定时加工
 
-采集成员提交 `data/<source>/<新batch_id>/`，按[采集规范](../docs/小组项目说明与采集交付规范.md)技术验收；accepted 与 complete 两个状态分开。新增来源和范围变化先审核设计，不直接混入趋势。
+采集成员提交 `data/<source>/<新batch_id>/`，按[采集规范](../data/README.md)技术验收；accepted 与 complete 两个状态分开。新增来源和范围变化先审核设计，不直接混入趋势。
 
 本轮`warehouse/pipeline.json`的discover_roots为空，明确冻结四个批次及Git输入修订，避免旧样本或不兼容查询范围混入。后续新批先独立验收、审核范围、生成分析输入并提交原始数据，再在新配置里显式列出；不覆盖冻结回归配置，不自动批准pending或complete。持续采集的条件见[采集安排](../docs/连续观察采集安排.md)。
 

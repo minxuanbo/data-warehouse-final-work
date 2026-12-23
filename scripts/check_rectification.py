@@ -45,7 +45,7 @@ def main():
     pages=ROOT/'dashboards/powerbi/Recruitment.Report/definition/pages'
     for p in pages.rglob('*.json'):inspect(json.loads(p.read_text(encoding='utf-8')))
     files=[ROOT/'README.md',ROOT/'warehouse/README.md',ROOT/'reports/analysis/岗位需求主题分析.md']
-    files+=list((ROOT/'docs/design').glob('*.md'))+[ROOT/'docs/reference/仓内对象字典.md',ROOT/'docs/verification/课程整改与答辩逐项核查.md']
+    files+=list((ROOT/'docs/design').glob('*.md'))+[ROOT/'docs/reference/仓内对象字典.md',ROOT/'docs/quickstart.md']
     bad_links=[]
     for p in files:
         for link in re.findall(r'\]\(([^)]+)\)',p.read_text(encoding='utf-8')):

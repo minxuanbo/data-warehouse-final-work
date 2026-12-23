@@ -38,3 +38,9 @@ dbt/.user.yml
 **/.pbi/RegisteredResources/
 *.pbix
 *.pbit
+
+# Local presentation exports and chart scratch data
+/*.docx
+/*.pptx
+/*.mp4
+/.chart-data-*/

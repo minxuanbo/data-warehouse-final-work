@@ -70,7 +70,7 @@ def checked_freeze(database, available):
     dates = list(manifest['included_days'])
     if (set(manifest['expected_sources']) == MEITUAN_SOURCES and len(dates) > 1
             and dates == result['dates'] and 'B04_unavailable' in result['checks']):
-        return {'id': rid, 'day': dates[-1], 'label': f'答辩冻结窗口（{dates[0]} 至 {dates[-1]}）'}
+        return {'id': rid, 'day': dates[-1], 'label': f'多日观察窗口（{dates[0]} 至 {dates[-1]}）'}
 
 
 def release_status(database):

@@ -1,6 +1,6 @@
 # 冻结版跨机复现与验收记录（钟洋 / 2026-12-12）
 
-本目录记录成员 A（钟洋）在独立 Windows 电脑上按 [组员交接指南](../../../docs/组员交接_20261210.md) 与冻结清单 [reproduction_freeze_20261210.json](../../../warehouse/reproduction_freeze_20261210.json) 完成跨机复现、幂等重跑与本机 Web 看板核验的完整凭据。
+本目录记录成员 A（钟洋）在独立 Windows 电脑上按 [重建步骤](../../../docs/quickstart.md) 与冻结清单 [reproduction_freeze_20261210.json](../../../warehouse/reproduction_freeze_20261210.json) 完成跨机复现、幂等重跑与本机 Web 看板核验的完整凭据。
 
 ## 1. 执行基本信息与环境版本
 
